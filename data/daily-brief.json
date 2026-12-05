@@ -1,8 +1,70 @@
 {
-  "generated_at": "2026-12-05T09:38:19.341501Z",
+  "generated_at": "2026-12-05T18:33:25.286207Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_819f28e69b8a",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "primary_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-05T09:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+          "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-05T09:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8368,
+      "importance": 0.8368,
+      "importance_score": 0.8368,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.8711,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-05T09:00:00Z",
+      "latest_at": "2026-12-05T09:00:00Z",
+      "primary_item": {
+        "id": "ebd2250b446b9009111c84f10d4ad9dfb0b99005",
+        "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明 / Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
     {
       "story_id": "story_f0140765b546",
       "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
@@ -38,15 +100,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8256,
-      "importance": 0.8256,
-      "importance_score": 0.8256,
+      "score": 0.807,
+      "importance": 0.807,
+      "importance_score": 0.807,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8532,
+        "recency": 0.7501,
         "story_heat": 0.0
       },
       "category": "official",
@@ -62,130 +124,6 @@
         "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
         "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_294380d1fa5d",
-      "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "primary_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-          "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T15:30:06Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-          "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T15:30:06Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8185,
-      "importance": 0.8185,
-      "importance_score": 0.8185,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7696,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T15:30:06Z",
-      "latest_at": "2026-12-04T15:30:06Z",
-      "primary_item": {
-        "id": "08b6e2a3a543db028f6d87ce24ce23b77aa9e519",
-        "title": "Ash：专为边缘构建的领先物理 AI 模型 / Ash: a leading Physical AI model built for the edge",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_9d2088865661",
-      "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "primary_url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-          "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-          "url": "https://openai.com/index/expanding-ai-access-california-government",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8115,
-      "importance": 0.8115,
-      "importance_score": 0.8115,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7751,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T16:00:00Z",
-      "latest_at": "2026-12-04T16:00:00Z",
-      "primary_item": {
-        "id": "e0e51884db1bdab19e383f65687c19ba5f584ae3",
-        "title": "扩大加州公务员的人工智能使用范围 / Expanding AI access for California’s public servants",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
-        "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
@@ -224,15 +162,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8217,
-      "importance": 0.8217,
-      "importance_score": 0.8217,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8319,
+        "recency": 0.7314,
         "story_heat": 0.0
       },
       "category": "official",
@@ -286,15 +224,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8189,
-      "importance": 0.8189,
-      "importance_score": 0.8189,
+      "score": 0.8002,
+      "importance": 0.8002,
+      "importance_score": 0.8002,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8605,
+        "recency": 0.7565,
         "story_heat": 0.0
       },
       "category": "official",
@@ -311,86 +249,6 @@
         "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_20ba97b57e83",
-      "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-      "url": "https://www.aibase.com/news/32712",
-      "primary_url": "https://www.aibase.com/news/32712",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/news/32712",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "68237361bae13989ed1979bfcb117ed447f8b60a",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/zh/news/32712",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/news/32712",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "68237361bae13989ed1979bfcb117ed447f8b60a",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/zh/news/32712",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7403,
-      "importance": 0.7403,
-      "importance_score": 0.7403,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7094,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T09:51:44.484026Z",
-      "latest_at": "2026-12-04T09:51:44.484026Z",
-      "primary_item": {
-        "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-        "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-        "url": "https://www.aibase.com/news/32712",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     },
     {
@@ -428,15 +286,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8184,
-      "importance": 0.8184,
-      "importance_score": 0.8184,
+      "score": 0.7997,
+      "importance": 0.7997,
+      "importance_score": 0.7997,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8576,
+        "recency": 0.7539,
         "story_heat": 0.0
       },
       "category": "official",
@@ -456,677 +314,278 @@
       }
     },
     {
-      "story_id": "story_58767f83dbd6",
-      "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-      "url": "https://www.aibase.com/news/32714",
-      "primary_url": "https://www.aibase.com/news/32714",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_e60e38ec0b08",
+      "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "primary_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
       "sources": [
         {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.224000Z"
+        },
+        {
+          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T17:22:31Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 4,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Hacker News",
+        "Readhub · AI",
+        "hackernews",
+        "www.anthropic.com"
       ],
       "items": [
         {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
+          "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "73537afbb7a0e07ce12be50b0f19df14a29f231a",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "www.anthropic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.224000Z"
+        },
+        {
+          "id": "4f521bdf305a8ecb46ca487766328dfde92ab20e",
+          "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T17:22:31Z"
+        },
+        {
+          "id": "8a3ff05874fed94538d132fb6afd8aeb4ebb6159",
+          "title": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明 / Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://news.ycombinator.com/item?id=50775641",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T17:22:31Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7403,
-      "importance": 0.7403,
-      "importance_score": 0.7403,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7094,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T09:51:44.484026Z",
-      "latest_at": "2026-12-04T09:51:44.484026Z",
-      "primary_item": {
-        "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-        "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "url": "https://www.aibase.com/news/32714",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_95820ed58f2a",
-      "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8078,
-      "importance": 0.8078,
-      "importance_score": 0.8078,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7991,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T18:06:45Z",
-      "latest_at": "2026-12-04T18:06:45Z",
-      "primary_item": {
-        "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-        "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_7d7a21786d43",
-      "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-      "url": "https://www.aibase.com/news/32709",
-      "primary_url": "https://www.aibase.com/news/32709",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "0b929c217133683cc52e97f4b4601287cfec9cfd",
-          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/news/32709",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "ad701c4df3e0ebaf968387d36b60a1be81f914bc",
-          "title": "仅激活 3B、部分能力媲美千亿模型：千问开源 Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/zh/news/32709",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "0b929c217133683cc52e97f4b4601287cfec9cfd",
-          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/news/32709",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "ad701c4df3e0ebaf968387d36b60a1be81f914bc",
-          "title": "仅激活 3B、部分能力媲美千亿模型：千问开源 Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/zh/news/32709",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7403,
-      "importance": 0.7403,
-      "importance_score": 0.7403,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7094,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T09:51:44.484026Z",
-      "latest_at": "2026-12-04T09:51:44.484026Z",
-      "primary_item": {
-        "id": "0b929c217133683cc52e97f4b4601287cfec9cfd",
-        "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-        "url": "https://www.aibase.com/news/32709",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_eee0d63686ed",
-      "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-      "url": "https://www.aibase.com/news/32719",
-      "primary_url": "https://www.aibase.com/news/32719",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7403,
-      "importance": 0.7403,
-      "importance_score": 0.7403,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7094,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T09:51:44.484026Z",
-      "latest_at": "2026-12-04T09:51:44.484026Z",
-      "primary_item": {
-        "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-        "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "url": "https://www.aibase.com/news/32719",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_ff92ea1a43f3",
-      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7919,
-      "importance": 0.7919,
-      "importance_score": 0.7919,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7104,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T09:57:29Z",
-      "latest_at": "2026-12-04T09:57:29Z",
-      "primary_item": {
-        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_2df82173bb28",
-      "title": "算力有限，大模型还能把复杂任务做到什么程度？MiniMax 发布 M4，支持百万 Token 上下文，通过改进模型结构、降低显存占用和适配多种芯片，把更多算力投入训练与推理。官方展示了代码短片、游戏开发、零件级建模，以及 24 小时从零构建浏览器的案例。一起看看效果如何！",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-03",
-      "source_name": "WaytoAGI",
-      "sources": [
-        {
-          "id": "f20b52229a368995b48d8f810b9017a809cc0fc6",
-          "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "ea9a483453587b071a7d2ff9aeb2c73b9b09a6c0",
-          "title": "企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。有些能力很难传给新人，更难复制到一百家门店、一千个客户身上。AI 正在改变这种限制。从美妆、传统制造到跨境出海，借助越来越便宜的通用智能，把过去难以复制的行业经验变成可以规模化的经营能力，甚至催生出新的商业模式。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "a020f6c5b6cc80f0fcb7d7bb6c1cf360353362cf",
-          "title": "明明装好了 Claude Code，为什么终端还提示“找不到命令”？这篇从敲下 claude 的那一刻讲起，把终端窗口、命令解释器、PATH、软链接和执行权限串起来，带你看懂电脑如何找到程序并启动它。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "a6b66e06633e420e61354bb50e538fac0687dad6",
-          "title": "算力有限，大模型还能把复杂任务做到什么程度？MiniMax 发布 M4，支持百万 Token 上下文，通过改进模型结构、降低显存占用和适配多种芯片，把更多算力投入训练与推理。官方展示了代码短片、游戏开发、零件级建模，以及 24 小时从零构建浏览器的案例。一起看看效果如何！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "e3959dc6fa7cc45bf043b03876e1e8d86f003d16",
-          "title": "让 Agent 定时发简报、自动跟进任务，光加一个定时器还不够：它得记住进度、应对中断，也得知道什么时候该请示、什么时候别打扰。本文拆解了 Anthropic 的常驻 Agent 架构，讲清事件接收、定时唤醒、记忆保存、权限控制和结果通知如何配合。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "d50ad8d1427f4fabd565bc5c9a3f5d89e8cf4459",
-          "title": "这是使用 AI 智能体、把它们用出更多价值的实操指南。这大概是当下最值得学的一项技能。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        }
-      ],
-      "source_count": 6,
-      "source_names": [
-        "社区更新 · 2026-12-03"
-      ],
-      "items": [
-        {
-          "id": "f20b52229a368995b48d8f810b9017a809cc0fc6",
-          "title": "AI 写代码，已经能把参考图变成可操作的 3D 场景了吗？老金整理了 MiniMax M4 的官方与社区案例，从鹈鹕骑车动画、历史建筑还原，到机器狗拆装和望远镜交互，并与其他模型的成品对照，看看视觉效果、结构细节和演示过程各有什么差别。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "ea9a483453587b071a7d2ff9aeb2c73b9b09a6c0",
-          "title": "企业经营中有一个长期存在的矛盾：越有价值的经验，往往越难复制。有些能力很难传给新人，更难复制到一百家门店、一千个客户身上。AI 正在改变这种限制。从美妆、传统制造到跨境出海，借助越来越便宜的通用智能，把过去难以复制的行业经验变成可以规模化的经营能力，甚至催生出新的商业模式。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "a020f6c5b6cc80f0fcb7d7bb6c1cf360353362cf",
-          "title": "明明装好了 Claude Code，为什么终端还提示“找不到命令”？这篇从敲下 claude 的那一刻讲起，把终端窗口、命令解释器、PATH、软链接和执行权限串起来，带你看懂电脑如何找到程序并启动它。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "a6b66e06633e420e61354bb50e538fac0687dad6",
-          "title": "算力有限，大模型还能把复杂任务做到什么程度？MiniMax 发布 M4，支持百万 Token 上下文，通过改进模型结构、降低显存占用和适配多种芯片，把更多算力投入训练与推理。官方展示了代码短片、游戏开发、零件级建模，以及 24 小时从零构建浏览器的案例。一起看看效果如何！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "e3959dc6fa7cc45bf043b03876e1e8d86f003d16",
-          "title": "让 Agent 定时发简报、自动跟进任务，光加一个定时器还不够：它得记住进度、应对中断，也得知道什么时候该请示、什么时候别打扰。本文拆解了 Anthropic 的常驻 Agent 架构，讲清事件接收、定时唤醒、记忆保存、权限控制和结果通知如何配合。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "d50ad8d1427f4fabd565bc5c9a3f5d89e8cf4459",
-          "title": "这是使用 AI 智能体、把它们用出更多价值的实操指南。这大概是当下最值得学的一项技能。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-03",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        }
-      ],
-      "item_count": 6,
-      "duplicate_count": 6,
-      "score": 0.6377,
-      "importance": 0.6377,
-      "importance_score": 0.6377,
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5958,
+      "importance": 0.5958,
+      "importance_score": 0.5958,
       "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.504,
-        "source_tier": 0.54,
-        "ai_relevance": 0.7,
-        "recency": 0.7094,
-        "story_heat": 1.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.75
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T09:51:44.484026Z",
-      "latest_at": "2026-12-04T09:51:44.484026Z",
+      "earliest_at": "2026-12-05T17:22:31Z",
+      "latest_at": "2026-12-05T18:33:25.286207Z",
       "primary_item": {
-        "id": "a6b66e06633e420e61354bb50e538fac0687dad6",
-        "title": "算力有限，大模型还能把复杂任务做到什么程度？MiniMax 发布 M4，支持百万 Token 上下文，通过改进模型结构、降低显存占用和适配多种芯片，把更多算力投入训练与推理。官方展示了代码短片、游戏开发、零件级建模，以及 24 小时从零构建浏览器的案例。一起看看效果如何！",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-03",
-        "source_name": "WaytoAGI"
+        "id": "fd04bfc20c9de7350c8c9f52580bd787d510e9fc",
+        "title": "Anthropic 和 OpenAI 关于密码学近期进展的联合声明 / Anthropic and OpenAI joint statement on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
       }
     },
     {
-      "story_id": "story_147b70bb65ed",
-      "title": "特斯拉Optimus人形机器人定档2027年Q4量产，马斯克预计其将贡献公司80%长期营收",
-      "url": "https://www.aibase.com/news/32716",
-      "primary_url": "https://www.aibase.com/news/32716",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_d1aa340a6435",
+      "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
       "sources": [
         {
-          "id": "fa3ed55fa1bfbba744577426f53f5b537433355e",
-          "title": "特斯拉Optimus人形机器人定档2027年Q4量产，马斯克预计其将贡献公司80%长期营收",
-          "url": "https://www.aibase.com/news/32716",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "7cf9a8d4c55c76c61fc2357757248e26452323c9",
-          "title": "特斯拉 Optimus 人形机器人定档 2027 年 Q4 量产，马斯克预计其将贡献公司 80% 长期营收",
-          "url": "https://www.aibase.com/zh/news/32716",
-          "source": "Readhub · AI",
+          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub · Trending Today",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T18:24:25.128000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "GitHub · Trending Today",
+        "github"
       ],
       "items": [
         {
-          "id": "fa3ed55fa1bfbba744577426f53f5b537433355e",
-          "title": "特斯拉Optimus人形机器人定档2027年Q4量产，马斯克预计其将贡献公司80%长期营收",
-          "url": "https://www.aibase.com/news/32716",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
-        },
-        {
-          "id": "7cf9a8d4c55c76c61fc2357757248e26452323c9",
-          "title": "特斯拉 Optimus 人形机器人定档 2027 年 Q4 量产，马斯克预计其将贡献公司 80% 长期营收",
-          "url": "https://www.aibase.com/zh/news/32716",
-          "source": "Readhub · AI",
+          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub · Trending Today",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T18:24:25.128000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7403,
-      "importance": 0.7403,
-      "importance_score": 0.7403,
-      "importance_label": "行业动态",
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7094,
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
         "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T09:51:44.484026Z",
-      "latest_at": "2026-12-04T09:51:44.484026Z",
+      "earliest_at": "2026-12-05T18:24:25.128000Z",
+      "latest_at": "2026-12-05T18:33:25.286207Z",
       "primary_item": {
-        "id": "fa3ed55fa1bfbba744577426f53f5b537433355e",
-        "title": "特斯拉Optimus人形机器人定档2027年Q4量产，马斯克预计其将贡献公司80%长期营收",
-        "url": "https://www.aibase.com/news/32716",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
+        "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
       }
     },
     {
-      "story_id": "story_4ffaf2878ad5",
-      "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-      "url": "https://www.aibase.com/news/32710",
-      "primary_url": "https://www.aibase.com/news/32710",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_5e0b8e738453",
+      "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+      "url": "https://mistral.ai/products/vibe",
+      "primary_url": "https://mistral.ai/products/vibe",
+      "source": "mistral.ai",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "67594fe82f8981d715c37366d06e09ced4a81055",
-          "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-          "url": "https://www.aibase.com/news/32710",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
+          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.220000Z"
         },
         {
-          "id": "35805c0bbfb78ab36bbe21bb23eb51400a2d5c8a",
-          "title": "阿里正式向全球开放「百慕大」科研大模型，打破 105 道 MIPLIB 历史纪录",
-          "url": "https://www.aibase.com/zh/news/32710",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Hacker News",
+        "mistral.ai"
       ],
       "items": [
         {
-          "id": "67594fe82f8981d715c37366d06e09ced4a81055",
-          "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-          "url": "https://www.aibase.com/news/32710",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:51:44.484026Z"
+          "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "mistral.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T18:21:43.220000Z"
         },
         {
-          "id": "35805c0bbfb78ab36bbe21bb23eb51400a2d5c8a",
-          "title": "阿里正式向全球开放「百慕大」科研大模型，打破 105 道 MIPLIB 历史纪录",
-          "url": "https://www.aibase.com/zh/news/32710",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "413c32ce2d286254bd18ad60bc65c20f0bffced2",
+          "title": "Mistral Vibe：面向庞大代码库的编程智能体 / Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:38:36Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7403,
-      "importance": 0.7403,
-      "importance_score": 0.7403,
-      "importance_label": "行业动态",
+      "score": 0.5453,
+      "importance": 0.5453,
+      "importance_score": 0.5453,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7094,
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9972,
         "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T09:51:44.484026Z",
-      "latest_at": "2026-12-04T09:51:44.484026Z",
+      "earliest_at": "2026-12-05T15:38:36Z",
+      "latest_at": "2026-12-05T18:21:43.220000Z",
       "primary_item": {
-        "id": "67594fe82f8981d715c37366d06e09ced4a81055",
-        "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-        "url": "https://www.aibase.com/news/32710",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "13f7a4cdf4ca92bf3e49658a177319a88a6b1c1f",
+        "title": "Mistral Vibe：面向庞大代码库的编程智能体",
+        "url": "https://mistral.ai/products/vibe",
+        "source": "mistral.ai",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1201,15 +660,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5651,
-      "importance": 0.5651,
-      "importance_score": 0.5651,
+      "score": 0.5441,
+      "importance": 0.5441,
+      "importance_score": 0.5441,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9686,
+        "recency": 0.8515,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1227,199 +686,239 @@
       }
     },
     {
-      "story_id": "story_977b13d55e77",
-      "title": "Claude 仍会被旧的越狱漏洞骗过",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "primary_url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "source": "spectrum.ieee.org",
+      "story_id": "story_b18daacf4627",
+      "title": "Claude拒绝透露Dario Amodei妻子的信息",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "primary_url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+      "source": "www.reddit.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "spectrum.ieee.org",
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T19:43:42.357000Z"
+          "published_at": "2026-12-05T16:45:57.438000Z"
         },
         {
-          "id": "f92cea63124f2f43406b0262666614b8224f18b4",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
-          "title": "克劳德仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
-          "url": "https://news.ycombinator.com/item?id=50764475",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T18:03:19Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "spectrum.ieee.org"
-      ],
-      "items": [
-        {
-          "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-          "title": "Claude 仍会被旧的越狱漏洞骗过",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "spectrum.ieee.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T19:43:42.357000Z"
-        },
-        {
-          "id": "f92cea63124f2f43406b0262666614b8224f18b4",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Anthropic's Claude Still Falls for Old Jailbreak Exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "e700d9455702efc708fb2e3936ca748da8c86f13",
-          "title": "Claude 仍会被旧的越狱漏洞骗过 / Claude still falls for old jailbreak exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T18:03:19Z"
-        },
-        {
-          "id": "b13c71e1d10b1de41c7e006e1a6982b6c6299b7e",
-          "title": "克劳德仍然沉迷于旧的越狱漏洞 / Claude still falls for old jailbreak exploits",
-          "url": "https://news.ycombinator.com/item?id=50764475",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T18:03:19Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.563,
-      "importance": 0.563,
-      "importance_score": 0.563,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.818,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-04T18:03:19Z",
-      "latest_at": "2026-12-04T19:43:42.357000Z",
-      "primary_item": {
-        "id": "c0bf88cf1c9d2cbe1c6214083d19b138c07843bd",
-        "title": "Claude 仍会被旧的越狱漏洞骗过",
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-        "source": "spectrum.ieee.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4fbff6def512",
-      "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-      "url": "https://www.aibase.com/news/32707",
-      "primary_url": "https://www.aibase.com/news/32707",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
-          "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-          "url": "https://www.aibase.com/news/32707",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:43:44.484026Z"
-        },
-        {
-          "id": "02e5b86e40293af743ea86c9c425750ed6aff402",
-          "title": "Anthropic股票将于12月21日纳入纳斯达克100指数",
-          "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T14:05:34.388000Z"
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "finance.yahoo.com"
+        "Hacker News",
+        "www.reddit.com"
       ],
       "items": [
         {
-          "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
-          "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-          "url": "https://www.aibase.com/news/32707",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:43:44.484026Z"
-        },
-        {
-          "id": "02e5b86e40293af743ea86c9c425750ed6aff402",
-          "title": "Anthropic股票将于12月21日纳入纳斯达克100指数",
-          "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
-          "source": "finance.yahoo.com",
+          "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "www.reddit.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T14:05:34.388000Z"
+          "published_at": "2026-12-05T16:45:57.438000Z"
+        },
+        {
+          "id": "ff64d7ff24e092dc003bf488289dffa8b34729cd",
+          "title": "Claude拒绝透露Dario Amodei妻子的信息 / Claude refuses to share information on Dario Amodei's wife",
+          "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T14:04:26Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.74,
-      "importance": 0.74,
-      "importance_score": 0.74,
-      "importance_label": "行业动态",
+      "score": 0.5412,
+      "importance": 0.5412,
+      "importance_score": 0.5412,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.708,
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9745,
         "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T09:43:44.484026Z",
-      "latest_at": "2026-12-04T14:05:34.388000Z",
+      "earliest_at": "2026-12-05T14:04:26Z",
+      "latest_at": "2026-12-05T16:45:57.438000Z",
       "primary_item": {
-        "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
-        "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-        "url": "https://www.aibase.com/news/32707",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "aa7c573148567ee8b96b881f5eb2295d7d842a74",
+        "title": "Claude拒绝透露Dario Amodei妻子的信息",
+        "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario",
+        "source": "www.reddit.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_86a1855f68b8",
+      "title": "一位津巴布韦作家斩获一项享有盛誉的文学奖，随后却遭到人工智能相关指控 - NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "primary_url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+      "source": "www.npr.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e0294354fa5482ae01817495344511ae1267f359",
+          "title": "一位津巴布韦作家斩获一项享有盛誉的文学奖，随后却遭到人工智能相关指控 - NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T15:41:36.966000Z"
+        },
+        {
+          "id": "6f105ee2f920db90260cd405eecbd72acf2a4fb7",
+          "title": "一位津巴布韦作家赢得了著名文学奖，随后却遭到使用人工智能的指控 - NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T15:41:36.925000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.npr.org"
+      ],
+      "items": [
+        {
+          "id": "e0294354fa5482ae01817495344511ae1267f359",
+          "title": "一位津巴布韦作家斩获一项享有盛誉的文学奖，随后却遭到人工智能相关指控 - NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T15:41:36.966000Z"
+        },
+        {
+          "id": "6f105ee2f920db90260cd405eecbd72acf2a4fb7",
+          "title": "一位津巴布韦作家赢得了著名文学奖，随后却遭到使用人工智能的指控 - NPR",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T15:41:36.925000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5385,
+      "importance": 0.5385,
+      "importance_score": 0.5385,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9595,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T15:41:36.925000Z",
+      "latest_at": "2026-12-05T15:41:36.966000Z",
+      "primary_item": {
+        "id": "e0294354fa5482ae01817495344511ae1267f359",
+        "title": "一位津巴布韦作家斩获一项享有盛誉的文学奖，随后却遭到人工智能相关指控 - NPR",
+        "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+        "source": "www.npr.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_e6ea7913a4d2",
+      "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "primary_url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:34:07Z"
+        },
+        {
+          "id": "c968c3efd5aa460874099e067294d69b52451600",
+          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "url": "https://news.ycombinator.com/item?id=50774533",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T15:34:07Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T15:34:07Z"
+        },
+        {
+          "id": "c968c3efd5aa460874099e067294d69b52451600",
+          "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+          "url": "https://news.ycombinator.com/item?id=50774533",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T15:34:07Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5382,
+      "importance": 0.5382,
+      "importance_score": 0.5382,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9578,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T15:34:07Z",
+      "latest_at": "2026-12-05T15:34:07Z",
+      "primary_item": {
+        "id": "2d29ec593df831595dabe22e8ac560dac6eff10a",
+        "title": "对加拿大政府的人工智能网络攻击使国防变得脆弱 / AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
@@ -1495,15 +994,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5573,
-      "importance": 0.5573,
-      "importance_score": 0.5573,
+      "score": 0.5372,
+      "importance": 0.5372,
+      "importance_score": 0.5372,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9248,
+        "recency": 0.8131,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1521,120 +1020,594 @@
       }
     },
     {
-      "story_id": "story_4f5bd0c1e552",
-      "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "primary_url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "source": "www.theguardian.com",
+      "story_id": "story_d4e42c838f10",
+      "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免” - Reuters",
+      "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05",
+      "primary_url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05",
+      "source": "www.reuters.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "source": "www.theguardian.com",
+          "id": "d30570a7580966b06b5a4155bd134aed070bf24a",
+          "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免” - Reuters",
+          "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05",
+          "source": "www.reuters.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T16:45:40.109000Z"
+          "published_at": "2026-12-05T15:09:46.302000Z"
         },
         {
-          "id": "4afeb7bfb50c7a42786c8d8753e3826cc7e9b94e",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T16:00:00Z"
-        },
-        {
-          "id": "cc938b5171c96ca0100dcd8a7348d7592cc61b04",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-04T13:52:04Z"
-        },
-        {
-          "id": "341ce77d9d6c1fe2f80556e8fb00cbd9479a7bcc",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "url": "https://news.ycombinator.com/item?id=50760716",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-04T13:52:04Z"
+          "id": "570533ad70e77d0f7370d56e3717ae5fc8ca4484",
+          "title": "英国军情六处负责人警告人工智能带来的危险，称与俄罗斯的冲突并非“不可避免”",
+          "url": "https://reut.rs/4BfawbQ",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T12:29:36.559000Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "Slashdot",
-        "hackernews",
-        "www.theguardian.com"
+        "reut.rs",
+        "www.reuters.com"
       ],
       "items": [
         {
-          "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-          "source": "www.theguardian.com",
+          "id": "d30570a7580966b06b5a4155bd134aed070bf24a",
+          "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免” - Reuters",
+          "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05",
+          "source": "www.reuters.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-04T16:45:40.109000Z"
+          "published_at": "2026-12-05T15:09:46.302000Z"
         },
         {
-          "id": "4afeb7bfb50c7a42786c8d8753e3826cc7e9b94e",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears Over OpenAI Missing Revenue Targets Prompt Tech Sell-Off",
-          "url": "https://slashdot.org/story/26/12/04/1532212/fears-over-openai-missing-revenue-targets-prompt-tech-sell-off",
-          "source": "Slashdot",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-04T16:00:00Z"
+          "id": "570533ad70e77d0f7370d56e3717ae5fc8ca4484",
+          "title": "英国军情六处负责人警告人工智能带来的危险，称与俄罗斯的冲突并非“不可避免”",
+          "url": "https://reut.rs/4BfawbQ",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T12:29:36.559000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5372,
+      "importance": 0.5372,
+      "importance_score": 0.5372,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9522,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T12:29:36.559000Z",
+      "latest_at": "2026-12-05T15:09:46.302000Z",
+      "primary_item": {
+        "id": "d30570a7580966b06b5a4155bd134aed070bf24a",
+        "title": "英国军情六处负责人警告人工智能带来危险，称与俄罗斯的冲突并非“不可避免” - Reuters",
+        "url": "https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05",
+        "source": "www.reuters.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_e79d819d6915",
+      "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "primary_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "source": "www.newscientist.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "www.newscientist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:41:34.468000Z"
         },
         {
-          "id": "cc938b5171c96ca0100dcd8a7348d7592cc61b04",
-          "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+          "id": "b09929d544200480bcf48b4531944d5408e8a70c",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-04T13:52:04Z"
+          "published_at": "2026-12-04T22:01:24Z"
         },
         {
-          "id": "341ce77d9d6c1fe2f80556e8fb00cbd9479a7bcc",
-          "title": "对 OpenAI 未能实现收入目标的担忧引发科技股抛售 / Fears over OpenAI missing revenue targets prompt tech sell-off",
-          "url": "https://news.ycombinator.com/item?id=50760716",
+          "id": "f37f5f356161936fbf2d564762533e07050d31a7",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://news.ycombinator.com/item?id=50767519",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-04T13:52:04Z"
+          "published_at": "2026-12-04T22:01:24Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5569,
-      "importance": 0.5569,
-      "importance_score": 0.5569,
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.newscientist.com"
+      ],
+      "items": [
+        {
+          "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "www.newscientist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:41:34.468000Z"
+        },
+        {
+          "id": "b09929d544200480bcf48b4531944d5408e8a70c",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T22:01:24Z"
+        },
+        {
+          "id": "f37f5f356161936fbf2d564762533e07050d31a7",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://news.ycombinator.com/item?id=50767519",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T22:01:24Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.536,
+      "importance": 0.536,
+      "importance_score": 0.536,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7837,
-        "story_heat": 0.75
+        "recency": 0.8068,
+        "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-04T13:52:04Z",
-      "latest_at": "2026-12-04T16:45:40.109000Z",
+      "earliest_at": "2026-12-04T22:01:24Z",
+      "latest_at": "2026-12-05T03:41:34.468000Z",
       "primary_item": {
-        "id": "1e569ed9325356ea0408a4ed9f1d6051c4be6a87",
-        "title": "对 OpenAI 未能达到营收目标的担忧引发科技股抛售",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "source": "www.theguardian.com",
+        "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+        "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+        "source": "www.newscientist.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_7c08f69e9a61",
+      "title": "只是知道一些东西。 （或者，如何在机器学习博士学位中取得成功） / Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "1f9221e7c862a756b51e1df518a2a7c1a559e13c",
+          "title": "只是知道一些东西。 （或者，如何在机器学习博士学位中取得成功） / Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "9283e4c530319d613331223da738e3ba7f747c4c",
+          "title": "只是知道一些东西。 （或者，如何在机器学习博士学位中取得成功） / Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "1f9221e7c862a756b51e1df518a2a7c1a559e13c",
+          "title": "只是知道一些东西。 （或者，如何在机器学习博士学位中取得成功） / Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        },
+        {
+          "id": "9283e4c530319d613331223da738e3ba7f747c4c",
+          "title": "只是知道一些东西。 （或者，如何在机器学习博士学位中取得成功） / Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+          "url": "https://news.ycombinator.com/item?id=50773386",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5334,
+      "importance": 0.5334,
+      "importance_score": 0.5334,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9311,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T13:36:57Z",
+      "latest_at": "2026-12-05T13:36:57Z",
+      "primary_item": {
+        "id": "1f9221e7c862a756b51e1df518a2a7c1a559e13c",
+        "title": "只是知道一些东西。 （或者，如何在机器学习博士学位中取得成功） / Just know stuff. (Or, how to achieve success in a machine learning PhD)",
+        "url": "https://kidger.site/thoughts/just-know-stuff",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_2ced144ca303",
+      "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+      "url": "https://echo.ls/dots-cwc",
+      "primary_url": "https://echo.ls/dots-cwc",
+      "source": "echo.ls",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "echo.ls",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:05:36.752000Z"
+        },
+        {
+          "id": "0254f9e5f8442253515f5a45622b9dd31012a1cd",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T00:32:42Z"
+        },
+        {
+          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
+          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://news.ycombinator.com/item?id=50768834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T00:32:42Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "echo.ls",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "echo.ls",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:05:36.752000Z"
+        },
+        {
+          "id": "0254f9e5f8442253515f5a45622b9dd31012a1cd",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T00:32:42Z"
+        },
+        {
+          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
+          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://news.ycombinator.com/item?id=50768834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T00:32:42Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5327,
+      "importance": 0.5327,
+      "importance_score": 0.5327,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7884,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T00:32:42Z",
+      "latest_at": "2026-12-05T02:05:36.752000Z",
+      "primary_item": {
+        "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+        "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+        "url": "https://echo.ls/dots-cwc",
+        "source": "echo.ls",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_bcd077b20f26",
+      "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "primary_url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "andonlabs.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "390c2bc30ddc99c43cdcb36472ddc60c1af1d324",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "andonlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:17:32.063000Z"
+        },
+        {
+          "id": "d004769c073ef2cd12c4991c0819565103f136d0",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试 / Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T01:02:50Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "andonlabs.com"
+      ],
+      "items": [
+        {
+          "id": "390c2bc30ddc99c43cdcb36472ddc60c1af1d324",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "andonlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:17:32.063000Z"
+        },
+        {
+          "id": "d004769c073ef2cd12c4991c0819565103f136d0",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试 / Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T01:02:50Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5233,
+      "importance": 0.5233,
+      "importance_score": 0.5233,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8748,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T01:02:50Z",
+      "latest_at": "2026-12-05T09:17:32.063000Z",
+      "primary_item": {
+        "id": "390c2bc30ddc99c43cdcb36472ddc60c1af1d324",
+        "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "source": "andonlabs.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_5be331ecdca1",
+      "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "primary_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "www.bbc.co.uk",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T06:53:27.828000Z"
+        },
+        {
+          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T06:46:26Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "BBC News",
+        "www.bbc.co.uk"
+      ],
+      "items": [
+        {
+          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T06:53:27.828000Z"
+        },
+        {
+          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T06:46:26Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5179,
+      "importance": 0.5179,
+      "importance_score": 0.5179,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.845,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T06:46:26Z",
+      "latest_at": "2026-12-05T06:53:27.828000Z",
+      "primary_item": {
+        "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+        "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "source": "www.bbc.co.uk",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_9b8780536da6",
+      "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "primary_url": "https://github.com/figma/mcp-server-guide",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "884145f6ff12966d66cac1d8e0ed6bdab3c4ab10",
+          "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "5ecb478972f4dbcbacae9b3e2b7dd1400eef027f",
+          "title": "Figma / mcp 服务器指南 / figma /      mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T18:24:25.128000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "884145f6ff12966d66cac1d8e0ed6bdab3c4ab10",
+          "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "5ecb478972f4dbcbacae9b3e2b7dd1400eef027f",
+          "title": "Figma / mcp 服务器指南 / figma /      mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T18:24:25.128000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T18:24:25.128000Z",
+      "latest_at": "2026-12-05T18:33:25.286207Z",
+      "primary_item": {
+        "id": "884145f6ff12966d66cac1d8e0ed6bdab3c4ab10",
+        "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+        "url": "https://github.com/figma/mcp-server-guide",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
       }
     }
   ]
