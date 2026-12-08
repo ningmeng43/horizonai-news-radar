@@ -1,8 +1,132 @@
 {
-  "generated_at": "2026-12-08T04:53:35.102661Z",
+  "generated_at": "2026-12-08T16:08:08.858876Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_9d8294588bf0",
+      "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "primary_url": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+          "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T05:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+          "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T05:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8253,
+      "importance": 0.8253,
+      "importance_score": 0.8253,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8515,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T05:00:00Z",
+      "latest_at": "2026-12-08T05:00:00Z",
+      "primary_item": {
+        "id": "63dbd623c27be86d5340846182c223e5ec9a12f9",
+        "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_58b934a41ffd",
+      "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "primary_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8226,
+      "importance": 0.8226,
+      "importance_score": 0.8226,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7921,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T00:00:00Z",
+      "latest_at": "2026-12-08T00:00:00Z",
+      "primary_item": {
+        "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+        "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
     {
       "story_id": "story_84c676fec84a",
       "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -38,15 +162,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8298,
-      "importance": 0.8298,
-      "importance_score": 0.8298,
+      "score": 0.8068,
+      "importance": 0.8068,
+      "importance_score": 0.8068,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.93,
-        "recency": 0.8544,
+        "recency": 0.7264,
         "story_heat": 0.0
       },
       "category": "official",
@@ -100,15 +224,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8234,
-      "importance": 0.8234,
-      "importance_score": 0.8234,
+      "score": 0.8007,
+      "importance": 0.8007,
+      "importance_score": 0.8007,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8411,
+        "recency": 0.715,
         "story_heat": 0.0
       },
       "category": "official",
@@ -128,21 +252,21 @@
       }
     },
     {
-      "story_id": "story_0824365a41f6",
-      "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-      "url": "https://www.aibase.com/news/32753",
-      "primary_url": "https://www.aibase.com/news/32753",
+      "story_id": "story_cdbc5a12eb17",
+      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+      "url": "https://www.aibase.com/news/32777",
+      "primary_url": "https://www.aibase.com/news/32777",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c4af1039a28b6ec9e99cf0b59f4a23d8448329ce",
-          "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-          "url": "https://www.aibase.com/news/32753",
+          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "url": "https://www.aibase.com/news/32777",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T16:08:08.858876Z"
         }
       ],
       "source_count": 1,
@@ -151,13 +275,13 @@
       ],
       "items": [
         {
-          "id": "c4af1039a28b6ec9e99cf0b59f4a23d8448329ce",
-          "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-          "url": "https://www.aibase.com/news/32753",
+          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+          "url": "https://www.aibase.com/news/32777",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T16:08:08.858876Z"
         }
       ],
       "item_count": 1,
@@ -178,32 +302,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "earliest_at": "2026-12-08T16:08:08.858876Z",
+      "latest_at": "2026-12-08T16:08:08.858876Z",
       "primary_item": {
-        "id": "c4af1039a28b6ec9e99cf0b59f4a23d8448329ce",
-        "title": "150 余项成果刷屏顶会！英伟达凭开源推理模型摘NeurIPS最佳论文",
-        "url": "https://www.aibase.com/news/32753",
+        "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
+        "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
+        "url": "https://www.aibase.com/news/32777",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_af3e9055fbae",
-      "title": "AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据",
-      "url": "https://www.aibase.com/news/32752",
-      "primary_url": "https://www.aibase.com/news/32752",
+      "story_id": "story_89f6c3a28606",
+      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+      "url": "https://www.aibase.com/news/32776",
+      "primary_url": "https://www.aibase.com/news/32776",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1b0e78c1aaeb4f4c730ba02b97599d1fc4e15819",
-          "title": "AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据",
-          "url": "https://www.aibase.com/news/32752",
+          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "url": "https://www.aibase.com/news/32776",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T16:08:08.858876Z"
         }
       ],
       "source_count": 1,
@@ -212,13 +336,13 @@
       ],
       "items": [
         {
-          "id": "1b0e78c1aaeb4f4c730ba02b97599d1fc4e15819",
-          "title": "AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据",
-          "url": "https://www.aibase.com/news/32752",
+          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+          "url": "https://www.aibase.com/news/32776",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T16:08:08.858876Z"
         }
       ],
       "item_count": 1,
@@ -239,32 +363,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "earliest_at": "2026-12-08T16:08:08.858876Z",
+      "latest_at": "2026-12-08T16:08:08.858876Z",
       "primary_item": {
-        "id": "1b0e78c1aaeb4f4c730ba02b97599d1fc4e15819",
-        "title": "AI 巨头联手破壁！英伟达、微软与 OpenAI 组盟打通智能体数据",
-        "url": "https://www.aibase.com/news/32752",
+        "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
+        "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
+        "url": "https://www.aibase.com/news/32776",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_0afcc1b0750e",
-      "title": "AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩",
-      "url": "https://www.aibase.com/news/32750",
-      "primary_url": "https://www.aibase.com/news/32750",
+      "story_id": "story_c2790198dc99",
+      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+      "url": "https://www.aibase.com/news/32775",
+      "primary_url": "https://www.aibase.com/news/32775",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "cd6cd985cb44eed247eaa0d746948602bb4c4c5b",
-          "title": "AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩",
-          "url": "https://www.aibase.com/news/32750",
+          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
+          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "url": "https://www.aibase.com/news/32775",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T16:08:08.858876Z"
         }
       ],
       "source_count": 1,
@@ -273,13 +397,13 @@
       ],
       "items": [
         {
-          "id": "cd6cd985cb44eed247eaa0d746948602bb4c4c5b",
-          "title": "AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩",
-          "url": "https://www.aibase.com/news/32750",
+          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
+          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+          "url": "https://www.aibase.com/news/32775",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T16:08:08.858876Z"
         }
       ],
       "item_count": 1,
@@ -300,32 +424,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "earliest_at": "2026-12-08T16:08:08.858876Z",
+      "latest_at": "2026-12-08T16:08:08.858876Z",
       "primary_item": {
-        "id": "cd6cd985cb44eed247eaa0d746948602bb4c4c5b",
-        "title": "AI 聊天机器人该报警吗？OpenAI 申请驳回校园枪击诉讼引法律激辩",
-        "url": "https://www.aibase.com/news/32750",
+        "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
+        "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
+        "url": "https://www.aibase.com/news/32775",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_99a20cdeb379",
-      "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-      "url": "https://www.aibase.com/news/32756",
-      "primary_url": "https://www.aibase.com/news/32756",
+      "story_id": "story_bbe6276c34d2",
+      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+      "url": "https://www.aibase.com/news/32773",
+      "primary_url": "https://www.aibase.com/news/32773",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
-          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-          "url": "https://www.aibase.com/news/32756",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:47:08.858876Z"
         }
       ],
       "source_count": 1,
@@ -334,26 +458,26 @@
       ],
       "items": [
         {
-          "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
-          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-          "url": "https://www.aibase.com/news/32756",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:47:08.858876Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7667,
+      "importance": 0.7667,
+      "importance_score": 0.7667,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.995,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -361,12 +485,73 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "earliest_at": "2026-12-08T15:47:08.858876Z",
+      "latest_at": "2026-12-08T15:47:08.858876Z",
       "primary_item": {
-        "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
-        "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
-        "url": "https://www.aibase.com/news/32756",
+        "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+        "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+        "url": "https://www.aibase.com/news/32773",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_17e89419e72c",
+      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+      "url": "https://www.aibase.com/news/32772",
+      "primary_url": "https://www.aibase.com/news/32772",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+          "url": "https://www.aibase.com/news/32772",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T15:33:08.858876Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+          "url": "https://www.aibase.com/news/32772",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T15:33:08.858876Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7661,
+      "importance": 0.7661,
+      "importance_score": 0.7661,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9916,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T15:33:08.858876Z",
+      "latest_at": "2026-12-08T15:33:08.858876Z",
+      "primary_item": {
+        "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+        "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+        "url": "https://www.aibase.com/news/32772",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -532,15 +717,15 @@
       ],
       "item_count": 8,
       "duplicate_count": 8,
-      "score": 0.6692,
-      "importance": 0.6692,
-      "importance_score": 0.6692,
+      "score": 0.6422,
+      "importance": 0.6422,
+      "importance_score": 0.6422,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.8501,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -558,21 +743,21 @@
       }
     },
     {
-      "story_id": "story_4e2db606ca3f",
-      "title": "OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为",
-      "url": "https://www.aibase.com/news/32748",
-      "primary_url": "https://www.aibase.com/news/32748",
+      "story_id": "story_d5bb14704cef",
+      "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+      "url": "https://www.aibase.com/news/32771",
+      "primary_url": "https://www.aibase.com/news/32771",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5cfbf7cf3c8c874dcaa36f606dd2f149d8989b26",
-          "title": "OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为",
-          "url": "https://www.aibase.com/news/32748",
+          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "url": "https://www.aibase.com/news/32771",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:30:08.858876Z"
         }
       ],
       "source_count": 1,
@@ -581,26 +766,26 @@
       ],
       "items": [
         {
-          "id": "5cfbf7cf3c8c874dcaa36f606dd2f149d8989b26",
-          "title": "OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为",
-          "url": "https://www.aibase.com/news/32748",
+          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "url": "https://www.aibase.com/news/32771",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:30:08.858876Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.766,
+      "importance": 0.766,
+      "importance_score": 0.766,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9909,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -608,32 +793,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "earliest_at": "2026-12-08T15:30:08.858876Z",
+      "latest_at": "2026-12-08T15:30:08.858876Z",
       "primary_item": {
-        "id": "5cfbf7cf3c8c874dcaa36f606dd2f149d8989b26",
-        "title": "OpenAI请求驳回校园枪击案诉讼，称无义务向警方报告ChatGPT用户行为",
-        "url": "https://www.aibase.com/news/32748",
+        "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+        "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+        "url": "https://www.aibase.com/news/32771",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_b71375856ad1",
-      "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-      "url": "https://www.aibase.com/news/32754",
-      "primary_url": "https://www.aibase.com/news/32754",
+      "story_id": "story_056c2efa4f07",
+      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+      "url": "https://www.aibase.com/news/32768",
+      "primary_url": "https://www.aibase.com/news/32768",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
-          "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-          "url": "https://www.aibase.com/news/32754",
+          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+          "url": "https://www.aibase.com/news/32768",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:08:08.858876Z"
         }
       ],
       "source_count": 1,
@@ -642,26 +827,26 @@
       ],
       "items": [
         {
-          "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
-          "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-          "url": "https://www.aibase.com/news/32754",
+          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+          "url": "https://www.aibase.com/news/32768",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:08:08.858876Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -669,32 +854,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "earliest_at": "2026-12-08T15:08:08.858876Z",
+      "latest_at": "2026-12-08T15:08:08.858876Z",
       "primary_item": {
-        "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
-        "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
-        "url": "https://www.aibase.com/news/32754",
+        "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+        "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+        "url": "https://www.aibase.com/news/32768",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_35f9a62846a0",
-      "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-      "url": "https://www.aibase.com/news/32759",
-      "primary_url": "https://www.aibase.com/news/32759",
+      "story_id": "story_9dc9732bcb84",
+      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+      "url": "https://www.aibase.com/news/32770",
+      "primary_url": "https://www.aibase.com/news/32770",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "url": "https://www.aibase.com/news/32759",
+          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+          "url": "https://www.aibase.com/news/32770",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:08:08.858876Z"
         }
       ],
       "source_count": 1,
@@ -703,26 +888,26 @@
       ],
       "items": [
         {
-          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-          "url": "https://www.aibase.com/news/32759",
+          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+          "url": "https://www.aibase.com/news/32770",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
+          "published_at": "2026-12-08T15:08:08.858876Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.765,
+      "importance": 0.765,
+      "importance_score": 0.765,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9857,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -730,129 +915,484 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "earliest_at": "2026-12-08T15:08:08.858876Z",
+      "latest_at": "2026-12-08T15:08:08.858876Z",
       "primary_item": {
-        "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
-        "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
-        "url": "https://www.aibase.com/news/32759",
+        "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+        "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+        "url": "https://www.aibase.com/news/32770",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_c23e5b105743",
-      "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "primary_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "source": "vitalik.eth.limo",
-      "source_name": "Buzzing",
+      "story_id": "story_1261f03c93da",
+      "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "primary_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "source": "github",
+      "source_name": "NewsNow",
       "sources": [
         {
-          "id": "253c8f415d1303c9ffb113cb9b591fb278d03e0b",
-          "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T00:29:33.351000Z"
-        },
-        {
-          "id": "16bdd0b434b7433d6ed494cd6e5d1eabb7ced1c2",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T14:05:41.066000Z"
-        },
-        {
-          "id": "7b598eb0d8445069e08ceea354200c52008fa896",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T07:08:03Z"
-        },
-        {
-          "id": "63448ea186b994de543ec8f60e3c69abd53f6f96",
-          "title": "人工智能数学是什么样的：探究 sub-n-log-n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "url": "https://news.ycombinator.com/item?id=50792109",
-          "source": "hackernews",
+          "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
+          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "github",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-07T07:08:03Z"
+          "published_at": "2026-12-08T16:11:40.702000Z"
+        },
+        {
+          "id": "92c287bceaa2847e205f847ad850224aac18b026",
+          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 / ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
-      "source_count": 4,
+      "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "vitalik.eth.limo"
+        "GitHub · Trending Today",
+        "github"
       ],
       "items": [
         {
-          "id": "253c8f415d1303c9ffb113cb9b591fb278d03e0b",
-          "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T00:29:33.351000Z"
-        },
-        {
-          "id": "16bdd0b434b7433d6ed494cd6e5d1eabb7ced1c2",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "vitalik.eth.limo",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T14:05:41.066000Z"
-        },
-        {
-          "id": "7b598eb0d8445069e08ceea354200c52008fa896",
-          "title": "AI 数学是什么样的：一窥次 n log n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T07:08:03Z"
-        },
-        {
-          "id": "63448ea186b994de543ec8f60e3c69abd53f6f96",
-          "title": "人工智能数学是什么样的：探究 sub-n-log-n 乘法算法 / What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-          "url": "https://news.ycombinator.com/item?id=50792109",
-          "source": "hackernews",
+          "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
+          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "github",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-07T07:08:03Z"
+          "published_at": "2026-12-08T16:11:40.702000Z"
+        },
+        {
+          "id": "92c287bceaa2847e205f847ad850224aac18b026",
+          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 / ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5847,
-      "importance": 0.5847,
-      "importance_score": 0.5847,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9384,
-        "story_heat": 0.75
+        "recency": 1.0,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-07T07:08:03Z",
-      "latest_at": "2026-12-08T00:29:33.351000Z",
+      "earliest_at": "2026-12-08T16:08:08.858876Z",
+      "latest_at": "2026-12-08T16:11:40.702000Z",
       "primary_item": {
-        "id": "253c8f415d1303c9ffb113cb9b591fb278d03e0b",
-        "title": "AI 数学是什么样的：深入了解次 n log n 乘法算法",
-        "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-        "source": "vitalik.eth.limo",
+        "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
+        "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "source": "github",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_f3e4e262f5f6",
+      "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
+      "url": "https://github.com/jin-su-choi/activity-observer",
+      "primary_url": "https://github.com/jin-su-choi/activity-observer",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "76bab1cd37875948811e83b52fc4b8eaee792f58",
+          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
+          "url": "https://github.com/jin-su-choi/activity-observer",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T15:40:45.988000Z"
+        },
+        {
+          "id": "8c6baf1c5eb45b70002517ffd7f0494797c2ae0b",
+          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac / Show HN: Let Codex or Claude Code help protect your Mac",
+          "url": "https://github.com/jin-su-choi/activity-observer",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-08T15:30:45Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "github.com"
+      ],
+      "items": [
+        {
+          "id": "76bab1cd37875948811e83b52fc4b8eaee792f58",
+          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
+          "url": "https://github.com/jin-su-choi/activity-observer",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T15:40:45.988000Z"
+        },
+        {
+          "id": "8c6baf1c5eb45b70002517ffd7f0494797c2ae0b",
+          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac / Show HN: Let Codex or Claude Code help protect your Mac",
+          "url": "https://github.com/jin-su-choi/activity-observer",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-08T15:30:45Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5446,
+      "importance": 0.5446,
+      "importance_score": 0.5446,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9934,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-08T15:30:45Z",
+      "latest_at": "2026-12-08T15:40:45.988000Z",
+      "primary_item": {
+        "id": "76bab1cd37875948811e83b52fc4b8eaee792f58",
+        "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
+        "url": "https://github.com/jin-su-choi/activity-observer",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_0496106f7232",
+      "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+      "primary_url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+      "source": "finance.yahoo.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "cd6fa0ecade6ee6496cf8af04b258a5eeabaca16",
+          "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T15:40:50.695000Z"
+        },
+        {
+          "id": "5a67922a8193e69f4c60d17b86d709c3516a0452",
+          "title": "微软：政府应有权封禁“危险”的 AI 模型",
+          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:20:32.590000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "finance.yahoo.com"
+      ],
+      "items": [
+        {
+          "id": "cd6fa0ecade6ee6496cf8af04b258a5eeabaca16",
+          "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T15:40:50.695000Z"
+        },
+        {
+          "id": "5a67922a8193e69f4c60d17b86d709c3516a0452",
+          "title": "微软：政府应有权封禁“危险”的 AI 模型",
+          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:20:32.590000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5446,
+      "importance": 0.5446,
+      "importance_score": 0.5446,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9935,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-08T14:20:32.590000Z",
+      "latest_at": "2026-12-08T15:40:50.695000Z",
+      "primary_item": {
+        "id": "cd6fa0ecade6ee6496cf8af04b258a5eeabaca16",
+        "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
+        "source": "finance.yahoo.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_aaf1282654fe",
+      "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
+      "url": "https://reut.rs/4CPEV1T",
+      "primary_url": "https://reut.rs/4CPEV1T",
+      "source": "reut.rs",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "da4354427bf2fbd99bd511ec1afa40043de171cf",
+          "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
+          "url": "https://reut.rs/4CPEV1T",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:53:05.101000Z"
+        },
+        {
+          "id": "037a6303638c3cbabb8940888d7a513d681f8f37",
+          "title": "英国计划将《在线安全法》扩大适用至独立AI聊天机器人",
+          "url": "https://reut.rs/4CPEV1T",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:53:05.010000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "reut.rs"
+      ],
+      "items": [
+        {
+          "id": "da4354427bf2fbd99bd511ec1afa40043de171cf",
+          "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
+          "url": "https://reut.rs/4CPEV1T",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:53:05.101000Z"
+        },
+        {
+          "id": "037a6303638c3cbabb8940888d7a513d681f8f37",
+          "title": "英国计划将《在线安全法》扩大适用至独立AI聊天机器人",
+          "url": "https://reut.rs/4CPEV1T",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:53:05.010000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5426,
+      "importance": 0.5426,
+      "importance_score": 0.5426,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9821,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-08T14:53:05.010000Z",
+      "latest_at": "2026-12-08T14:53:05.101000Z",
+      "primary_item": {
+        "id": "da4354427bf2fbd99bd511ec1afa40043de171cf",
+        "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
+        "url": "https://reut.rs/4CPEV1T",
+        "source": "reut.rs",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_efa336573197",
+      "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
+      "url": "https://carol-lyh.github.io/Jeveration",
+      "primary_url": "https://carol-lyh.github.io/Jeveration",
+      "source": "carol-lyh.github.io",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8b1f9916844c0fd97593e2b40cc9fc5b02032f6c",
+          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
+          "url": "https://carol-lyh.github.io/Jeveration",
+          "source": "carol-lyh.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:20:30.514000Z"
+        },
+        {
+          "id": "4cbfa1763d05614a113626e44d0f016f1c5b5ff8",
+          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策 / Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "url": "https://carol-lyh.github.io/Jeveration",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-08T07:54:20Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "carol-lyh.github.io"
+      ],
+      "items": [
+        {
+          "id": "8b1f9916844c0fd97593e2b40cc9fc5b02032f6c",
+          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
+          "url": "https://carol-lyh.github.io/Jeveration",
+          "source": "carol-lyh.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T14:20:30.514000Z"
+        },
+        {
+          "id": "4cbfa1763d05614a113626e44d0f016f1c5b5ff8",
+          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策 / Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "url": "https://carol-lyh.github.io/Jeveration",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-08T07:54:20Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5412,
+      "importance": 0.5412,
+      "importance_score": 0.5412,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9744,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-08T07:54:20Z",
+      "latest_at": "2026-12-08T14:20:30.514000Z",
+      "primary_item": {
+        "id": "8b1f9916844c0fd97593e2b40cc9fc5b02032f6c",
+        "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
+        "url": "https://carol-lyh.github.io/Jeveration",
+        "source": "carol-lyh.github.io",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_348a60d4cf8c",
+      "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
+      "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+      "primary_url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+      "source": "www.ft.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "4ca4d33508d140ae1aec0a8eb91b00432285dbd0",
+          "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
+          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T13:48:34.498000Z"
+        },
+        {
+          "id": "52e0be7bb74e6a8417851a6c06ef1f503519c6d2",
+          "title": "微软总裁称，美国议员正“梦游般”走向AI灾难",
+          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T12:28:44.234000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "4ca4d33508d140ae1aec0a8eb91b00432285dbd0",
+          "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
+          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T13:48:34.498000Z"
+        },
+        {
+          "id": "52e0be7bb74e6a8417851a6c06ef1f503519c6d2",
+          "title": "微软总裁称，美国议员正“梦游般”走向AI灾难",
+          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-08T12:28:44.234000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5399,
+      "importance": 0.5399,
+      "importance_score": 0.5399,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.967,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-08T12:28:44.234000Z",
+      "latest_at": "2026-12-08T13:48:34.498000Z",
+      "primary_item": {
+        "id": "4ca4d33508d140ae1aec0a8eb91b00432285dbd0",
+        "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
+        "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
+        "source": "www.ft.com",
         "source_name": "Buzzing"
       }
     },
@@ -929,15 +1469,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.563,
-      "importance": 0.563,
-      "importance_score": 0.563,
+      "score": 0.5372,
+      "importance": 0.5372,
+      "importance_score": 0.5372,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9567,
+        "recency": 0.8133,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -951,657 +1491,6 @@
         "title": "Show HN: Frostbyte——为你和 Claude Code 打造的轻量级 Linear 替代品",
         "url": "https://getfrostbyte.dev/?via=hn",
         "source": "getfrostbyte.dev",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_d4327896f5ce",
-      "title": "Ask HN: AI“技能”是否无关紧要？",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "primary_url": "https://news.ycombinator.com/item?id=50796504",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c646eba202496be5d12c3d80fe01329458194f18",
-          "title": "Ask HN: AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T23:41:28.151000Z"
-        },
-        {
-          "id": "2c0a312c3244204b189ae558a888faaf0dc97d49",
-          "title": "AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T15:42:03.244000Z"
-        },
-        {
-          "id": "90401aabd4d5cabd1167fd673102252a67e9cb25",
-          "title": "AI“技能”是否无关紧要？ / Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T15:39:06Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "c646eba202496be5d12c3d80fe01329458194f18",
-          "title": "Ask HN: AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T23:41:28.151000Z"
-        },
-        {
-          "id": "2c0a312c3244204b189ae558a888faaf0dc97d49",
-          "title": "AI“技能”是否无关紧要？",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T15:42:03.244000Z"
-        },
-        {
-          "id": "90401aabd4d5cabd1167fd673102252a67e9cb25",
-          "title": "AI“技能”是否无关紧要？ / Ask HN: Is AI \"Skill\" Irrelevant?",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T15:39:06Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5578,
-      "importance": 0.5578,
-      "importance_score": 0.5578,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9276,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T15:39:06Z",
-      "latest_at": "2026-12-07T23:41:28.151000Z",
-      "primary_item": {
-        "id": "c646eba202496be5d12c3d80fe01329458194f18",
-        "title": "Ask HN: AI“技能”是否无关紧要？",
-        "url": "https://news.ycombinator.com/item?id=50796504",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_3a194c4d2c2d",
-      "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-      "url": "https://www.aibase.com/news/32755",
-      "primary_url": "https://www.aibase.com/news/32755",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b0c79e071704826b3c28f364b44d75e486da1655",
-          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-          "url": "https://www.aibase.com/news/32755",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b0c79e071704826b3c28f364b44d75e486da1655",
-          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-          "url": "https://www.aibase.com/news/32755",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
-      "primary_item": {
-        "id": "b0c79e071704826b3c28f364b44d75e486da1655",
-        "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
-        "url": "https://www.aibase.com/news/32755",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_a835fb6cc8a6",
-      "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "primary_url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "source": "www.doubleai.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c4f1912e3efee8dd55744010d0c1cc2ba87fd69e",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "www.doubleai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:49:32.895000Z"
-        },
-        {
-          "id": "0f71ff5a74738dfe601f8ae069871e7e80f5236c",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T08:28:33Z"
-        },
-        {
-          "id": "87533ebbad290f168ce1887e6e07433b223c28c6",
-          "title": "Maxwell 使 B200 上的 DeepSeek-v4.1-Flash 比同类 GB300 更快 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "url": "https://news.ycombinator.com/item?id=50792703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T08:28:33Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "www.doubleai.com"
-      ],
-      "items": [
-        {
-          "id": "c4f1912e3efee8dd55744010d0c1cc2ba87fd69e",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "www.doubleai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:49:32.895000Z"
-        },
-        {
-          "id": "0f71ff5a74738dfe601f8ae069871e7e80f5236c",
-          "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T08:28:33Z"
-        },
-        {
-          "id": "87533ebbad290f168ce1887e6e07433b223c28c6",
-          "title": "Maxwell 使 B200 上的 DeepSeek-v4.1-Flash 比同类 GB300 更快 / Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-          "url": "https://news.ycombinator.com/item?id=50792703",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T08:28:33Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5442,
-      "importance": 0.5442,
-      "importance_score": 0.5442,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8523,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T08:28:33Z",
-      "latest_at": "2026-12-07T17:49:32.895000Z",
-      "primary_item": {
-        "id": "c4f1912e3efee8dd55744010d0c1cc2ba87fd69e",
-        "title": "Maxwell 让 DeepSeek-v4.1-Flash 在 B200 上的运行速度超过了同等配置的 GB300",
-        "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-        "source": "www.doubleai.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_9358910592b9",
-      "title": "文化扁平化进入人工智能时代",
-      "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "primary_url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-      "source": "www.newyorker.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "0c8305943d78ef0c76a2e8e4621024d54fae96e2",
-          "title": "文化扁平化进入人工智能时代",
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "www.newyorker.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:17:53.762000Z"
-        },
-        {
-          "id": "0e60e57e6356682f8a1ce90c9490d283ce331146",
-          "title": "文化扁平化进入人工智能时代——2026年，我们渴望在数字化的千篇一律之外邂逅新事物，但互联网却不断把我们引向文化死胡同。 / The Flattening of Culture Enters the A.I. Era",
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T13:37:15Z"
-        },
-        {
-          "id": "e954d7623cde52c4d97dffc19c7e8a08742e0eca",
-          "title": "文化扁平化进入人工智能时代——2026年，我们渴望在数字化的千篇一律之外邂逅新事物，但互联网却不断把我们引向文化死胡同。",
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "www.newyorker.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T11:25:38.591000Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "www.newyorker.com"
-      ],
-      "items": [
-        {
-          "id": "0c8305943d78ef0c76a2e8e4621024d54fae96e2",
-          "title": "文化扁平化进入人工智能时代",
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "www.newyorker.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T17:17:53.762000Z"
-        },
-        {
-          "id": "0e60e57e6356682f8a1ce90c9490d283ce331146",
-          "title": "文化扁平化进入人工智能时代——2026年，我们渴望在数字化的千篇一律之外邂逅新事物，但互联网却不断把我们引向文化死胡同。 / The Flattening of Culture Enters the A.I. Era",
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T13:37:15Z"
-        },
-        {
-          "id": "e954d7623cde52c4d97dffc19c7e8a08742e0eca",
-          "title": "文化扁平化进入人工智能时代——2026年，我们渴望在数字化的千篇一律之外邂逅新事物，但互联网却不断把我们引向文化死胡同。",
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "source": "www.newyorker.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T11:25:38.591000Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.543,
-      "importance": 0.543,
-      "importance_score": 0.543,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8458,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T11:25:38.591000Z",
-      "latest_at": "2026-12-07T17:17:53.762000Z",
-      "primary_item": {
-        "id": "0c8305943d78ef0c76a2e8e4621024d54fae96e2",
-        "title": "文化扁平化进入人工智能时代",
-        "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-        "source": "www.newyorker.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4e913759f609",
-      "title": "Show HN: Verre：适用于 Claude Code、Codex 和 ACP 命令行工具的 14MB Rust UI",
-      "url": "https://github.com/EveningStudy/verre",
-      "primary_url": "https://github.com/EveningStudy/verre",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "2b09b0a4a4905a807e3976d9df2a0f5f1f9045ab",
-          "title": "Show HN: Verre：适用于 Claude Code、Codex 和 ACP 命令行工具的 14MB Rust UI",
-          "url": "https://github.com/EveningStudy/verre",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T22:37:35.916000Z"
-        },
-        {
-          "id": "0cfe4e72ddb55a559ad1004b241f56f181f46188",
-          "title": "Show HN: Verre：适用于 Claude Code、Codex 和 ACP 命令行工具的 14MB Rust UI / Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
-          "url": "https://github.com/EveningStudy/verre",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-07T22:29:54Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "HN Algolia · AI 24h",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "2b09b0a4a4905a807e3976d9df2a0f5f1f9045ab",
-          "title": "Show HN: Verre：适用于 Claude Code、Codex 和 ACP 命令行工具的 14MB Rust UI",
-          "url": "https://github.com/EveningStudy/verre",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T22:37:35.916000Z"
-        },
-        {
-          "id": "0cfe4e72ddb55a559ad1004b241f56f181f46188",
-          "title": "Show HN: Verre：适用于 Claude Code、Codex 和 ACP 命令行工具的 14MB Rust UI / Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
-          "url": "https://github.com/EveningStudy/verre",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-07T22:29:54Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5302,
-      "importance": 0.5302,
-      "importance_score": 0.5302,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9135,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T22:29:54Z",
-      "latest_at": "2026-12-07T22:37:35.916000Z",
-      "primary_item": {
-        "id": "2b09b0a4a4905a807e3976d9df2a0f5f1f9045ab",
-        "title": "Show HN: Verre：适用于 Claude Code、Codex 和 ACP 命令行工具的 14MB Rust UI",
-        "url": "https://github.com/EveningStudy/verre",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_ed27283a4ee3",
-      "title": "穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic",
-      "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-      "primary_url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a48babd8a2ee357edb73d247fb41230bfd72533d",
-          "title": "穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic",
-          "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T22:37:35.977000Z"
-        },
-        {
-          "id": "1edb58d8f47b7ceb8d3cc4717fc7c47b8c42036d",
-          "title": "穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic / Microsoft's AI CEO says its models lag OpenAI and Anthropic's frontier ones by design",
-          "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T22:17:08Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "a48babd8a2ee357edb73d247fb41230bfd72533d",
-          "title": "穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic",
-          "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T22:37:35.977000Z"
-        },
-        {
-          "id": "1edb58d8f47b7ceb8d3cc4717fc7c47b8c42036d",
-          "title": "穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic / Microsoft's AI CEO says its models lag OpenAI and Anthropic's frontier ones by design",
-          "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T22:17:08Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5302,
-      "importance": 0.5302,
-      "importance_score": 0.5302,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9135,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T22:17:08Z",
-      "latest_at": "2026-12-07T22:37:35.977000Z",
-      "primary_item": {
-        "id": "a48babd8a2ee357edb73d247fb41230bfd72533d",
-        "title": "穆斯塔法·苏莱曼称，微软的 AI 野心让其“有意”落后于 OpenAI 和 Anthropic",
-        "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_0413e70e98ee",
-      "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-      "url": "https://www.aibase.com/news/32760",
-      "primary_url": "https://www.aibase.com/news/32760",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "url": "https://www.aibase.com/news/32760",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-          "url": "https://www.aibase.com/news/32760",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T04:53:35.102661Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
-      "primary_item": {
-        "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
-        "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
-        "url": "https://www.aibase.com/news/32760",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_29bbd7b253cc",
-      "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-      "primary_url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-      "source": "www.thecityreporter.nyc",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6c1d2fc8301c091acd08b6728ed101af4022e103",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "www.thecityreporter.nyc",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T21:17:42Z"
-        },
-        {
-          "id": "706aede81df34065fffbfe1ad9493a67d7b54b0b",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场” / NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T18:47:02Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.thecityreporter.nyc"
-      ],
-      "items": [
-        {
-          "id": "6c1d2fc8301c091acd08b6728ed101af4022e103",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "www.thecityreporter.nyc",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-07T21:17:42Z"
-        },
-        {
-          "id": "706aede81df34065fffbfe1ad9493a67d7b54b0b",
-          "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场” / NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-07T18:47:02Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5271,
-      "importance": 0.5271,
-      "importance_score": 0.5271,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8961,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T18:47:02Z",
-      "latest_at": "2026-12-07T21:17:42Z",
-      "primary_item": {
-        "id": "6c1d2fc8301c091acd08b6728ed101af4022e103",
-        "title": "纽约市学校关闭 Google 搜索中的 AI 功能：“我们要表明立场”",
-        "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology",
-        "source": "www.thecityreporter.nyc",
         "source_name": "Buzzing"
       }
     }
