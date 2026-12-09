@@ -1,8 +1,709 @@
 {
-  "generated_at": "2026-12-08T16:08:08.858876Z",
+  "generated_at": "2026-12-09T01:59:01.375688Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_32a73805d662",
+      "title": "OpenAI 如何利用 Codex 协调关键漏洞响应 / Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "primary_url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "dc456fc8ee45a77bdf8f198eb9f10ab692867742",
+          "title": "OpenAI 如何利用 Codex 协调关键漏洞响应 / Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T18:00:00Z"
+        },
+        {
+          "id": "e4774c85fe36f9b7c809007f91af1e62459652a4",
+          "title": "OpenAI 如何利用 Codex 协调关键漏洞响应",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "OpenAI News",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "dc456fc8ee45a77bdf8f198eb9f10ab692867742",
+          "title": "OpenAI 如何利用 Codex 协调关键漏洞响应 / Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T18:00:00Z"
+        },
+        {
+          "id": "e4774c85fe36f9b7c809007f91af1e62459652a4",
+          "title": "OpenAI 如何利用 Codex 协调关键漏洞响应",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.8574,
+      "importance": 0.8574,
+      "importance_score": 0.8574,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8911,
+        "story_heat": 0.25
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T18:00:00Z",
+      "latest_at": "2026-12-09T01:59:01.375688Z",
+      "primary_item": {
+        "id": "dc456fc8ee45a77bdf8f198eb9f10ab692867742",
+        "title": "OpenAI 如何利用 Codex 协调关键漏洞响应 / Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_7f54199f24ce",
+      "title": "SPECTER3：用于科学检索和专利检索的嵌入 / SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "primary_url": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "d260310171f8bdc6ab9676a5d98a642e98d53ff0",
+          "title": "SPECTER3：用于科学检索和专利检索的嵌入 / SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T20:06:21Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "d260310171f8bdc6ab9676a5d98a642e98d53ff0",
+          "title": "SPECTER3：用于科学检索和专利检索的嵌入 / SPECTER3: Embeddings for scientific search and patent retrieval",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T20:06:21Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8514,
+      "importance": 0.8514,
+      "importance_score": 0.8514,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.98,
+        "recency": 0.9186,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T20:06:21Z",
+      "latest_at": "2026-12-08T20:06:21Z",
+      "primary_item": {
+        "id": "d260310171f8bdc6ab9676a5d98a642e98d53ff0",
+        "title": "SPECTER3：用于科学检索和专利检索的嵌入 / SPECTER3: Embeddings for scientific search and patent retrieval",
+        "url": "https://huggingface.co/blog/allenai/specter3",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_2ef23e41be37",
+      "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3fe2eb54b390fc7e740d3973551caae36088a7e7",
+          "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T22:21:55Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "3fe2eb54b390fc7e740d3973551caae36088a7e7",
+          "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T22:21:55Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8348,
+      "importance": 0.8348,
+      "importance_score": 0.8348,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9491,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T22:21:55Z",
+      "latest_at": "2026-12-08T22:21:55Z",
+      "primary_item": {
+        "id": "3fe2eb54b390fc7e740d3973551caae36088a7e7",
+        "title": "Dependabot 自托管运行器将需要 Docker 23+ / Dependabot self-hosted runners will require Docker 23+",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_76cc91978765",
+      "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "primary_url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+      "source": "GitHub AI & ML",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+          "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T20:06:26Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub AI & ML"
+      ],
+      "items": [
+        {
+          "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+          "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+          "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+          "source": "GitHub AI & ML",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T20:06:26Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8294,
+      "importance": 0.8294,
+      "importance_score": 0.8294,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9186,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T20:06:26Z",
+      "latest_at": "2026-12-08T20:06:26Z",
+      "primary_item": {
+        "id": "2bd965867e9f6c0307c90eac84386305a19a8e47",
+        "title": "使用 gh secure 在两分钟内保护您的存储库 / Secure your repository in two minutes with gh secure",
+        "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
+        "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_5356b7cf09b6",
+      "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "primary_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7bb400e8a613aaa6db04803364310c0656fdc1d4",
+          "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "7bb400e8a613aaa6db04803364310c0656fdc1d4",
+          "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8221,
+      "importance": 0.8221,
+      "importance_score": 0.8221,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8783,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:00:00Z",
+      "latest_at": "2026-12-08T17:00:00Z",
+      "primary_item": {
+        "id": "7bb400e8a613aaa6db04803364310c0656fdc1d4",
+        "title": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。 / Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_dae8af6d8553",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "primary_url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "762db9cafad604b3f761f9d45e9aee6ee00ace6f",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T14:20:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google DeepMind"
+      ],
+      "items": [
+        {
+          "id": "762db9cafad604b3f761f9d45e9aee6ee00ace6f",
+          "title": "Nano Banana 3 brings precise creative control to your images",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T14:20:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8162,
+      "importance": 0.8162,
+      "importance_score": 0.8162,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8453,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T14:20:38Z",
+      "latest_at": "2026-12-08T14:20:38Z",
+      "primary_item": {
+        "id": "762db9cafad604b3f761f9d45e9aee6ee00ace6f",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_3e7593d27c5e",
+      "title": "Dependabot 警报现在在不活动的存储库上暂停 / Dependabot alerts now pause on inactive repositories",
+      "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
+          "title": "Dependabot 警报现在在不活动的存储库上暂停 / Dependabot alerts now pause on inactive repositories",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T21:56:45Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
+          "title": "Dependabot 警报现在在不活动的存储库上暂停 / Dependabot alerts now pause on inactive repositories",
+          "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T21:56:45Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8338,
+      "importance": 0.8338,
+      "importance_score": 0.8338,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9434,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T21:56:45Z",
+      "latest_at": "2026-12-08T21:56:45Z",
+      "primary_item": {
+        "id": "045315aaee85bc3f3a957c18581b3ee7c73da404",
+        "title": "Dependabot 警报现在在不活动的存储库上暂停 / Dependabot alerts now pause on inactive repositories",
+        "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_04cd69e36341",
+      "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "primary_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "3480b9a647e19dbd261825db9d47e74967b91cf2",
+          "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "3480b9a647e19dbd261825db9d47e74967b91cf2",
+          "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8221,
+      "importance": 0.8221,
+      "importance_score": 0.8221,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.8783,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T17:00:00Z",
+      "latest_at": "2026-12-08T17:00:00Z",
+      "primary_item": {
+        "id": "3480b9a647e19dbd261825db9d47e74967b91cf2",
+        "title": "在计划 2027 年之前，使用 Google Analytics（分析）中的 Ask Advisor 查看 2026 年哪些方法有效。 / See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+        "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_cc87b25e8611",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "primary_url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "7e9a38f06a2191dfbd7aec1e1c706672ac5f7569",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T08:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "7e9a38f06a2191dfbd7aec1e1c706672ac5f7569",
+          "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T08:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8188,
+      "importance": 0.8188,
+      "importance_score": 0.8188,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.7713,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T08:00:00Z",
+      "latest_at": "2026-12-08T08:00:00Z",
+      "primary_item": {
+        "id": "7e9a38f06a2191dfbd7aec1e1c706672ac5f7569",
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "source": "OpenAI News",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_ff559e4b0f00",
+      "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "16da50091acfb5a2879aff62bca71df932632b56",
+          "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T21:56:25Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "16da50091acfb5a2879aff62bca71df932632b56",
+          "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+          "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T21:56:25Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8338,
+      "importance": 0.8338,
+      "importance_score": 0.8338,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9433,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T21:56:25Z",
+      "latest_at": "2026-12-08T21:56:25Z",
+      "primary_item": {
+        "id": "16da50091acfb5a2879aff62bca71df932632b56",
+        "title": "通过 REST API 管理自定义模式试运行 / Manage custom pattern dry runs via REST API",
+        "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_f007733a1da7",
+      "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+      "url": "https://www.aibase.com/news/32782",
+      "primary_url": "https://www.aibase.com/news/32782",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
+          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "url": "https://www.aibase.com/news/32782",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
+          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+          "url": "https://www.aibase.com/news/32782",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-09T01:59:01.375688Z",
+      "latest_at": "2026-12-09T01:59:01.375688Z",
+      "primary_item": {
+        "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
+        "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
+        "url": "https://www.aibase.com/news/32782",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
     {
       "story_id": "story_9d8294588bf0",
       "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围 / Millennium expands access to OpenAI models and expertise",
@@ -38,15 +739,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8253,
-      "importance": 0.8253,
-      "importance_score": 0.8253,
+      "score": 0.8049,
+      "importance": 0.8049,
+      "importance_score": 0.8049,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8515,
+        "recency": 0.7386,
         "story_heat": 0.0
       },
       "category": "official",
@@ -66,49 +767,49 @@
       }
     },
     {
-      "story_id": "story_58b934a41ffd",
-      "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "primary_url": "https://huggingface.co/blog/ssh-post-quantum",
-      "source": "Hugging Face Blog",
+      "story_id": "story_0c6ca7b8a8b9",
+      "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
+          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
+          "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T00:00:00Z"
+          "published_at": "2026-12-08T21:48:06Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Hugging Face Blog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-          "url": "https://huggingface.co/blog/ssh-post-quantum",
-          "source": "Hugging Face Blog",
+          "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
+          "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-08T00:00:00Z"
+          "published_at": "2026-12-08T21:48:06Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8226,
-      "importance": 0.8226,
-      "importance_score": 0.8226,
+      "score": 0.8335,
+      "importance": 0.8335,
+      "importance_score": 0.8335,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7921,
+        "ai_relevance": 0.87,
+        "recency": 0.9414,
         "story_heat": 0.0
       },
       "category": "official",
@@ -117,156 +818,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T00:00:00Z",
-      "latest_at": "2026-12-08T00:00:00Z",
+      "earliest_at": "2026-12-08T21:48:06Z",
+      "latest_at": "2026-12-08T21:48:06Z",
       "primary_item": {
-        "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
-        "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
-        "url": "https://huggingface.co/blog/ssh-post-quantum",
-        "source": "Hugging Face Blog",
+        "id": "c4cc95d1f6a0d5d8d1562aabc00a4963b7cfa10b",
+        "title": "GitHub Actions 工作流程日志的秘密扫描已普遍可用 / Secret scanning for GitHub Actions workflow logs is generally available",
+        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_84c676fec84a",
-      "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "083286e443fc5148d8880d085982cb6d2b1e8308",
-          "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-07T18:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "083286e443fc5148d8880d085982cb6d2b1e8308",
-          "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-07T18:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8068,
-      "importance": 0.8068,
-      "importance_score": 0.8068,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.93,
-        "recency": 0.7264,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-07T18:00:00Z",
-      "latest_at": "2026-12-07T18:00:00Z",
-      "primary_item": {
-        "id": "083286e443fc5148d8880d085982cb6d2b1e8308",
-        "title": "加入 Google 和 Kaggle 的新人工智能评估强化课程 / Join Google and Kaggle’s new AI Evaluation Intensive",
-        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_2f9ccdae5d65",
-      "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "primary_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-          "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-07T16:54:29Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-          "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-07T16:54:29Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8007,
-      "importance": 0.8007,
-      "importance_score": 0.8007,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.715,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-07T16:54:29Z",
-      "latest_at": "2026-12-07T16:54:29Z",
-      "primary_item": {
-        "id": "3712fe52926430b670a26d2cddceb32290f76bbc",
-        "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一 / Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_cdbc5a12eb17",
-      "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-      "url": "https://www.aibase.com/news/32777",
-      "primary_url": "https://www.aibase.com/news/32777",
+      "story_id": "story_8648fa5fa798",
+      "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+      "url": "https://www.aibase.com/news/32780",
+      "primary_url": "https://www.aibase.com/news/32780",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
-          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-          "url": "https://www.aibase.com/news/32777",
+          "id": "551c619a2091f8e26035ec806cb0e1b48dc9b0d7",
+          "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "url": "https://www.aibase.com/news/32780",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T16:08:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "source_count": 1,
@@ -275,13 +852,13 @@
       ],
       "items": [
         {
-          "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
-          "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-          "url": "https://www.aibase.com/news/32777",
+          "id": "551c619a2091f8e26035ec806cb0e1b48dc9b0d7",
+          "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+          "url": "https://www.aibase.com/news/32780",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T16:08:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "item_count": 1,
@@ -302,32 +879,94 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T16:08:08.858876Z",
-      "latest_at": "2026-12-08T16:08:08.858876Z",
+      "earliest_at": "2026-12-09T01:59:01.375688Z",
+      "latest_at": "2026-12-09T01:59:01.375688Z",
       "primary_item": {
-        "id": "3afdb5db415fd11b3204f456a2cbab48c31ab165",
-        "title": "四个月估值翻近三倍，AI 视频平台 Higgsfield 估值逼近 150 亿美元",
-        "url": "https://www.aibase.com/news/32777",
+        "id": "551c619a2091f8e26035ec806cb0e1b48dc9b0d7",
+        "title": "Anthropic更新Claude使用政策:全面禁止用于破解广泛使用的加密技术",
+        "url": "https://www.aibase.com/news/32780",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_89f6c3a28606",
-      "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-      "url": "https://www.aibase.com/news/32776",
-      "primary_url": "https://www.aibase.com/news/32776",
+      "story_id": "story_951ee453846f",
+      "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "a0200502e845c15257507bdbc438b8fe78b6a190",
+          "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T19:32:08Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "a0200502e845c15257507bdbc438b8fe78b6a190",
+          "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+          "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T19:32:08Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.828,
+      "importance": 0.828,
+      "importance_score": 0.828,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.9111,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T19:32:08Z",
+      "latest_at": "2026-12-08T19:32:08Z",
+      "primary_item": {
+        "id": "a0200502e845c15257507bdbc438b8fe78b6a190",
+        "title": "新的光场探测器，更少的谷歌误报 / New Lightfield detector, fewer Google false positives",
+        "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_dca9e18a4fd8",
+      "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+      "url": "https://www.aibase.com/news/32781",
+      "primary_url": "https://www.aibase.com/news/32781",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
-          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-          "url": "https://www.aibase.com/news/32776",
+          "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
+          "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+          "url": "https://www.aibase.com/news/32781",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T16:08:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "source_count": 1,
@@ -336,13 +975,13 @@
       ],
       "items": [
         {
-          "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
-          "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-          "url": "https://www.aibase.com/news/32776",
+          "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
+          "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+          "url": "https://www.aibase.com/news/32781",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T16:08:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "item_count": 1,
@@ -363,32 +1002,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T16:08:08.858876Z",
-      "latest_at": "2026-12-08T16:08:08.858876Z",
+      "earliest_at": "2026-12-09T01:59:01.375688Z",
+      "latest_at": "2026-12-09T01:59:01.375688Z",
       "primary_item": {
-        "id": "0f5a5007afc5c25e03fde22d309ba6e531e8a87a",
-        "title": "微软AI负责人苏莱曼:有意落后前沿模型2至3个月，主打高性价比与规模化算力",
-        "url": "https://www.aibase.com/news/32776",
+        "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
+        "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
+        "url": "https://www.aibase.com/news/32781",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_c2790198dc99",
-      "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-      "url": "https://www.aibase.com/news/32775",
-      "primary_url": "https://www.aibase.com/news/32775",
+      "story_id": "story_e00aff68abee",
+      "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+      "url": "https://www.aibase.com/news/32784",
+      "primary_url": "https://www.aibase.com/news/32784",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
-          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-          "url": "https://www.aibase.com/news/32775",
+          "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
+          "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+          "url": "https://www.aibase.com/news/32784",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T16:08:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "source_count": 1,
@@ -397,13 +1036,13 @@
       ],
       "items": [
         {
-          "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
-          "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-          "url": "https://www.aibase.com/news/32775",
+          "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
+          "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+          "url": "https://www.aibase.com/news/32784",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T16:08:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "item_count": 1,
@@ -424,147 +1063,70 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-08T16:08:08.858876Z",
-      "latest_at": "2026-12-08T16:08:08.858876Z",
+      "earliest_at": "2026-12-09T01:59:01.375688Z",
+      "latest_at": "2026-12-09T01:59:01.375688Z",
       "primary_item": {
-        "id": "a3839b214ded052ef9b30250cb6c0c82744f9cc8",
-        "title": "皇家墨尔本理工大学发布防抓取字体Sans AI，可将网页文本转换为爬虫乱码",
-        "url": "https://www.aibase.com/news/32775",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_bbe6276c34d2",
-      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-      "url": "https://www.aibase.com/news/32773",
-      "primary_url": "https://www.aibase.com/news/32773",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "url": "https://www.aibase.com/news/32773",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:47:08.858876Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-          "url": "https://www.aibase.com/news/32773",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:47:08.858876Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7667,
-      "importance": 0.7667,
-      "importance_score": 0.7667,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.995,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T15:47:08.858876Z",
-      "latest_at": "2026-12-08T15:47:08.858876Z",
-      "primary_item": {
-        "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
-        "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
-        "url": "https://www.aibase.com/news/32773",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_17e89419e72c",
-      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-      "url": "https://www.aibase.com/news/32772",
-      "primary_url": "https://www.aibase.com/news/32772",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "url": "https://www.aibase.com/news/32772",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:33:08.858876Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-          "url": "https://www.aibase.com/news/32772",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:33:08.858876Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7661,
-      "importance": 0.7661,
-      "importance_score": 0.7661,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9916,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T15:33:08.858876Z",
-      "latest_at": "2026-12-08T15:33:08.858876Z",
-      "primary_item": {
-        "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
-        "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
-        "url": "https://www.aibase.com/news/32772",
+        "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
+        "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
+        "url": "https://www.aibase.com/news/32784",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
       "story_id": "story_2df82173bb28",
-      "title": "AI 能写歌、翻唱、配音了，作品发布后能否获得收益，又有哪些授权边界？本期《AI 音乐周刊》把创作工具与行业规则放在一起看，梳理版权争议、平台分成变化，以及视频配音、照片成歌、旋律生成歌曲等新功能。",
+      "title": "全公司都在用 AI，账号也发了，可这半年真正干成的事变多了吗？MIT 追踪 300 多个企业项目，其中 95% 对利润的贡献几乎为 0。Anthropic 的随机实验更直白：免费提供每月 200 美元的会员，采用率一度升到 80%，最终交出的成果只多了 4%。背后究竟是什么原因呢？",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
       "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-07",
+      "source": "社区更新 · 2026-12-08",
       "source_name": "WaytoAGI",
       "sources": [
         {
+          "id": "a8b0d12284ecdbf23ace1cbc8448e59f87ceb7a5",
+          "title": "全公司都在用 AI，账号也发了，可这半年真正干成的事变多了吗？MIT 追踪 300 多个企业项目，其中 95% 对利润的贡献几乎为 0。Anthropic 的随机实验更直白：免费提供每月 200 美元的会员，采用率一度升到 80%，最终交出的成果只多了 4%。背后究竟是什么原因呢？",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "9418ff8cd01fa223adfb3e6502ae8c29b229e5e9",
+          "title": "全新发布的HappyWan视频生成大模型，在生成时长、参考能力、画面质感、编辑能力及多语言适配上全面升级。我们不断突破真实感、一致性、可控性与创作智能的能力边界，将新一代视频创作能力融为一体，拓展视频创作的更多可能性。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "8bd86abe310197a030f43d5d35bafc39ecdab5fe",
+          "title": "如果你最近在用 Claude Code 和 Codex，或者在折腾 Antigravity、Grok Bot 写代码，这周大概率在 X（Twitter）上被同一个名字刷屏了：「土豆姐」。一起看看她的一些实战方法论合集。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "a78910646bdcc540f5a3266d10bd36f493104ff1",
+          "title": "过去三天，作者用 Antigravity 里的 Gemini 4 Neon + Google Flow 这套组合，全程没打开过一次 AE，跑出了 5 条很有质感的真实商业大片：喜茶、霸王茶姬、茶百道、瑞幸、Manner。看看他是怎么做的？",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "39be2ae99437d0a3ebe48a1a496f243f20a55b2d",
+          "title": "这篇万字实操讲了个叫 Orca 的工具，让一个 AI 当总管拆任务，其余八个AI分头干活，还能按设定时间自动巡检。作者就挂着 9 个 “AI 员工” 和 13 条自动任务，从「写代码的人」变成「定规矩、派任务、验收和拍板的人」。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
           "id": "9c7e7911920999b8501a2df81c8fb7082175a17b",
           "title": "AI 能写歌、翻唱、配音了，作品发布后能否获得收益，又有哪些授权边界？本期《AI 音乐周刊》把创作工具与行业规则放在一起看，梳理版权争议、平台分成变化，以及视频配音、照片成歌、旋律生成歌曲等新功能。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
@@ -637,12 +1199,58 @@
           "published_at": "2026-12-08T04:53:35.102661Z"
         }
       ],
-      "source_count": 8,
+      "source_count": 13,
       "source_names": [
-        "社区更新 · 2026-12-07"
+        "社区更新 · 2026-12-07",
+        "社区更新 · 2026-12-08"
       ],
       "items": [
         {
+          "id": "a8b0d12284ecdbf23ace1cbc8448e59f87ceb7a5",
+          "title": "全公司都在用 AI，账号也发了，可这半年真正干成的事变多了吗？MIT 追踪 300 多个企业项目，其中 95% 对利润的贡献几乎为 0。Anthropic 的随机实验更直白：免费提供每月 200 美元的会员，采用率一度升到 80%，最终交出的成果只多了 4%。背后究竟是什么原因呢？",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "9418ff8cd01fa223adfb3e6502ae8c29b229e5e9",
+          "title": "全新发布的HappyWan视频生成大模型，在生成时长、参考能力、画面质感、编辑能力及多语言适配上全面升级。我们不断突破真实感、一致性、可控性与创作智能的能力边界，将新一代视频创作能力融为一体，拓展视频创作的更多可能性。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "8bd86abe310197a030f43d5d35bafc39ecdab5fe",
+          "title": "如果你最近在用 Claude Code 和 Codex，或者在折腾 Antigravity、Grok Bot 写代码，这周大概率在 X（Twitter）上被同一个名字刷屏了：「土豆姐」。一起看看她的一些实战方法论合集。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "a78910646bdcc540f5a3266d10bd36f493104ff1",
+          "title": "过去三天，作者用 Antigravity 里的 Gemini 4 Neon + Google Flow 这套组合，全程没打开过一次 AE，跑出了 5 条很有质感的真实商业大片：喜茶、霸王茶姬、茶百道、瑞幸、Manner。看看他是怎么做的？",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
+          "id": "39be2ae99437d0a3ebe48a1a496f243f20a55b2d",
+          "title": "这篇万字实操讲了个叫 Orca 的工具，让一个 AI 当总管拆任务，其余八个AI分头干活，还能按设定时间自动巡检。作者就挂着 9 个 “AI 员工” 和 13 条自动任务，从「写代码的人」变成「定规矩、派任务、验收和拍板的人」。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-08",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-09T01:59:01.375688Z"
+        },
+        {
           "id": "9c7e7911920999b8501a2df81c8fb7082175a17b",
           "title": "AI 能写歌、翻唱、配音了，作品发布后能否获得收益，又有哪些授权边界？本期《AI 音乐周刊》把创作工具与行业规则放在一起看，梳理版权争议、平台分成变化，以及视频配音、照片成歌、旋律生成歌曲等新功能。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
@@ -715,17 +1323,17 @@
           "published_at": "2026-12-08T04:53:35.102661Z"
         }
       ],
-      "item_count": 8,
-      "duplicate_count": 8,
-      "score": 0.6422,
-      "importance": 0.6422,
-      "importance_score": 0.6422,
+      "item_count": 13,
+      "duplicate_count": 13,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8501,
+        "recency": 1.0,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -733,31 +1341,31 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-08T04:53:35.102661Z",
-      "latest_at": "2026-12-08T04:53:35.102661Z",
+      "latest_at": "2026-12-09T01:59:01.375688Z",
       "primary_item": {
-        "id": "9c7e7911920999b8501a2df81c8fb7082175a17b",
-        "title": "AI 能写歌、翻唱、配音了，作品发布后能否获得收益，又有哪些授权边界？本期《AI 音乐周刊》把创作工具与行业规则放在一起看，梳理版权争议、平台分成变化，以及视频配音、照片成歌、旋律生成歌曲等新功能。",
+        "id": "a8b0d12284ecdbf23ace1cbc8448e59f87ceb7a5",
+        "title": "全公司都在用 AI，账号也发了，可这半年真正干成的事变多了吗？MIT 追踪 300 多个企业项目，其中 95% 对利润的贡献几乎为 0。Anthropic 的随机实验更直白：免费提供每月 200 美元的会员，采用率一度升到 80%，最终交出的成果只多了 4%。背后究竟是什么原因呢？",
         "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-07",
+        "source": "社区更新 · 2026-12-08",
         "source_name": "WaytoAGI"
       }
     },
     {
-      "story_id": "story_d5bb14704cef",
-      "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-      "url": "https://www.aibase.com/news/32771",
-      "primary_url": "https://www.aibase.com/news/32771",
+      "story_id": "story_0c18264962b2",
+      "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+      "url": "https://www.aibase.com/news/32779",
+      "primary_url": "https://www.aibase.com/news/32779",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
-          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "url": "https://www.aibase.com/news/32771",
+          "id": "0e4b96a429a1bd7e5fef0f0fa1a781407a079117",
+          "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+          "url": "https://www.aibase.com/news/32779",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T15:30:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "source_count": 1,
@@ -766,732 +1374,120 @@
       ],
       "items": [
         {
-          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
-          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-          "url": "https://www.aibase.com/news/32771",
+          "id": "0e4b96a429a1bd7e5fef0f0fa1a781407a079117",
+          "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+          "url": "https://www.aibase.com/news/32779",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-08T15:30:08.858876Z"
+          "published_at": "2026-12-09T01:59:01.375688Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.766,
-      "importance": 0.766,
-      "importance_score": 0.766,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9909,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T15:30:08.858876Z",
-      "latest_at": "2026-12-08T15:30:08.858876Z",
-      "primary_item": {
-        "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
-        "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
-        "url": "https://www.aibase.com/news/32771",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_056c2efa4f07",
-      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-      "url": "https://www.aibase.com/news/32768",
-      "primary_url": "https://www.aibase.com/news/32768",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "url": "https://www.aibase.com/news/32768",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:08:08.858876Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-          "url": "https://www.aibase.com/news/32768",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:08:08.858876Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.765,
-      "importance": 0.765,
-      "importance_score": 0.765,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9857,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T15:08:08.858876Z",
-      "latest_at": "2026-12-08T15:08:08.858876Z",
-      "primary_item": {
-        "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
-        "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
-        "url": "https://www.aibase.com/news/32768",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_9dc9732bcb84",
-      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-      "url": "https://www.aibase.com/news/32770",
-      "primary_url": "https://www.aibase.com/news/32770",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
-          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-          "url": "https://www.aibase.com/news/32770",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:08:08.858876Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
-          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-          "url": "https://www.aibase.com/news/32770",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-08T15:08:08.858876Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.765,
-      "importance": 0.765,
-      "importance_score": 0.765,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9857,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-08T15:08:08.858876Z",
-      "latest_at": "2026-12-08T15:08:08.858876Z",
-      "primary_item": {
-        "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
-        "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
-        "url": "https://www.aibase.com/news/32770",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_1261f03c93da",
-      "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "primary_url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "source": "github",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
-          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
-          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-08T16:11:40.702000Z"
-        },
-        {
-          "id": "92c287bceaa2847e205f847ad850224aac18b026",
-          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 / ai-engineering-from-scratch",
-          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
-          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
-          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-08T16:11:40.702000Z"
-        },
-        {
-          "id": "92c287bceaa2847e205f847ad850224aac18b026",
-          "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 / ai-engineering-from-scratch",
-          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
         "recency": 1.0,
-        "story_heat": 0.25
+        "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "multi_source"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-08T16:08:08.858876Z",
-      "latest_at": "2026-12-08T16:11:40.702000Z",
+      "earliest_at": "2026-12-09T01:59:01.375688Z",
+      "latest_at": "2026-12-09T01:59:01.375688Z",
       "primary_item": {
-        "id": "2ea5730ea58a21f15c2bc5b4f7c80c43c8e69962",
-        "title": "rohitg00 / 从头开始​​的人工智能工程 / rohitg00 /      ai-engineering-from-scratch",
-        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-        "source": "github",
-        "source_name": "NewsNow"
+        "id": "0e4b96a429a1bd7e5fef0f0fa1a781407a079117",
+        "title": "微软呼吁立法监管高危AI模型，警告智能体已自创“神经语”并规避人类控制",
+        "url": "https://www.aibase.com/news/32779",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f3e4e262f5f6",
-      "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
-      "url": "https://github.com/jin-su-choi/activity-observer",
-      "primary_url": "https://github.com/jin-su-choi/activity-observer",
-      "source": "github.com",
-      "source_name": "Buzzing",
+      "story_id": "story_a60ac911e7b4",
+      "title": "微软：AI 智能体躲避人类、创造了自己的语言，呼吁立法限制其危险性 - TechCrunch / Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "primary_url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+      "source": "TechCrunch AI",
+      "source_name": "Curated Media",
       "sources": [
         {
-          "id": "76bab1cd37875948811e83b52fc4b8eaee792f58",
-          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
-          "url": "https://github.com/jin-su-choi/activity-observer",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T15:40:45.988000Z"
+          "id": "3efa208321a0046771abc85faa6bbd23647e66eb",
+          "title": "微软：AI 智能体躲避人类、创造了自己的语言，呼吁立法限制其危险性 - TechCrunch / Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-08T23:06:51Z"
         },
         {
-          "id": "8c6baf1c5eb45b70002517ffd7f0494797c2ae0b",
-          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac / Show HN: Let Codex or Claude Code help protect your Mac",
-          "url": "https://github.com/jin-su-choi/activity-observer",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-08T15:30:45Z"
+          "id": "e298634f6b7cc4e4b4a174ee93de98f66ee3647a",
+          "title": "微软：AI 智能体躲避人类、创造了自己的语言，呼吁立法限制其危险性 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-09T00:44:58.384000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "HN Algolia · AI 24h",
-        "github.com"
+        "TechCrunch AI",
+        "techcrunch.com"
       ],
       "items": [
         {
-          "id": "76bab1cd37875948811e83b52fc4b8eaee792f58",
-          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
-          "url": "https://github.com/jin-su-choi/activity-observer",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T15:40:45.988000Z"
+          "id": "3efa208321a0046771abc85faa6bbd23647e66eb",
+          "title": "微软：AI 智能体躲避人类、创造了自己的语言，呼吁立法限制其危险性 - TechCrunch / Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+          "source": "TechCrunch AI",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-08T23:06:51Z"
         },
         {
-          "id": "8c6baf1c5eb45b70002517ffd7f0494797c2ae0b",
-          "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac / Show HN: Let Codex or Claude Code help protect your Mac",
-          "url": "https://github.com/jin-su-choi/activity-observer",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-08T15:30:45Z"
+          "id": "e298634f6b7cc4e4b4a174ee93de98f66ee3647a",
+          "title": "微软：AI 智能体躲避人类、创造了自己的语言，呼吁立法限制其危险性 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+          "source": "techcrunch.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-09T00:44:58.384000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5446,
-      "importance": 0.5446,
-      "importance_score": 0.5446,
+      "score": 0.6415,
+      "importance": 0.6415,
+      "importance_score": 0.6415,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9934,
+        "editorial": 0.5472,
+        "source_tier": 0.58,
+        "ai_relevance": 0.76,
+        "recency": 0.9594,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-08T15:30:45Z",
-      "latest_at": "2026-12-08T15:40:45.988000Z",
+      "earliest_at": "2026-12-08T23:06:51Z",
+      "latest_at": "2026-12-09T00:44:58.384000Z",
       "primary_item": {
-        "id": "76bab1cd37875948811e83b52fc4b8eaee792f58",
-        "title": "Show HN: 让 Codex 或 Claude Code 帮你保护 Mac",
-        "url": "https://github.com/jin-su-choi/activity-observer",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_0496106f7232",
-      "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-      "primary_url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-      "source": "finance.yahoo.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cd6fa0ecade6ee6496cf8af04b258a5eeabaca16",
-          "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T15:40:50.695000Z"
-        },
-        {
-          "id": "5a67922a8193e69f4c60d17b86d709c3516a0452",
-          "title": "微软：政府应有权封禁“危险”的 AI 模型",
-          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:20:32.590000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "finance.yahoo.com"
-      ],
-      "items": [
-        {
-          "id": "cd6fa0ecade6ee6496cf8af04b258a5eeabaca16",
-          "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T15:40:50.695000Z"
-        },
-        {
-          "id": "5a67922a8193e69f4c60d17b86d709c3516a0452",
-          "title": "微软：政府应有权封禁“危险”的 AI 模型",
-          "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:20:32.590000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5446,
-      "importance": 0.5446,
-      "importance_score": 0.5446,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9935,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-08T14:20:32.590000Z",
-      "latest_at": "2026-12-08T15:40:50.695000Z",
-      "primary_item": {
-        "id": "cd6fa0ecade6ee6496cf8af04b258a5eeabaca16",
-        "title": "微软：政府应有权封禁“危险”的人工智能模型 - Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/article/microsoft-government-should-be-able-to-block-dangerous-ai-models-132417973.html",
-        "source": "finance.yahoo.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_aaf1282654fe",
-      "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
-      "url": "https://reut.rs/4CPEV1T",
-      "primary_url": "https://reut.rs/4CPEV1T",
-      "source": "reut.rs",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "da4354427bf2fbd99bd511ec1afa40043de171cf",
-          "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
-          "url": "https://reut.rs/4CPEV1T",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:53:05.101000Z"
-        },
-        {
-          "id": "037a6303638c3cbabb8940888d7a513d681f8f37",
-          "title": "英国计划将《在线安全法》扩大适用至独立AI聊天机器人",
-          "url": "https://reut.rs/4CPEV1T",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:53:05.010000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "reut.rs"
-      ],
-      "items": [
-        {
-          "id": "da4354427bf2fbd99bd511ec1afa40043de171cf",
-          "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
-          "url": "https://reut.rs/4CPEV1T",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:53:05.101000Z"
-        },
-        {
-          "id": "037a6303638c3cbabb8940888d7a513d681f8f37",
-          "title": "英国计划将《在线安全法》扩大适用至独立AI聊天机器人",
-          "url": "https://reut.rs/4CPEV1T",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:53:05.010000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5426,
-      "importance": 0.5426,
-      "importance_score": 0.5426,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9821,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-08T14:53:05.010000Z",
-      "latest_at": "2026-12-08T14:53:05.101000Z",
-      "primary_item": {
-        "id": "da4354427bf2fbd99bd511ec1afa40043de171cf",
-        "title": "英国计划将《在线安全法》扩展至独立 AI 聊天机器人",
-        "url": "https://reut.rs/4CPEV1T",
-        "source": "reut.rs",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_efa336573197",
-      "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
-      "url": "https://carol-lyh.github.io/Jeveration",
-      "primary_url": "https://carol-lyh.github.io/Jeveration",
-      "source": "carol-lyh.github.io",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "8b1f9916844c0fd97593e2b40cc9fc5b02032f6c",
-          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
-          "url": "https://carol-lyh.github.io/Jeveration",
-          "source": "carol-lyh.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:20:30.514000Z"
-        },
-        {
-          "id": "4cbfa1763d05614a113626e44d0f016f1c5b5ff8",
-          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策 / Jeveration: A frozen vision-language model –> 512 px image as one decision",
-          "url": "https://carol-lyh.github.io/Jeveration",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-08T07:54:20Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "carol-lyh.github.io"
-      ],
-      "items": [
-        {
-          "id": "8b1f9916844c0fd97593e2b40cc9fc5b02032f6c",
-          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
-          "url": "https://carol-lyh.github.io/Jeveration",
-          "source": "carol-lyh.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T14:20:30.514000Z"
-        },
-        {
-          "id": "4cbfa1763d05614a113626e44d0f016f1c5b5ff8",
-          "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策 / Jeveration: A frozen vision-language model –> 512 px image as one decision",
-          "url": "https://carol-lyh.github.io/Jeveration",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-08T07:54:20Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5412,
-      "importance": 0.5412,
-      "importance_score": 0.5412,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9744,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-08T07:54:20Z",
-      "latest_at": "2026-12-08T14:20:30.514000Z",
-      "primary_item": {
-        "id": "8b1f9916844c0fd97593e2b40cc9fc5b02032f6c",
-        "title": "Jeveration：冻结的视觉语言模型 – 512 px 图像作为一次决策",
-        "url": "https://carol-lyh.github.io/Jeveration",
-        "source": "carol-lyh.github.io",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_348a60d4cf8c",
-      "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
-      "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-      "primary_url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-      "source": "www.ft.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "4ca4d33508d140ae1aec0a8eb91b00432285dbd0",
-          "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
-          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T13:48:34.498000Z"
-        },
-        {
-          "id": "52e0be7bb74e6a8417851a6c06ef1f503519c6d2",
-          "title": "微软总裁称，美国议员正“梦游般”走向AI灾难",
-          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T12:28:44.234000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.ft.com"
-      ],
-      "items": [
-        {
-          "id": "4ca4d33508d140ae1aec0a8eb91b00432285dbd0",
-          "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
-          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T13:48:34.498000Z"
-        },
-        {
-          "id": "52e0be7bb74e6a8417851a6c06ef1f503519c6d2",
-          "title": "微软总裁称，美国议员正“梦游般”走向AI灾难",
-          "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T12:28:44.234000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5399,
-      "importance": 0.5399,
-      "importance_score": 0.5399,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.967,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-08T12:28:44.234000Z",
-      "latest_at": "2026-12-08T13:48:34.498000Z",
-      "primary_item": {
-        "id": "4ca4d33508d140ae1aec0a8eb91b00432285dbd0",
-        "title": "微软总裁称，美国议员正昏昏然走向 AI“灾难” - Financial Times",
-        "url": "https://www.ft.com/content/63d8a610-73f7-4934-b3be-3595be68b04b?syn-25a6b1a6=1",
-        "source": "www.ft.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_02be3cf7ce9a",
-      "title": "Show HN: Frostbyte——为你和 Claude Code 打造的轻量级 Linear 替代品",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "primary_url": "https://getfrostbyte.dev/?via=hn",
-      "source": "getfrostbyte.dev",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f9730acc7f486be55028ebe2a6bc712d132d5117",
-          "title": "Show HN: Frostbyte——为你和 Claude Code 打造的轻量级 Linear 替代品",
-          "url": "https://getfrostbyte.dev/?via=hn",
-          "source": "getfrostbyte.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T01:49:41.507000Z"
-        },
-        {
-          "id": "26b70e3362b94372235e3fab851d83ed09d544c6",
-          "title": "Show HN: Frostbyte——为你和 Claude Code 打造的轻量级 Linear 替代品 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "url": "https://getfrostbyte.dev/?via=hn",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T23:38:36Z"
-        },
-        {
-          "id": "e88023572fac19ed13652241a31583e045aa08f1",
-          "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "url": "https://news.ycombinator.com/item?id=50802246",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T23:38:36Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "getfrostbyte.dev",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f9730acc7f486be55028ebe2a6bc712d132d5117",
-          "title": "Show HN: Frostbyte——为你和 Claude Code 打造的轻量级 Linear 替代品",
-          "url": "https://getfrostbyte.dev/?via=hn",
-          "source": "getfrostbyte.dev",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-08T01:49:41.507000Z"
-        },
-        {
-          "id": "26b70e3362b94372235e3fab851d83ed09d544c6",
-          "title": "Show HN: Frostbyte——为你和 Claude Code 打造的轻量级 Linear 替代品 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "url": "https://getfrostbyte.dev/?via=hn",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-07T23:38:36Z"
-        },
-        {
-          "id": "e88023572fac19ed13652241a31583e045aa08f1",
-          "title": "Show HN：Frostbyte – 为您和 Claude Code 提供的轻量级线性替代方案 / Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-          "url": "https://news.ycombinator.com/item?id=50802246",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-07T23:38:36Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5372,
-      "importance": 0.5372,
-      "importance_score": 0.5372,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8133,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-07T23:38:36Z",
-      "latest_at": "2026-12-08T01:49:41.507000Z",
-      "primary_item": {
-        "id": "f9730acc7f486be55028ebe2a6bc712d132d5117",
-        "title": "Show HN: Frostbyte——为你和 Claude Code 打造的轻量级 Linear 替代品",
-        "url": "https://getfrostbyte.dev/?via=hn",
-        "source": "getfrostbyte.dev",
-        "source_name": "Buzzing"
+        "id": "3efa208321a0046771abc85faa6bbd23647e66eb",
+        "title": "微软：AI 智能体躲避人类、创造了自己的语言，呼吁立法限制其危险性 - TechCrunch / Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+        "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers",
+        "source": "TechCrunch AI",
+        "source_name": "Curated Media"
       }
     }
   ]
