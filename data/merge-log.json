@@ -1,22 +1,8 @@
 {
-  "generated_at": "2026-12-17T02:57:16.135514Z",
+  "generated_at": "2026-12-17T09:15:22.521584Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 60,
+  "total_events": 63,
   "events": [
-    {
-      "story_id": "story_69aa693c4a92",
-      "item_id": "4d9bb08fd222214af164e1b4e5a1bfbea54ce75b",
-      "merged_into": "story_69aa693c4a92",
-      "reason": "title_similarity",
-      "similarity": 1.0
-    },
-    {
-      "story_id": "story_69aa693c4a92",
-      "item_id": "6ac85b12e814b048d1ae210a81781ed56a0b9b42",
-      "merged_into": "story_69aa693c4a92",
-      "reason": "canonical_url",
-      "similarity": 1.0
-    },
     {
       "story_id": "story_684af6a7351d",
       "item_id": "78a0a357cc8fd7e8f00fa7025d15832433f3a474",
@@ -420,6 +406,41 @@
       "story_id": "story_f23a81738df3",
       "item_id": "bd5450e03a6375e8787a7fca369c1c942054334f",
       "merged_into": "story_f23a81738df3",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_4d5cb1610999",
+      "item_id": "544fec22936df00fcb06f8277b6da9a0e996b86f",
+      "merged_into": "story_4d5cb1610999",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_3d4be6348ce6",
+      "item_id": "4ac672cc01a910505c57dc453571fd5c3c471fcd",
+      "merged_into": "story_3d4be6348ce6",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_4d5cb1610999",
+      "item_id": "e0af75e4db6f7bd41aed317a85a7a576eb277487",
+      "merged_into": "story_4d5cb1610999",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_c0c6a7683368",
+      "item_id": "65cf12ec66c671508c212b5d4ea40aa4c6448210",
+      "merged_into": "story_c0c6a7683368",
+      "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_5548334b7050",
+      "item_id": "5c705b6d7ccfcdcf20b4347b797bddf31a745ce5",
+      "merged_into": "story_5548334b7050",
       "reason": "canonical_url",
       "similarity": 1.0
     }
