@@ -1,448 +1,298 @@
 {
-  "generated_at": "2026-12-19T15:58:37.936663Z",
+  "generated_at": "2026-12-19T19:36:17.148870Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_5fcd222e1512",
-      "title": "GitHub Copilot 中的 Gemini Helium / Gemini Helium in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_774f7412d1a3",
+      "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+      "primary_url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+      "source": "HN Algolia · AI 24h",
+      "source_name": "Hacker News",
       "sources": [
         {
-          "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
-          "title": "GitHub Copilot 中的 Gemini Helium / Gemini Helium in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T18:58:43Z"
+          "id": "fe1358d97711706ebd28772def715f426e176aa7",
+          "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T18:52:36Z"
+        },
+        {
+          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
+          "title": "法学硕士之地的 Linux – Greg Kroah-Hartman / Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z"
+        },
+        {
+          "id": "c220c05f3d2d888f378be6a4e150236cc368d7ba",
+          "title": "最后编写代码的人类还剩一步 / The Last Humans Writing Code Have One Move Left",
+          "url": "https://www.youtube.com/watch?v=a6qA68Wehkw",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T20:10:21Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "GitHub Changelog"
+        "HN Algolia · AI 24h",
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
-          "title": "GitHub Copilot 中的 Gemini Helium / Gemini Helium in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T18:58:43Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8129,
-      "importance": 0.8129,
-      "importance_score": 0.8129,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7384,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T18:58:43Z",
-      "latest_at": "2026-12-18T18:58:43Z",
-      "primary_item": {
-        "id": "e680d9081057df3ffdf2f733f5c252579d1b4dce",
-        "title": "GitHub Copilot 中的 Gemini Helium / Gemini Helium in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_73873f474fc5",
-      "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "primary_url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-          "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-          "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7913,
-      "importance": 0.7913,
-      "importance_score": 0.7913,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7073,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "a0bea8e2a21660c0d153d00db0819110436b3ada",
-        "title": "将自定义 CodeQL 查询添加到代码扫描 / Adding custom CodeQL queries to Code Scanning",
-        "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_6bce76f2428a",
-      "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-          "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7913,
-      "importance": 0.7913,
-      "importance_score": 0.7913,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7073,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T16:00:00Z",
-      "latest_at": "2026-12-18T16:00:00Z",
-      "primary_item": {
-        "id": "5d74dd6a575c3adc9aed5a72609e8c4739c442e2",
-        "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_75a9bf7d0639",
-      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:18:01Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:18:01Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8055,
-      "importance": 0.8055,
-      "importance_score": 0.8055,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7419,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:18:01Z",
-      "latest_at": "2026-12-18T19:18:01Z",
-      "primary_item": {
-        "id": "c0991ccaf7c07449fad8e27d8f9e9a316d6e345e",
-        "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用 / GitHub Copilot models deprecated on December 18, 2026",
-        "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_f4d3a5e10339",
-      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "primary_url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:13:01Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-          "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-          "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T19:13:01Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7974,
-      "importance": 0.7974,
-      "importance_score": 0.7974,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.741,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T19:13:01Z",
-      "latest_at": "2026-12-18T19:13:01Z",
-      "primary_item": {
-        "id": "dbcf30b97b2a9a78a381d6ad887a32f289684584",
-        "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
-        "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_2df82173bb28",
-      "title": "AI 生成的像素场景看着很精致，可一放进游戏里，角色走不到桌子后面，坐不上椅子，连家具和人物的比例都对不上。如何让一张好看的像素图真正变成可玩的游戏地图？作者开源了一套像素场景制作Skill，先用简单的三维模型确定空间布局，再交给 Nano Banana 3 绘制光影和细节，最后加入角色行走、物体遮挡和场景互动。文中配有咖啡厅、魔法酒馆等完整案例，零美术基础也能跟着搭建自己的像素世界。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-18",
-      "source_name": "WaytoAGI",
-      "sources": [
-        {
-          "id": "ccc26e69eb74dca2c91a1912038f1d70b544db64",
-          "title": "AI 生成的像素场景看着很精致，可一放进游戏里，角色走不到桌子后面，坐不上椅子，连家具和人物的比例都对不上。如何让一张好看的像素图真正变成可玩的游戏地图？作者开源了一套像素场景制作Skill，先用简单的三维模型确定空间布局，再交给 Nano Banana 3 绘制光影和细节，最后加入角色行走、物体遮挡和场景互动。文中配有咖啡厅、魔法酒馆等完整案例，零美术基础也能跟着搭建自己的像素世界。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
+          "id": "fe1358d97711706ebd28772def715f426e176aa7",
+          "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T18:52:36Z"
         },
         {
-          "id": "1a81b9d1e1733a86f8c4d03c24450cfef785084c",
-          "title": "AI一天就能写完代码，为什么一个新功能上线还要等20天？Anthropic在最新实践指南中举了个例子：20 天的开发周期里，有15天都在等待，光等人审代码就占了7天。一起来看看如何让 AI 带来的效率提升，真正转化为产品上线速度。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
+          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
+          "title": "法学硕士之地的 Linux – Greg Kroah-Hartman / Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z"
         },
         {
-          "id": "6a162747eb00b000cf09d1fec8c1c0a25ec52477",
-          "title": "一泽开发的 Chat Memo，打通了 18 家主流 AI 平台的对话记录，换个工具也能接着之前的进度干活，还能跨平台检索历史灵感、复盘工作进展。对话自动备份、全局搜索和自由导出永久免费，跨 AI 记忆互通为付费功能。经常切换多个 AI 工具的朋友可以试试！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
-        },
-        {
-          "id": "63316d5a43e208bd9d024a8482b442aab2418025",
-          "title": "为什么明明只问了 AI 一句话，它却要思考半天？为什么模型能读上百万字的资料，却依然会遗漏关键信息？作者从一个面包店客服的例子出发，结合 Anthropic 的工程实践，一步步拆解提示词工程和上下文工程的区别，并深入到大模型的底层原理，解释了为什么信息越多，AI 的注意力反而越容易被分散。想系统学习 Agent 上下文工程的朋友，可以从这篇入门，先弄懂为什么要给 AI 做信息筛选，再去研究具体怎么做。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
-        },
-        {
-          "id": "29515ed61ea884c3f5f196d0eecab2163bca7ae1",
-          "title": "明明AI写完代码告诉你测试全部通过，为什么一上手还是满屏 Bug？当AI同时负责编写代码和测试时，一旦理解错了需求，连验证答案的标准也会跟着出错。经常用 AI 开发产品的朋友，可以从最不希望出错的一个功能开始，把每次都要手动检查的步骤变成自动化测试，逐步减少自己反复验收的工作量。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
+          "id": "c220c05f3d2d888f378be6a4e150236cc368d7ba",
+          "title": "最后编写代码的人类还剩一步 / The Last Humans Writing Code Have One Move Left",
+          "url": "https://www.youtube.com/watch?v=a6qA68Wehkw",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T20:10:21Z"
         }
       ],
-      "source_count": 5,
-      "source_names": [
-        "社区更新 · 2026-12-18"
-      ],
-      "items": [
-        {
-          "id": "ccc26e69eb74dca2c91a1912038f1d70b544db64",
-          "title": "AI 生成的像素场景看着很精致，可一放进游戏里，角色走不到桌子后面，坐不上椅子，连家具和人物的比例都对不上。如何让一张好看的像素图真正变成可玩的游戏地图？作者开源了一套像素场景制作Skill，先用简单的三维模型确定空间布局，再交给 Nano Banana 3 绘制光影和细节，最后加入角色行走、物体遮挡和场景互动。文中配有咖啡厅、魔法酒馆等完整案例，零美术基础也能跟着搭建自己的像素世界。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
-        },
-        {
-          "id": "1a81b9d1e1733a86f8c4d03c24450cfef785084c",
-          "title": "AI一天就能写完代码，为什么一个新功能上线还要等20天？Anthropic在最新实践指南中举了个例子：20 天的开发周期里，有15天都在等待，光等人审代码就占了7天。一起来看看如何让 AI 带来的效率提升，真正转化为产品上线速度。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
-        },
-        {
-          "id": "6a162747eb00b000cf09d1fec8c1c0a25ec52477",
-          "title": "一泽开发的 Chat Memo，打通了 18 家主流 AI 平台的对话记录，换个工具也能接着之前的进度干活，还能跨平台检索历史灵感、复盘工作进展。对话自动备份、全局搜索和自由导出永久免费，跨 AI 记忆互通为付费功能。经常切换多个 AI 工具的朋友可以试试！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
-        },
-        {
-          "id": "63316d5a43e208bd9d024a8482b442aab2418025",
-          "title": "为什么明明只问了 AI 一句话，它却要思考半天？为什么模型能读上百万字的资料，却依然会遗漏关键信息？作者从一个面包店客服的例子出发，结合 Anthropic 的工程实践，一步步拆解提示词工程和上下文工程的区别，并深入到大模型的底层原理，解释了为什么信息越多，AI 的注意力反而越容易被分散。想系统学习 Agent 上下文工程的朋友，可以从这篇入门，先弄懂为什么要给 AI 做信息筛选，再去研究具体怎么做。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
-        },
-        {
-          "id": "29515ed61ea884c3f5f196d0eecab2163bca7ae1",
-          "title": "明明AI写完代码告诉你测试全部通过，为什么一上手还是满屏 Bug？当AI同时负责编写代码和测试时，一旦理解错了需求，连验证答案的标准也会跟着出错。经常用 AI 开发产品的朋友，可以从最不希望出错的一个功能开始，把每次都要手动检查的步骤变成自动化测试，逐步减少自己反复验收的工作量。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-18",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-18T16:24:41.153416Z"
-        }
-      ],
-      "item_count": 5,
-      "duplicate_count": 5,
-      "score": 0.6173,
-      "importance": 0.6173,
-      "importance_score": 0.6173,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5689,
+      "importance": 0.5689,
+      "importance_score": 0.5689,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
-        "source_tier": 0.54,
+        "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7116,
-        "story_heat": 1.0
+        "recency": 0.9895,
+        "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-18T16:24:41.153416Z",
-      "latest_at": "2026-12-18T16:24:41.153416Z",
+      "earliest_at": "2026-12-18T20:10:21Z",
+      "latest_at": "2026-12-19T18:52:36Z",
       "primary_item": {
-        "id": "ccc26e69eb74dca2c91a1912038f1d70b544db64",
-        "title": "AI 生成的像素场景看着很精致，可一放进游戏里，角色走不到桌子后面，坐不上椅子，连家具和人物的比例都对不上。如何让一张好看的像素图真正变成可玩的游戏地图？作者开源了一套像素场景制作Skill，先用简单的三维模型确定空间布局，再交给 Nano Banana 3 绘制光影和细节，最后加入角色行走、物体遮挡和场景互动。文中配有咖啡厅、魔法酒馆等完整案例，零美术基础也能跟着搭建自己的像素世界。",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-18",
-        "source_name": "WaytoAGI"
+        "id": "fe1358d97711706ebd28772def715f426e176aa7",
+        "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+        "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+        "source": "HN Algolia · AI 24h",
+        "source_name": "Hacker News"
+      }
+    },
+    {
+      "story_id": "story_d608a5b0482f",
+      "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+      "url": "https://github.com/the-shop/mitnc",
+      "primary_url": "https://github.com/the-shop/mitnc",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z"
+        },
+        {
+          "id": "211b2f416b2a577f4755874e31334226a306261a",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:14:51Z"
+        },
+        {
+          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T16:14:51Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热",
+        "github.com"
+      ],
+      "items": [
+        {
+          "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:47:33.519000Z"
+        },
+        {
+          "id": "211b2f416b2a577f4755874e31334226a306261a",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:14:51Z"
+        },
+        {
+          "id": "1605e58eb16cd383b6375998a2f41180347d65c5",
+          "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外 / Mitnc – MIT for everyone except Anthropic license",
+          "url": "https://github.com/the-shop/mitnc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T16:14:51Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5636,
+      "importance": 0.5636,
+      "importance_score": 0.5636,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9602,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:14:51Z",
+      "latest_at": "2026-12-19T16:47:33.519000Z",
+      "primary_item": {
+        "id": "a74a4c1377ce713d5f7db5720c9fbf778363ed86",
+        "title": "Mitnc——MIT 许可证，适用于所有人，Anthropic 除外",
+        "url": "https://github.com/the-shop/mitnc",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_4980d15ecb35",
+      "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "source": "www.npr.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "02d35d4282de6749748c29fba799131a89d806e6",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:15:41.154000Z"
+        },
+        {
+          "id": "aec92682d6dc9e6e926b93d58e63e2756d83d0f4",
+          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T13:39:22Z"
+        },
+        {
+          "id": "b496a2b3001476880a03c486b3476cb590fcae71",
+          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T12:47:32.911000Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "www.npr.org"
+      ],
+      "items": [
+        {
+          "id": "02d35d4282de6749748c29fba799131a89d806e6",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T16:15:41.154000Z"
+        },
+        {
+          "id": "aec92682d6dc9e6e926b93d58e63e2756d83d0f4",
+          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T13:39:22Z"
+        },
+        {
+          "id": "b496a2b3001476880a03c486b3476cb590fcae71",
+          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "source": "www.npr.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T12:47:32.911000Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5623,
+      "importance": 0.5623,
+      "importance_score": 0.5623,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9529,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T12:47:32.911000Z",
+      "latest_at": "2026-12-19T16:15:41.154000Z",
+      "primary_item": {
+        "id": "02d35d4282de6749748c29fba799131a89d806e6",
+        "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "source": "www.npr.org",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -518,15 +368,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5695,
-      "importance": 0.5695,
-      "importance_score": 0.5695,
+      "score": 0.5603,
+      "importance": 0.5603,
+      "importance_score": 0.5603,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9926,
+        "recency": 0.9419,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -634,15 +484,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5672,
-      "importance": 0.5672,
-      "importance_score": 0.5672,
+      "score": 0.5595,
+      "importance": 0.5595,
+      "importance_score": 0.5595,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8411,
+        "recency": 0.7982,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -657,239 +507,6 @@
         "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
         "source": "www.anthropic.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_fddb1fea5de4",
-      "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-      "url": "https://news.ycombinator.com/item?id=50954030",
-      "primary_url": "https://news.ycombinator.com/item?id=50954030",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T22:07:41.050000Z"
-        },
-        {
-          "id": "9bf1d612de3cff83c9a8c24983b0eefba1b7eb29",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T17:03:49.250000Z"
-        },
-        {
-          "id": "3a23bc6d8a5226c864106b9bf54f44185b6d1032",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-18T16:59:32Z"
-        },
-        {
-          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:59:32Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
-          "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T22:07:41.050000Z"
-        },
-        {
-          "id": "9bf1d612de3cff83c9a8c24983b0eefba1b7eb29",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T17:03:49.250000Z"
-        },
-        {
-          "id": "3a23bc6d8a5226c864106b9bf54f44185b6d1032",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in AI age?",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-18T16:59:32Z"
-        },
-        {
-          "id": "200d63e194e8a9941258611d2b5554d486ac9eaa",
-          "title": "Ask HN: 在人工智能时代，LICENCE 有什么意义？ / Ask HN: What is the point of LICENCE in the AI age?",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:59:32Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5549,
-      "importance": 0.5549,
-      "importance_score": 0.5549,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7728,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T16:59:32Z",
-      "latest_at": "2026-12-18T22:07:41.050000Z",
-      "primary_item": {
-        "id": "fcd2eefd73eb50b55c5b18383470c8942f31d2ae",
-        "title": "Ask HN: 在 AI 时代，LICENCE 有什么意义？",
-        "url": "https://news.ycombinator.com/item?id=50954030",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_3aeade938fba",
-      "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "primary_url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "42af5169d01525248b6af5c06b0ed002e0a74063",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z"
-        },
-        {
-          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:04:39Z"
-        },
-        {
-          "id": "653591bf4be25eea80c8ed14df7cd6c0c6bcb340",
-          "title": "带全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "url": "https://news.ycombinator.com/item?id=50953208",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:04:39Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "Readhub · AI",
-        "hackernews",
-        "openai.com"
-      ],
-      "items": [
-        {
-          "id": "42af5169d01525248b6af5c06b0ed002e0a74063",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "5bc5956b689e972f795925ee5a63bf5fbadb3308",
-          "title": "支持全双工视频的 GPT‑Live‑1.2",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "openai.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T16:47:51.955000Z"
-        },
-        {
-          "id": "12180a751e55065210bc5283a64c8b46dc5d0cd3",
-          "title": "支持全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T16:04:39Z"
-        },
-        {
-          "id": "653591bf4be25eea80c8ed14df7cd6c0c6bcb340",
-          "title": "带全双工视频的 GPT‑Live‑1.2 / GPT‑Live‑1.2 with full-duplex video",
-          "url": "https://news.ycombinator.com/item?id=50953208",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T16:04:39Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.552,
-      "importance": 0.552,
-      "importance_score": 0.552,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7568,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T16:04:39Z",
-      "latest_at": "2026-12-18T20:40:53.888184Z",
-      "primary_item": {
-        "id": "42af5169d01525248b6af5c06b0ed002e0a74063",
-        "title": "支持全双工视频的 GPT‑Live‑1.2 / Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
       }
     },
     {
@@ -965,15 +582,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.55,
-      "importance": 0.55,
-      "importance_score": 0.55,
+      "score": 0.5418,
+      "importance": 0.5418,
+      "importance_score": 0.5418,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8843,
+        "recency": 0.8391,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -987,6 +604,164 @@
         "title": "Show HN: ML News——机器学习相关内容的 Hacker News",
         "url": "https://mlnews.fyi",
         "source": "mlnews.fyi",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_53b45cb5c6bf",
+      "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "primary_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T17:41:33Z"
+        },
+        {
+          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://news.ycombinator.com/item?id=50967788",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T17:41:33Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T17:41:33Z"
+        },
+        {
+          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://news.ycombinator.com/item?id=50967788",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T17:41:33Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5409,
+      "importance": 0.5409,
+      "importance_score": 0.5409,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9728,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T17:41:33Z",
+      "latest_at": "2026-12-19T17:41:33Z",
+      "primary_item": {
+        "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
+        "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      }
+    },
+    {
+      "story_id": "story_f7909c1a6564",
+      "title": "举报人警告称，FAA 的 AI 软件可能导致致命空难 - Mashable",
+      "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
+      "primary_url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
+      "source": "mashable.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ac090cbd178f3f5ae5d59ea6771386899c711ccc",
+          "title": "举报人警告称，FAA 的 AI 软件可能导致致命空难 - Mashable",
+          "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T17:19:38.719000Z"
+        },
+        {
+          "id": "ae2becdf96cc56cc445b82faefc6576d23375050",
+          "title": "举报人警告称，FAA 的 AI 软件可能导致致命空难 - Mashable / Whistleblower blasts FAAs AI rollout: People could die",
+          "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
+          "source": "Mashable",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T00:09:57Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Mashable",
+        "mashable.com"
+      ],
+      "items": [
+        {
+          "id": "ac090cbd178f3f5ae5d59ea6771386899c711ccc",
+          "title": "举报人警告称，FAA 的 AI 软件可能导致致命空难 - Mashable",
+          "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
+          "source": "mashable.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T17:19:38.719000Z"
+        },
+        {
+          "id": "ae2becdf96cc56cc445b82faefc6576d23375050",
+          "title": "举报人警告称，FAA 的 AI 软件可能导致致命空难 - Mashable / Whistleblower blasts FAAs AI rollout: People could die",
+          "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
+          "source": "Mashable",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-19T00:09:57Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.54,
+      "importance": 0.54,
+      "importance_score": 0.54,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9676,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T00:09:57Z",
+      "latest_at": "2026-12-19T17:19:38.719000Z",
+      "primary_item": {
+        "id": "ac090cbd178f3f5ae5d59ea6771386899c711ccc",
+        "title": "举报人警告称，FAA 的 AI 软件可能导致致命空难 - Mashable",
+        "url": "https://mashable.com/travel/faa-ai-whistleblower-complaint",
+        "source": "mashable.com",
         "source_name": "Buzzing"
       }
     },
@@ -1043,15 +818,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5438,
-      "importance": 0.5438,
-      "importance_score": 0.5438,
+      "score": 0.5347,
+      "importance": 0.5347,
+      "importance_score": 0.5347,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9887,
+        "recency": 0.9382,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1066,85 +841,6 @@
         "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
         "source": "www.bloomberg.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4980d15ecb35",
-      "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "primary_url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "aec92682d6dc9e6e926b93d58e63e2756d83d0f4",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T13:39:22Z"
-        },
-        {
-          "id": "b496a2b3001476880a03c486b3476cb590fcae71",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "www.npr.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T12:47:32.911000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "www.npr.org"
-      ],
-      "items": [
-        {
-          "id": "aec92682d6dc9e6e926b93d58e63e2756d83d0f4",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T13:39:22Z"
-        },
-        {
-          "id": "b496a2b3001476880a03c486b3476cb590fcae71",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "www.npr.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T12:47:32.911000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5399,
-      "importance": 0.5399,
-      "importance_score": 0.5399,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.967,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T12:47:32.911000Z",
-      "latest_at": "2026-12-19T13:39:22Z",
-      "primary_item": {
-        "id": "aec92682d6dc9e6e926b93d58e63e2756d83d0f4",
-        "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
       }
     },
     {
@@ -1201,15 +897,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5374,
-      "importance": 0.5374,
-      "importance_score": 0.5374,
+      "score": 0.5286,
+      "importance": 0.5286,
+      "importance_score": 0.5286,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9533,
+        "recency": 0.9047,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1280,15 +976,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5341,
-      "importance": 0.5341,
-      "importance_score": 0.5341,
+      "score": 0.5255,
+      "importance": 0.5255,
+      "importance_score": 0.5255,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9351,
+        "recency": 0.8874,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1303,104 +999,6 @@
         "url": "https://github.com/0x4m4/hexstrike-ai",
         "source": "GitHub · Trending Today",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_056f282c45ab",
-      "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "primary_url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "source": "apnews.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T23:59:38.631000Z"
-        },
-        {
-          "id": "c068567cc262ab16201307b164e4653ac08b582f",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T18:16:57Z"
-        },
-        {
-          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
-          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "url": "https://news.ycombinator.com/item?id=50955160",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T18:16:57Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "apnews.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-18T23:59:38.631000Z"
-        },
-        {
-          "id": "c068567cc262ab16201307b164e4653ac08b582f",
-          "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-18T18:16:57Z"
-        },
-        {
-          "id": "dc7bf483da84174800b853ab47f5fcafbdfaf55e",
-          "title": "消费者测试令人不安后，美国主要零售商下架人工智能聊天机器人玩具 / Major US retailers pull AI chatbot toys after troubling consumer tests",
-          "url": "https://news.ycombinator.com/item?id=50955160",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-18T18:16:57Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5337,
-      "importance": 0.5337,
-      "importance_score": 0.5337,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7939,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-18T18:16:57Z",
-      "latest_at": "2026-12-18T23:59:38.631000Z",
-      "primary_item": {
-        "id": "e946eaaa98f0e15b3e07a69df7c376e0d0610a42",
-        "title": "消费者测试结果令人担忧后，美国大型零售商下架AI聊天机器人玩具",
-        "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-        "source": "apnews.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1476,15 +1074,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5326,
-      "importance": 0.5326,
-      "importance_score": 0.5326,
+      "score": 0.5254,
+      "importance": 0.5254,
+      "importance_score": 0.5254,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7878,
+        "recency": 0.7476,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1554,15 +1152,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5143,
-      "importance": 0.5143,
-      "importance_score": 0.5143,
+      "score": 0.5067,
+      "importance": 0.5067,
+      "importance_score": 0.5067,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8251,
+        "recency": 0.783,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1633,15 +1231,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5065,
-      "importance": 0.5065,
-      "importance_score": 0.5065,
+      "score": 0.4993,
+      "importance": 0.4993,
+      "importance_score": 0.4993,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7817,
+        "recency": 0.7418,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1712,15 +1310,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5049,
-      "importance": 0.5049,
-      "importance_score": 0.5049,
+      "score": 0.4978,
+      "importance": 0.4978,
+      "importance_score": 0.4978,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7728,
+        "recency": 0.7334,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1734,6 +1332,418 @@
         "title": "母亲起诉 Google，称 Gemini 怂恿未成年女儿离家出走",
         "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
         "source": "arstechnica.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_aa3cb9c018b7",
+      "title": "Claude Code 正在扼杀《Clean Code》明星",
+      "url": "https://news.ycombinator.com/item?id=50957745",
+      "primary_url": "https://news.ycombinator.com/item?id=50957745",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "36ef8dfa28b25f9a8834a81cd57ad9e94a780472",
+          "title": "Claude Code 正在扼杀《Clean Code》明星",
+          "url": "https://news.ycombinator.com/item?id=50957745",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:51:55.437000Z"
+        },
+        {
+          "id": "6b994bf75ddf792dbdf9c0fca81b79436ea53ee4",
+          "title": "Claude Code 正在扼杀《Clean Code》明星 / Claude Code is killing the Clean Code star",
+          "url": "https://news.ycombinator.com/item?id=50957745",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-18T21:42:52Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "36ef8dfa28b25f9a8834a81cd57ad9e94a780472",
+          "title": "Claude Code 正在扼杀《Clean Code》明星",
+          "url": "https://news.ycombinator.com/item?id=50957745",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:51:55.437000Z"
+        },
+        {
+          "id": "6b994bf75ddf792dbdf9c0fca81b79436ea53ee4",
+          "title": "Claude Code 正在扼杀《Clean Code》明星 / Claude Code is killing the Clean Code star",
+          "url": "https://news.ycombinator.com/item?id=50957745",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-18T21:42:52Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4973,
+      "importance": 0.4973,
+      "importance_score": 0.4973,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7306,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T21:42:52Z",
+      "latest_at": "2026-12-18T21:51:55.437000Z",
+      "primary_item": {
+        "id": "36ef8dfa28b25f9a8834a81cd57ad9e94a780472",
+        "title": "Claude Code 正在扼杀《Clean Code》明星",
+        "url": "https://news.ycombinator.com/item?id=50957745",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_7ed6d7f30860",
+      "title": "Luigi Mangione因杀害医疗保险公司首席执行官被判处35年监禁 / Luigi Mangione sentenced to 35 years in prison",
+      "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+      "primary_url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "0b05c64389fbc140d5653cd63a69841afbbc7788",
+          "title": "Luigi Mangione因杀害医疗保险公司首席执行官被判处35年监禁 / Luigi Mangione sentenced to 35 years in prison",
+          "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T21:27:37Z"
+        },
+        {
+          "id": "293c9bdc641da7fa416c2e5d81c03c5f3adceda0",
+          "title": "Luigi Mangione因杀害医疗保险公司首席执行官被判处35年监禁 / Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T21:27:37Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "0b05c64389fbc140d5653cd63a69841afbbc7788",
+          "title": "Luigi Mangione因杀害医疗保险公司首席执行官被判处35年监禁 / Luigi Mangione sentenced to 35 years in prison",
+          "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T21:27:37Z"
+        },
+        {
+          "id": "293c9bdc641da7fa416c2e5d81c03c5f3adceda0",
+          "title": "Luigi Mangione因杀害医疗保险公司首席执行官被判处35年监禁 / Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+          "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T21:27:37Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4965,
+      "importance": 0.4965,
+      "importance_score": 0.4965,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7263,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T21:27:37Z",
+      "latest_at": "2026-12-18T21:27:37Z",
+      "primary_item": {
+        "id": "0b05c64389fbc140d5653cd63a69841afbbc7788",
+        "title": "Luigi Mangione因杀害医疗保险公司首席执行官被判处35年监禁 / Luigi Mangione sentenced to 35 years in prison",
+        "url": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_fd0b5ad66704",
+      "title": "HiveForensics-AI / knolo-core",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "primary_url": "https://github.com/HiveForensics-AI/knolo-core",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
+          "title": "HiveForensics-AI / knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "9bdd0795997914f971a1ebf6ea8a8474c4737671",
+          "title": "HiveForensics-AI /      knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T11:02:55.316000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
+          "title": "HiveForensics-AI / knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "9bdd0795997914f971a1ebf6ea8a8474c4737671",
+          "title": "HiveForensics-AI /      knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T11:02:55.316000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5255,
+      "importance": 0.5255,
+      "importance_score": 0.5255,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8874,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T11:02:55.316000Z",
+      "latest_at": "2026-12-19T11:20:01.194304Z",
+      "primary_item": {
+        "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
+        "title": "HiveForensics-AI / knolo-core",
+        "url": "https://github.com/HiveForensics-AI/knolo-core",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_a112d738e686",
+      "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "primary_url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "source": "twitter.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d2125647b8d1f488669253ac83cb4f0cdc33cae3",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:19:45.197000Z"
+        },
+        {
+          "id": "2b05b61fa068c231207eb1efb0de630f91e86043",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。 / I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T20:30:37Z"
+        },
+        {
+          "id": "79195d49109f78fb22ddad92aa6d84362084185c",
+          "title": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年 / I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://news.ycombinator.com/item?id=50956920",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T20:30:37Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "twitter.com"
+      ],
+      "items": [
+        {
+          "id": "d2125647b8d1f488669253ac83cb4f0cdc33cae3",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "twitter.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:19:45.197000Z"
+        },
+        {
+          "id": "2b05b61fa068c231207eb1efb0de630f91e86043",
+          "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。 / I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-18T20:30:37Z"
+        },
+        {
+          "id": "79195d49109f78fb22ddad92aa6d84362084185c",
+          "title": "我今天从谷歌辞职了。我管理 AI 可解释性团队 3 年 / I resigned from Google today. I ran the AI interpretability team for 3 years",
+          "url": "https://news.ycombinator.com/item?id=50956920",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-18T20:30:37Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5213,
+      "importance": 0.5213,
+      "importance_score": 0.5213,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7249,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T20:30:37Z",
+      "latest_at": "2026-12-18T21:19:45.197000Z",
+      "primary_item": {
+        "id": "d2125647b8d1f488669253ac83cb4f0cdc33cae3",
+        "title": "我今天从 Google 辞职了。我领导 AI 可解释性团队已有 3 年。",
+        "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+        "source": "twitter.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_029680800c53",
+      "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "29a10298f57c7259e1f2e4dce99683cc49b40927",
+          "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.629000Z"
+        },
+        {
+          "id": "c3c06f3809b82105d9e7fcd4e097b8c72dd9ad9c",
+          "title": "随着市场对 AI 交易的信心回归，美股连续第三天大涨",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:51:56.214000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "29a10298f57c7259e1f2e4dce99683cc49b40927",
+          "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-19T03:59:32.629000Z"
+        },
+        {
+          "id": "c3c06f3809b82105d9e7fcd4e097b8c72dd9ad9c",
+          "title": "随着市场对 AI 交易的信心回归，美股连续第三天大涨",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-18T21:51:56.214000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5095,
+      "importance": 0.5095,
+      "importance_score": 0.5095,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7982,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-18T21:51:56.214000Z",
+      "latest_at": "2026-12-19T03:59:32.629000Z",
+      "primary_item": {
+        "id": "29a10298f57c7259e1f2e4dce99683cc49b40927",
+        "title": "随着市场对人工智能交易的信心回归，美股连续第三天上涨 - Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-stock-futures-slip-as-micron-outlook-tempers-ai-enthusiasm",
+        "source": "www.bloomberg.com",
         "source_name": "Buzzing"
       }
     }
