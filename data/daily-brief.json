@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:40:53.888184Z",
+  "generated_at": "2026-12-19T00:01:30.577053Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -76,15 +76,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8799,
-      "importance": 0.8799,
-      "importance_score": 0.8799,
+      "score": 0.8728,
+      "importance": 0.8728,
+      "importance_score": 0.8728,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8327,
+        "recency": 0.7934,
         "story_heat": 0.5
       },
       "category": "official",
@@ -139,15 +139,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8556,
-      "importance": 0.8556,
-      "importance_score": 0.8556,
+      "score": 0.8473,
+      "importance": 0.8473,
+      "importance_score": 0.8473,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.9757,
+        "recency": 0.9297,
         "story_heat": 0.0
       },
       "category": "official",
@@ -163,6 +163,68 @@
         "title": "GitHub Copilot 中的 Gemini Helium / Gemini Helium in GitHub Copilot",
         "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
         "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_e86c773126ef",
+      "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T05:00:13Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T05:00:13Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8248,
+      "importance": 0.8248,
+      "importance_score": 0.8248,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.99,
+        "recency": 0.7598,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T05:00:13Z",
+      "latest_at": "2026-12-18T05:00:13Z",
+      "primary_item": {
+        "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
+        "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -201,15 +263,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8322,
-      "importance": 0.8322,
-      "importance_score": 0.8322,
+      "score": 0.8243,
+      "importance": 0.8243,
+      "importance_score": 0.8243,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9346,
+        "recency": 0.8906,
         "story_heat": 0.0
       },
       "category": "official",
@@ -263,15 +325,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8322,
-      "importance": 0.8322,
-      "importance_score": 0.8322,
+      "score": 0.8243,
+      "importance": 0.8243,
+      "importance_score": 0.8243,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9346,
+        "recency": 0.8906,
         "story_heat": 0.0
       },
       "category": "official",
@@ -287,68 +349,6 @@
         "title": "谷歌2026年回顾：代理时代的研究突破 / Google’s 2026 year in review: Research breakthroughs for the agentic era",
         "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
         "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_e86c773126ef",
-      "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T05:00:13Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-          "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T05:00:13Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8315,
-      "importance": 0.8315,
-      "importance_score": 0.8315,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.99,
-        "recency": 0.7974,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T05:00:13Z",
-      "latest_at": "2026-12-18T05:00:13Z",
-      "primary_item": {
-        "id": "f16bfd9131c030688a6a2f075c102c42b27d2249",
-        "title": "使用 NVIDIA Nemotron 3.5 转录的阿拉伯语 ASR：为什么提示语言很重要 / Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -387,15 +387,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8484,
-      "importance": 0.8484,
-      "importance_score": 0.8484,
+      "score": 0.8401,
+      "importance": 0.8401,
+      "importance_score": 0.8401,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9803,
+        "recency": 0.934,
         "story_heat": 0.0
       },
       "category": "official",
@@ -449,15 +449,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8299,
-      "importance": 0.8299,
-      "importance_score": 0.8299,
+      "score": 0.8228,
+      "importance": 0.8228,
+      "importance_score": 0.8228,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.8327,
+        "recency": 0.7934,
         "story_heat": 0.0
       },
       "category": "official",
@@ -473,68 +473,6 @@
         "title": "我们如何在 ChatGPT 中构建智能 UI / How we built Intelligent UI in ChatGPT",
         "url": "https://openai.com/index/how-we-built-intelligent-ui",
         "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_2bce7c1a0227",
-      "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "primary_url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
-          "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
-          "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8135,
-      "importance": 0.8135,
-      "importance_score": 0.8135,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7418,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T00:00:00Z",
-      "latest_at": "2026-12-18T00:00:00Z",
-      "primary_item": {
-        "id": "d130ce8545aae9c2b6f2017c3e214ac5c31db593",
-        "title": "最好的 Qwen4 线束适配器：单个 LoRA 适配器可在每个推理级别实现高效代理编码 / The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -573,15 +511,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8402,
-      "importance": 0.8402,
-      "importance_score": 0.8402,
+      "score": 0.8319,
+      "importance": 0.8319,
+      "importance_score": 0.8319,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9791,
+        "recency": 0.9329,
         "story_heat": 0.0
       },
       "category": "official",
@@ -597,68 +535,6 @@
         "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证 / GitHub Apps now trust Actions workflows as credentials",
         "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
         "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_91706a6749a5",
-      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "primary_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
-          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T23:34:10Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
-          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T23:34:10Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8047,
-      "importance": 0.8047,
-      "importance_score": 0.8047,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7372,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T23:34:10Z",
-      "latest_at": "2026-12-17T23:34:10Z",
-      "primary_item": {
-        "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
-        "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-        "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
       }
     },
@@ -697,15 +573,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8296,
-      "importance": 0.8296,
-      "importance_score": 0.8296,
+      "score": 0.8222,
+      "importance": 0.8222,
+      "importance_score": 0.8222,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8758,
+        "recency": 0.8345,
         "story_heat": 0.0
       },
       "category": "official",
@@ -721,68 +597,6 @@
         "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督 / Staying in the loop: Measuring human oversight of agent-mediated AI research",
         "url": "https://openai.com/index/human-oversight-of-ai-research",
         "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_59f1bf3e6f68",
-      "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "primary_url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "items": [
-        {
-          "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-          "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-17T22:51:03Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8113,
-      "importance": 0.8113,
-      "importance_score": 0.8113,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7296,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T22:51:03Z",
-      "latest_at": "2026-12-17T22:51:03Z",
-      "primary_item": {
-        "id": "a7998d7e17dcd635835c091bd00277c57d17bba4",
-        "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策 / Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-        "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-        "source": "Hugging Face Blog",
         "source_name": "Official AI Updates"
       }
     },
@@ -821,15 +635,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8344,
-      "importance": 0.8344,
-      "importance_score": 0.8344,
+      "score": 0.8267,
+      "importance": 0.8267,
+      "importance_score": 0.8267,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9021,
+        "recency": 0.8595,
         "story_heat": 0.0
       },
       "category": "official",
@@ -883,15 +697,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7351,
+      "importance": 0.7351,
+      "importance_score": 0.7351,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8599,
+        "recency": 0.8194,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -906,68 +720,6 @@
         "url": "https://www.aibase.com/news/32989",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_73dd2a7b8870",
-      "title": "市场超出你的能力 / Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "primary_url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "市场超出你的能力 / Market beyond your means",
-          "url": "https://openai.com/index/market-beyond-your-means",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-          "title": "市场超出你的能力 / Market beyond your means",
-          "url": "https://openai.com/index/market-beyond-your-means",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-18T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8055,
-      "importance": 0.8055,
-      "importance_score": 0.8055,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.7418,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-18T00:00:00Z",
-      "latest_at": "2026-12-18T00:00:00Z",
-      "primary_item": {
-        "id": "3e984ea9171061e56c5dd33d4f83781257d0f383",
-        "title": "市场超出你的能力 / Market beyond your means",
-        "url": "https://openai.com/index/market-beyond-your-means",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
       }
     },
     {
@@ -1005,15 +757,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7351,
+      "importance": 0.7351,
+      "importance_score": 0.7351,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8599,
+        "recency": 0.8194,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1065,15 +817,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8266,
-      "importance": 0.8266,
-      "importance_score": 0.8266,
+      "score": 0.8189,
+      "importance": 0.8189,
+      "importance_score": 0.8189,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9031,
+        "recency": 0.8605,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1127,15 +879,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7351,
+      "importance": 0.7351,
+      "importance_score": 0.7351,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8599,
+        "recency": 0.8194,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1205,15 +957,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.682,
-      "importance": 0.682,
-      "importance_score": 0.682,
+      "score": 0.674,
+      "importance": 0.674,
+      "importance_score": 0.674,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.78,
         "ai_relevance": 0.76,
-        "recency": 0.9402,
+        "recency": 0.8959,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1228,6 +980,68 @@
         "url": "https://www.bestblogs.dev/en/newsletter/issue126",
         "source": "Weekly Newsletter",
         "source_name": "BestBlogs"
+      }
+    },
+    {
+      "story_id": "story_1938c173d879",
+      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:58:37Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:58:37Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.801,
+      "importance": 0.801,
+      "importance_score": 0.801,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7169,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:58:37Z",
+      "latest_at": "2026-12-18T00:58:37Z",
+      "primary_item": {
+        "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+        "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+        "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
       }
     },
     {
@@ -1355,15 +1169,15 @@
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.6584,
-      "importance": 0.6584,
-      "importance_score": 0.6584,
+      "score": 0.6505,
+      "importance": 0.6505,
+      "importance_score": 0.6505,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9402,
+        "recency": 0.8959,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -1378,6 +1192,188 @@
         "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
         "source": "社区更新 · 2026-12-18",
         "source_name": "WaytoAGI"
+      }
+    },
+    {
+      "story_id": "story_d0fbdd62f50b",
+      "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+      "url": "https://www.aibase.com/news/32990",
+      "primary_url": "https://www.aibase.com/news/32990",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
+          "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+          "url": "https://www.aibase.com/news/32990",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T10:13:48.923526Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
+          "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+          "url": "https://www.aibase.com/news/32990",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T10:13:48.923526Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7351,
+      "importance": 0.7351,
+      "importance_score": 0.7351,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8194,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T10:13:48.923526Z",
+      "latest_at": "2026-12-18T10:13:48.923526Z",
+      "primary_item": {
+        "id": "9f33f6d6f5187796ba326ea106b3492d08c0b21e",
+        "title": "DeepSeek 上线语音助手：四种海洋音色可选，接入灵动岛像打电话",
+        "url": "https://www.aibase.com/news/32990",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_6ec8930205f5",
+      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:46:43Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-18T00:46:43Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8007,
+      "importance": 0.8007,
+      "importance_score": 0.8007,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "editorial": 0.9,
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.7148,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:46:43Z",
+      "latest_at": "2026-12-18T00:46:43Z",
+      "primary_item": {
+        "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+        "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_d23b903365ba",
+      "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+      "url": "https://www.aibase.com/news/32980",
+      "primary_url": "https://www.aibase.com/news/32980",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d436282f98b1762370403280d590bd24c493150d",
+          "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "url": "https://www.aibase.com/news/32980",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T10:13:48.923526Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d436282f98b1762370403280d590bd24c493150d",
+          "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+          "url": "https://www.aibase.com/news/32980",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T10:13:48.923526Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7351,
+      "importance": 0.7351,
+      "importance_score": 0.7351,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8194,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-18T10:13:48.923526Z",
+      "latest_at": "2026-12-18T10:13:48.923526Z",
+      "primary_item": {
+        "id": "d436282f98b1762370403280d590bd24c493150d",
+        "title": "OpenCode 桌面版告别 Electron 转投 Rust：内存占用低至 40MB，性能最高提升 100 倍",
+        "url": "https://www.aibase.com/news/32980",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     }
   ]
