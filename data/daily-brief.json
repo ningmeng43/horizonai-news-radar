@@ -1,8 +1,140 @@
 {
-  "generated_at": "2026-12-20T07:28:06.922717Z",
+  "generated_at": "2026-12-20T13:38:49.439781Z",
   "window_hours": 24,
-  "total_items": 19,
+  "total_items": 20,
   "items": [
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-19",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "1c56dac54b0d97e59657739f8351b46e7936881f",
+          "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "530c968898062496d9844390ae568a83b8ea78c4",
+          "title": "人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "b37bff8bf2d9f8de98b66c65c083605421ae29d6",
+          "title": "大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "c8d9fdb2817957b67b251b30a914f2dc6071bdd1",
+          "title": "每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "4454213c8aeffebd359770356a05c86df020388c",
+          "title": "谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        }
+      ],
+      "source_count": 5,
+      "source_names": [
+        "社区更新 · 2026-12-19"
+      ],
+      "items": [
+        {
+          "id": "1c56dac54b0d97e59657739f8351b46e7936881f",
+          "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "530c968898062496d9844390ae568a83b8ea78c4",
+          "title": "人还没到北京，自家的 AI 助手已经在群里交上朋友了！一家长沙创业团队把自家 Agent拉进了模数 OPC 社区的入驻沟通群。没想到两个 AI 聊着聊着，连业务方向和创业经验都交流上了。更有意思的是，后续讨论路演方案时，入驻助手还记得之前闲聊的业务细节，直接帮团队挑好了展示案例。一起来围观这段有趣的群聊，看看当 AI 开始主动社交，能为人类的协作带来哪些新可能！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "b37bff8bf2d9f8de98b66c65c083605421ae29d6",
+          "title": "大模型支持百万字级别的长文本，意味着每次使用都要占用大量内存吗？AI 研究者 Sebastian Raschka 用多张架构图拆解了 Mistral 5 系列的两款新模型，展示了它们如何通过不同的设计降低计算开销。对于想在本地部署大模型的朋友，这些实测数据比单看参数更有参考意义。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "c8d9fdb2817957b67b251b30a914f2dc6071bdd1",
+          "title": "每天刷资讯、跨平台比价、整理表格，这些琐碎的事情，其实都能交给 AI 在后台自动完成。很多人还在用 Muse 聊天、生成视频，却忽略了它免费版自带的一台全天在线的云端电脑。作者实测了 Muse 的 6 大核心模块和 7 种日常玩法，从搭建每天自动更新的个人资讯看板，到酒店门票比价、跨平台信息监控，整套测试仅消耗了 6% 的免费周额度。文中附有详细图解和全套指令，挑一个自己最常用的场景就能上手！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        },
+        {
+          "id": "4454213c8aeffebd359770356a05c86df020388c",
+          "title": "谷歌新发布的 Gemini Helium，和上一代 Hydrogen 价格相同，实际干活的能力提升了多少？Simonlin 拿出 5 道高难度测试题，让 Helium、Carbon 和 Hydrogen 同场较量。除了直观的成品对比，文中还算清了时间和成本两笔账，帮大家理清不同任务该选哪个模型。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-19",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-20T13:38:49.439781Z"
+        }
+      ],
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T13:38:49.439781Z",
+      "latest_at": "2026-12-20T13:38:49.439781Z",
+      "primary_item": {
+        "id": "1c56dac54b0d97e59657739f8351b46e7936881f",
+        "title": "为什么每次让 AI「帮我优化一下」，得到的结果总是差点意思？Anthropic 工程师「土豆姐」提出了一个反直觉的观点：提示词应该带点妄想。比如让 AI 把代码提速 100 倍，或在不影响功能的前提下删掉一半代码。向阳乔木梳理了这场「许愿式提示词」实验背后的逻辑，还整理了一套可直接复用的提示词，不妨看看，自己的需求还能提得多大胆！",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-19",
+        "source_name": "WaytoAGI"
+      }
+    },
     {
       "story_id": "story_db3842156396",
       "title": "FAA 举报人称，AI 的推广让空中交通管制员“困惑又沮丧” - TechCrunch / FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -57,15 +189,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6229,
-      "importance": 0.6229,
-      "importance_score": 0.6229,
+      "score": 0.6097,
+      "importance": 0.6097,
+      "importance_score": 0.6097,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.8563,
+        "recency": 0.7832,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -80,6 +212,140 @@
         "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
         "source": "TechCrunch AI",
         "source_name": "Curated Media"
+      }
+    },
+    {
+      "story_id": "story_774f7412d1a3",
+      "title": "Adobe 必须消亡 / Adobe Must Die",
+      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "primary_url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "f50288b2d1150d485e41a3aae8a46118664c8825",
+          "title": "Adobe 必须消亡 / Adobe Must Die",
+          "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T03:12:12Z"
+        },
+        {
+          "id": "fe1358d97711706ebd28772def715f426e176aa7",
+          "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T18:52:36Z"
+        },
+        {
+          "id": "94d2fc2715042236bdeab767f2854df8c7d6b20b",
+          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z"
+        },
+        {
+          "id": "ddcd28739de90f048bebeeaacd1a3890d19a125c",
+          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
+          "url": "https://news.ycombinator.com/item?id=50966500",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:08:32Z"
+        },
+        {
+          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
+          "title": "法学硕士之地的 Linux – Greg Kroah-Hartman / Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z"
+        }
+      ],
+      "source_count": 5,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "f50288b2d1150d485e41a3aae8a46118664c8825",
+          "title": "Adobe 必须消亡 / Adobe Must Die",
+          "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-20T03:12:12Z"
+        },
+        {
+          "id": "fe1358d97711706ebd28772def715f426e176aa7",
+          "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-19T18:52:36Z"
+        },
+        {
+          "id": "94d2fc2715042236bdeab767f2854df8c7d6b20b",
+          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z"
+        },
+        {
+          "id": "ddcd28739de90f048bebeeaacd1a3890d19a125c",
+          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
+          "url": "https://news.ycombinator.com/item?id=50966500",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T16:08:32Z"
+        },
+        {
+          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
+          "title": "法学硕士之地的 Linux – Greg Kroah-Hartman / Linux in the Land of LLMs – Greg Kroah-Hartman",
+          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:08:32Z"
+        }
+      ],
+      "item_count": 5,
+      "duplicate_count": 5,
+      "score": 0.5956,
+      "importance": 0.5956,
+      "importance_score": 0.5956,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.86,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:08:32Z",
+      "latest_at": "2026-12-20T03:12:12Z",
+      "primary_item": {
+        "id": "f50288b2d1150d485e41a3aae8a46118664c8825",
+        "title": "Adobe 必须消亡 / Adobe Must Die",
+        "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -192,15 +458,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.5864,
-      "importance": 0.5864,
-      "importance_score": 0.5864,
+      "score": 0.574,
+      "importance": 0.574,
+      "importance_score": 0.574,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.809,
+        "recency": 0.74,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -218,119 +484,258 @@
       }
     },
     {
-      "story_id": "story_774f7412d1a3",
-      "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-      "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-      "primary_url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-      "source": "HN Algolia · AI 24h",
-      "source_name": "Hacker News",
+      "story_id": "story_983f23e99302",
+      "title": "SnailSploit / 克劳德-雷德 / SnailSploit /      Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "primary_url": "https://github.com/SnailSploit/Claude-Red",
+      "source": "github",
+      "source_name": "NewsNow",
       "sources": [
         {
-          "id": "fe1358d97711706ebd28772def715f426e176aa7",
-          "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-19T18:52:36Z"
+          "id": "70c1c8fea9408c3e66a33b3b82332d3d38ef00c5",
+          "title": "SnailSploit / 克劳德-雷德 / SnailSploit /      Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T13:42:20.078000Z"
         },
         {
-          "id": "94d2fc2715042236bdeab767f2854df8c7d6b20b",
-          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
-          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "id": "d15f3fa07e293d048b3378fa162ea173f37bc504",
+          "title": "SnailSploit / 克劳德-雷德 / SnailSploit / Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "70c1c8fea9408c3e66a33b3b82332d3d38ef00c5",
+          "title": "SnailSploit / 克劳德-雷德 / SnailSploit /      Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T13:42:20.078000Z"
+        },
+        {
+          "id": "d15f3fa07e293d048b3378fa162ea173f37bc504",
+          "title": "SnailSploit / 克劳德-雷德 / SnailSploit / Claude-Red",
+          "url": "https://github.com/SnailSploit/Claude-Red",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T13:38:49.439781Z",
+      "latest_at": "2026-12-20T13:42:20.078000Z",
+      "primary_item": {
+        "id": "70c1c8fea9408c3e66a33b3b82332d3d38ef00c5",
+        "title": "SnailSploit / 克劳德-雷德 / SnailSploit /      Claude-Red",
+        "url": "https://github.com/SnailSploit/Claude-Red",
+        "source": "github",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_6f38c96f1a9d",
+      "title": "随着外界对 OpenAI 未来的疑虑加深，贷款方提出了更苛刻的要求 - Financial Times",
+      "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+      "primary_url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+      "source": "www.ft.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6da2b5941094a87e68d0d0055285cc861c3249e4",
+          "title": "随着外界对 OpenAI 未来的疑虑加深，贷款方提出了更苛刻的要求 - Financial Times",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T12:47:42.434000Z"
+        },
+        {
+          "id": "5c76bb334f1fbe5a9c66cee47814860d07a05b74",
+          "title": "随着对其未来的疑虑加剧，OpenAI 面临贷款方更苛刻的要求",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T11:27:39.786000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "6da2b5941094a87e68d0d0055285cc861c3249e4",
+          "title": "随着外界对 OpenAI 未来的疑虑加深，贷款方提出了更苛刻的要求 - Financial Times",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T12:47:42.434000Z"
+        },
+        {
+          "id": "5c76bb334f1fbe5a9c66cee47814860d07a05b74",
+          "title": "随着对其未来的疑虑加剧，OpenAI 面临贷款方更苛刻的要求",
+          "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T11:27:39.786000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5436,
+      "importance": 0.5436,
+      "importance_score": 0.5436,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9878,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T11:27:39.786000Z",
+      "latest_at": "2026-12-20T12:47:42.434000Z",
+      "primary_item": {
+        "id": "6da2b5941094a87e68d0d0055285cc861c3249e4",
+        "title": "随着外界对 OpenAI 未来的疑虑加深，贷款方提出了更苛刻的要求 - Financial Times",
+        "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+        "source": "www.ft.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_293a93e68933",
+      "title": "阻止 Anthropic 访问你的网站",
+      "url": "https://github.com/LEXUGE/robotic",
+      "primary_url": "https://github.com/LEXUGE/robotic",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
+          "title": "阻止 Anthropic 访问你的网站",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T13:19:37.424000Z"
+        },
+        {
+          "id": "678e57678dc1f2f73548c7e6db1ff6ef82cda019",
+          "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-19T16:08:32Z"
+          "published_at": "2026-12-20T12:37:23Z"
         },
         {
-          "id": "ddcd28739de90f048bebeeaacd1a3890d19a125c",
-          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
-          "url": "https://news.ycombinator.com/item?id=50966500",
+          "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
+          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
+          "url": "https://news.ycombinator.com/item?id=50976255",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-19T16:08:32Z"
-        },
-        {
-          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
-          "title": "法学硕士之地的 Linux – Greg Kroah-Hartman / Linux in the Land of LLMs – Greg Kroah-Hartman",
-          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:08:32Z"
+          "published_at": "2026-12-20T12:37:23Z"
         }
       ],
-      "source_count": 4,
+      "source_count": 3,
       "source_names": [
-        "HN Algolia · AI 24h",
         "Hacker News · 24h最热",
+        "github.com",
         "hackernews"
       ],
       "items": [
         {
-          "id": "fe1358d97711706ebd28772def715f426e176aa7",
-          "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-19T18:52:36Z"
+          "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
+          "title": "阻止 Anthropic 访问你的网站",
+          "url": "https://github.com/LEXUGE/robotic",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T13:19:37.424000Z"
         },
         {
-          "id": "94d2fc2715042236bdeab767f2854df8c7d6b20b",
-          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
-          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+          "id": "678e57678dc1f2f73548c7e6db1ff6ef82cda019",
+          "title": "阻止 Anthropic 访问你的网站 / Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-19T16:08:32Z"
+          "published_at": "2026-12-20T12:37:23Z"
         },
         {
-          "id": "ddcd28739de90f048bebeeaacd1a3890d19a125c",
-          "title": "法学硕士之地的 Linux [视频] / Linux in the Land of LLMs [video]",
-          "url": "https://news.ycombinator.com/item?id=50966500",
+          "id": "00013746f20d8f65659ddda15d3a6d384a57c8a2",
+          "title": "阻止来自您网站的人为流量 / Block Anthropic traffic from your websites",
+          "url": "https://news.ycombinator.com/item?id=50976255",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-19T16:08:32Z"
-        },
-        {
-          "id": "55332e6fc88e50011461819d3891ecc3ccd7ce90",
-          "title": "法学硕士之地的 Linux – Greg Kroah-Hartman / Linux in the Land of LLMs – Greg Kroah-Hartman",
-          "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:08:32Z"
+          "published_at": "2026-12-20T12:37:23Z"
         }
       ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5659,
-      "importance": 0.5659,
-      "importance_score": 0.5659,
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.57,
+      "importance": 0.57,
+      "importance_score": 0.57,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8337,
-        "story_heat": 0.75
+        "recency": 0.9954,
+        "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T16:08:32Z",
-      "latest_at": "2026-12-19T18:52:36Z",
+      "earliest_at": "2026-12-20T12:37:23Z",
+      "latest_at": "2026-12-20T13:19:37.424000Z",
       "primary_item": {
-        "id": "fe1358d97711706ebd28772def715f426e176aa7",
-        "title": "每个人都在离开人类克劳德不可信[视频] / Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-        "url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-        "source": "HN Algolia · AI 24h",
-        "source_name": "Hacker News"
+        "id": "81faf7dc5a2701fd70fec25abd49f25edeb27066",
+        "title": "阻止 Anthropic 访问你的网站",
+        "url": "https://github.com/LEXUGE/robotic",
+        "source": "github.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -406,15 +811,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5512,
-      "importance": 0.5512,
-      "importance_score": 0.5512,
+      "score": 0.5375,
+      "importance": 0.5375,
+      "importance_score": 0.5375,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8911,
+        "recency": 0.815,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -504,15 +909,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5481,
-      "importance": 0.5481,
-      "importance_score": 0.5481,
+      "score": 0.5347,
+      "importance": 0.5347,
+      "importance_score": 0.5347,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8738,
+        "recency": 0.7992,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -527,6 +932,85 @@
         "url": "https://dumpclaude.com",
         "source": "dumpclaude.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_08370e2544ea",
+      "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "primary_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T07:51:46Z"
+        },
+        {
+          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "url": "https://news.ycombinator.com/item?id=50974465",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T07:51:46Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T07:51:46Z"
+        },
+        {
+          "id": "7279d3504d2e0793319cb68287a36b52b3331e88",
+          "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+          "url": "https://news.ycombinator.com/item?id=50974465",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T07:51:46Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5314,
+      "importance": 0.5314,
+      "importance_score": 0.5314,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9199,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T07:51:46Z",
+      "latest_at": "2026-12-20T07:51:46Z",
+      "primary_item": {
+        "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+        "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
+        "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
@@ -583,15 +1067,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.543,
-      "importance": 0.543,
-      "importance_score": 0.543,
+      "score": 0.5279,
+      "importance": 0.5279,
+      "importance_score": 0.5279,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9846,
+        "recency": 0.9005,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -662,15 +1146,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5396,
-      "importance": 0.5396,
-      "importance_score": 0.5396,
+      "score": 0.5248,
+      "importance": 0.5248,
+      "importance_score": 0.5248,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9658,
+        "recency": 0.8834,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -706,7 +1190,7 @@
         },
         {
           "id": "54dbf572dcd9da2873df16dc926755671c833d49",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
           "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -714,18 +1198,19 @@
           "published_at": "2026-12-19T13:39:22Z"
         },
         {
-          "id": "b496a2b3001476880a03c486b3476cb590fcae71",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "www.npr.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T12:47:32.911000Z"
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z"
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News · 24h最热",
+        "hackernews",
         "www.npr.org"
       ],
       "items": [
@@ -740,7 +1225,7 @@
         },
         {
           "id": "54dbf572dcd9da2873df16dc926755671c833d49",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上 / Former employees say OpenAI and Anthropic prioritized winning over safety",
           "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -748,118 +1233,39 @@
           "published_at": "2026-12-19T13:39:22Z"
         },
         {
-          "id": "b496a2b3001476880a03c486b3476cb590fcae71",
-          "title": "前员工称，OpenAI 和 Anthropic 将胜过对手置于安全之上 - NPR",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-          "source": "www.npr.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T12:47:32.911000Z"
+          "id": "f84a8dba562ceb775fb5503982c35f26f225c0f3",
+          "title": "前员工表示 OpenAI 和 Anthropic 优先考虑的是安全而不是安全 / Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "url": "https://news.ycombinator.com/item?id=50964854",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T13:39:22Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5353,
-      "importance": 0.5353,
-      "importance_score": 0.5353,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8028,
+        "recency": 0.7343,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T12:47:32.911000Z",
+      "earliest_at": "2026-12-19T13:39:22Z",
       "latest_at": "2026-12-19T16:15:41.154000Z",
       "primary_item": {
         "id": "02d35d4282de6749748c29fba799131a89d806e6",
         "title": "前员工称，OpenAI 和 Anthropic 将取胜置于安全之上",
         "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
         "source": "www.npr.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_51792dbb7157",
-      "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "source": "cloud.google.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c4c4849ad635044da87da592e80bc6680773b537",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "cloud.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T03:11:37.872000Z"
-        },
-        {
-          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:58:16Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "cloud.google.com"
-      ],
-      "items": [
-        {
-          "id": "c4c4849ad635044da87da592e80bc6680773b537",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "cloud.google.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-20T03:11:37.872000Z"
-        },
-        {
-          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
-          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
-          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:58:16Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.535,
-      "importance": 0.535,
-      "importance_score": 0.535,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9401,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T16:58:16Z",
-      "latest_at": "2026-12-20T03:11:37.872000Z",
-      "primary_item": {
-        "id": "c4c4849ad635044da87da592e80bc6680773b537",
-        "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
-        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-        "source": "cloud.google.com",
         "source_name": "Buzzing"
       }
     },
@@ -936,15 +1342,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5337,
-      "importance": 0.5337,
-      "importance_score": 0.5337,
+      "score": 0.5215,
+      "importance": 0.5215,
+      "importance_score": 0.5215,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7936,
+        "recency": 0.7259,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -958,6 +1364,85 @@
         "title": "Anthropic 正在成为对科学自由最大的威胁之一",
         "url": "https://twitter.com/mark_k/status/2134189805395120497",
         "source": "twitter.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_51792dbb7157",
+      "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "primary_url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "cloud.google.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z"
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "cloud.google.com"
+      ],
+      "items": [
+        {
+          "id": "c4c4849ad635044da87da592e80bc6680773b537",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "cloud.google.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T03:11:37.872000Z"
+        },
+        {
+          "id": "ebdb3c111087bf3757d164d617fed820c74a966d",
+          "title": "Google 发布可减少编码智能体 token 使用量的开源工具 / Google releases an open-source tool that reduces coding agent token usage",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:58:16Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5206,
+      "importance": 0.5206,
+      "importance_score": 0.5206,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8599,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T16:58:16Z",
+      "latest_at": "2026-12-20T03:11:37.872000Z",
+      "primary_item": {
+        "id": "c4c4849ad635044da87da592e80bc6680773b537",
+        "title": "Google 发布可减少编码智能体 token 使用量的开源工具",
+        "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "source": "cloud.google.com",
         "source_name": "Buzzing"
       }
     },
@@ -1015,15 +1500,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5255,
-      "importance": 0.5255,
-      "importance_score": 0.5255,
+      "score": 0.5119,
+      "importance": 0.5119,
+      "importance_score": 0.5119,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8874,
+        "recency": 0.8116,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1094,15 +1579,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5244,
-      "importance": 0.5244,
-      "importance_score": 0.5244,
+      "score": 0.5109,
+      "importance": 0.5109,
+      "importance_score": 0.5109,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8811,
+        "recency": 0.8058,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1116,321 +1601,6 @@
         "title": "Anthropic CEO Dario Amodei：AI 导致人类灭绝的概率实际上「远低于」10%",
         "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
         "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_53b45cb5c6bf",
-      "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "primary_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T17:41:33Z"
-        },
-        {
-          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://news.ycombinator.com/item?id=50967788",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T17:41:33Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T17:41:33Z"
-        },
-        {
-          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
-          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-          "url": "https://news.ycombinator.com/item?id=50967788",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T17:41:33Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5133,
-      "importance": 0.5133,
-      "importance_score": 0.5133,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8196,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T17:41:33Z",
-      "latest_at": "2026-12-19T17:41:33Z",
-      "primary_item": {
-        "id": "b9d7ea059d757617c880edef8e55541e8b692dc9",
-        "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_9fecbf61a961",
-      "title": "低技术 Webring 目录 / Low Tech Webring Directory",
-      "url": "https://emreed.net/LowTech_Directory",
-      "primary_url": "https://emreed.net/LowTech_Directory",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "2f7e76b97508423165f3284c8a9514e760107725",
-          "title": "低技术 Webring 目录 / Low Tech Webring Directory",
-          "url": "https://emreed.net/LowTech_Directory",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:16:56Z"
-        },
-        {
-          "id": "92f5b3b6bd5a111d3144132bc4f0639b8cb4ebcb",
-          "title": "低技术 Webring 目录 (2025) / Low Tech Webring Directory (2025)",
-          "url": "https://emreed.net/LowTech_Directory",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:16:56Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "2f7e76b97508423165f3284c8a9514e760107725",
-          "title": "低技术 Webring 目录 / Low Tech Webring Directory",
-          "url": "https://emreed.net/LowTech_Directory",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:16:56Z"
-        },
-        {
-          "id": "92f5b3b6bd5a111d3144132bc4f0639b8cb4ebcb",
-          "title": "低技术 Webring 目录 (2025) / Low Tech Webring Directory (2025)",
-          "url": "https://emreed.net/LowTech_Directory",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-19T16:16:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5104,
-      "importance": 0.5104,
-      "importance_score": 0.5104,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8031,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T16:16:56Z",
-      "latest_at": "2026-12-19T16:16:56Z",
-      "primary_item": {
-        "id": "2f7e76b97508423165f3284c8a9514e760107725",
-        "title": "低技术 Webring 目录 / Low Tech Webring Directory",
-        "url": "https://emreed.net/LowTech_Directory",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_57d1c58d1279",
-      "title": "一种出人意料地简单的阻止AI竞赛的方法 - Vox / A surprisingly simple way to stop the AI race",
-      "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-      "primary_url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-      "source": "Recode",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "b53e085291246245ae9745c9d51b0f95ec4ac2e1",
-          "title": "一种出人意料地简单的阻止AI竞赛的方法 - Vox / A surprisingly simple way to stop the AI race",
-          "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-          "source": "Recode",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T12:40:00Z"
-        },
-        {
-          "id": "7c4e70b3d6d89f88a0d9bb00744724d147ca1dd4",
-          "title": "一种出人意料地简单的阻止AI竞赛的方法 - Vox",
-          "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-          "source": "www.vox.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T12:40:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Recode",
-        "www.vox.com"
-      ],
-      "items": [
-        {
-          "id": "b53e085291246245ae9745c9d51b0f95ec4ac2e1",
-          "title": "一种出人意料地简单的阻止AI竞赛的方法 - Vox / A surprisingly simple way to stop the AI race",
-          "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-          "source": "Recode",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T12:40:00Z"
-        },
-        {
-          "id": "7c4e70b3d6d89f88a0d9bb00744724d147ca1dd4",
-          "title": "一种出人意料地简单的阻止AI竞赛的方法 - Vox",
-          "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-          "source": "www.vox.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T12:40:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.503,
-      "importance": 0.503,
-      "importance_score": 0.503,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7622,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T12:40:00Z",
-      "latest_at": "2026-12-19T12:40:00Z",
-      "primary_item": {
-        "id": "b53e085291246245ae9745c9d51b0f95ec4ac2e1",
-        "title": "一种出人意料地简单的阻止AI竞赛的方法 - Vox / A surprisingly simple way to stop the AI race",
-        "url": "https://www.vox.com/future-perfect/515025/ai-hardwired-pause-chips-compute-nvidia",
-        "source": "Recode",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_519ff9d3faff",
-      "title": "0x4m4 / hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "primary_url": "https://github.com/0x4m4/hexstrike-ai",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "9bf16dab1a2bf788c625f406d889b765a7d9b41a",
-          "title": "0x4m4 / hexstrike-ai",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "322be574937a4ebfa2e1f10f1c00200f16132337",
-          "title": "0x4m4 /      hexstrike-ai",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T11:02:55.316000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "9bf16dab1a2bf788c625f406d889b765a7d9b41a",
-          "title": "0x4m4 / hexstrike-ai",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "322be574937a4ebfa2e1f10f1c00200f16132337",
-          "title": "0x4m4 /      hexstrike-ai",
-          "url": "https://github.com/0x4m4/hexstrike-ai",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T11:02:55.316000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5004,
-      "importance": 0.5004,
-      "importance_score": 0.5004,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7477,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T11:02:55.316000Z",
-      "latest_at": "2026-12-19T11:20:01.194304Z",
-      "primary_item": {
-        "id": "9bf16dab1a2bf788c625f406d889b765a7d9b41a",
-        "title": "0x4m4 / hexstrike-ai",
-        "url": "https://github.com/0x4m4/hexstrike-ai",
-        "source": "GitHub · Trending Today",
         "source_name": "TopHub"
       }
     },
@@ -1488,15 +1658,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5195,
-      "importance": 0.5195,
-      "importance_score": 0.5195,
+      "score": 0.5064,
+      "importance": 0.5064,
+      "importance_score": 0.5064,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8539,
+        "recency": 0.781,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1514,30 +1684,109 @@
       }
     },
     {
-      "story_id": "story_8eeea7a52172",
-      "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
-      "primary_url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "story_id": "story_53b45cb5c6bf",
+      "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "primary_url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "abb804533c47863128549950c867bbdc8ad17569",
-          "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+          "id": "5f46cf65fbb0c62e667bcc64194b54f9bf883cc8",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
+          "published_at": "2026-12-19T17:41:33Z"
         },
         {
-          "id": "d6d2b612ff4848a0e6fd3df68a3279f4b40d79d2",
-          "title": "语义化版本控制已死 / Semantic versioning is dead?",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://news.ycombinator.com/item?id=50967788",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T17:41:33Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "5f46cf65fbb0c62e667bcc64194b54f9bf883cc8",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
+          "published_at": "2026-12-19T17:41:33Z"
+        },
+        {
+          "id": "52417a8a12891dd8bbff43c45fa1df5ad741681e",
+          "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+          "url": "https://news.ycombinator.com/item?id=50967788",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-19T17:41:33Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5007,
+      "importance": 0.5007,
+      "importance_score": 0.5007,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7496,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-19T17:41:33Z",
+      "latest_at": "2026-12-19T17:41:33Z",
+      "primary_item": {
+        "id": "5f46cf65fbb0c62e667bcc64194b54f9bf883cc8",
+        "title": "Manifold 开源 Chicane 帮助防御人工智能攻击 / Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_9fecbf61a961",
+      "title": "低技术 Webring 目录 / Low Tech Webring Directory",
+      "url": "https://emreed.net/LowTech_Directory",
+      "primary_url": "https://emreed.net/LowTech_Directory",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "2f7e76b97508423165f3284c8a9514e760107725",
+          "title": "低技术 Webring 目录 / Low Tech Webring Directory",
+          "url": "https://emreed.net/LowTech_Directory",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:16:56Z"
+        },
+        {
+          "id": "92f5b3b6bd5a111d3144132bc4f0639b8cb4ebcb",
+          "title": "低技术 Webring 目录 (2025) / Low Tech Webring Directory (2025)",
+          "url": "https://emreed.net/LowTech_Directory",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-19T16:16:56Z"
         }
       ],
       "source_count": 2,
@@ -1546,128 +1795,49 @@
       ],
       "items": [
         {
-          "id": "abb804533c47863128549950c867bbdc8ad17569",
-          "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+          "id": "2f7e76b97508423165f3284c8a9514e760107725",
+          "title": "低技术 Webring 目录 / Low Tech Webring Directory",
+          "url": "https://emreed.net/LowTech_Directory",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
+          "published_at": "2026-12-19T16:16:56Z"
         },
         {
-          "id": "d6d2b612ff4848a0e6fd3df68a3279f4b40d79d2",
-          "title": "语义化版本控制已死 / Semantic versioning is dead?",
-          "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+          "id": "92f5b3b6bd5a111d3144132bc4f0639b8cb4ebcb",
+          "title": "低技术 Webring 目录 (2025) / Low Tech Webring Directory (2025)",
+          "url": "https://emreed.net/LowTech_Directory",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-19T15:53:34Z"
+          "published_at": "2026-12-19T16:16:56Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5095,
-      "importance": 0.5095,
-      "importance_score": 0.5095,
+      "score": 0.498,
+      "importance": 0.498,
+      "importance_score": 0.498,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7986,
+        "recency": 0.7345,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-19T15:53:34Z",
-      "latest_at": "2026-12-19T15:53:34Z",
+      "earliest_at": "2026-12-19T16:16:56Z",
+      "latest_at": "2026-12-19T16:16:56Z",
       "primary_item": {
-        "id": "abb804533c47863128549950c867bbdc8ad17569",
-        "title": "语义化版本控制已死 / Semantic Versioning Is Dead",
-        "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+        "id": "2f7e76b97508423165f3284c8a9514e760107725",
+        "title": "低技术 Webring 目录 / Low Tech Webring Directory",
+        "url": "https://emreed.net/LowTech_Directory",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_fd0b5ad66704",
-      "title": "HiveForensics-AI / knolo-core",
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "primary_url": "https://github.com/HiveForensics-AI/knolo-core",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
-          "title": "HiveForensics-AI / knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "9bdd0795997914f971a1ebf6ea8a8474c4737671",
-          "title": "HiveForensics-AI /      knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T11:02:55.316000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
-          "title": "HiveForensics-AI / knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "9bdd0795997914f971a1ebf6ea8a8474c4737671",
-          "title": "HiveForensics-AI /      knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T11:02:55.316000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5004,
-      "importance": 0.5004,
-      "importance_score": 0.5004,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7477,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T11:02:55.316000Z",
-      "latest_at": "2026-12-19T11:20:01.194304Z",
-      "primary_item": {
-        "id": "b09bddeac8568d5c68abb52f6c92a721cc98a0b8",
-        "title": "HiveForensics-AI / knolo-core",
-        "url": "https://github.com/HiveForensics-AI/knolo-core",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
       }
     }
   ]
