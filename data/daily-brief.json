@@ -1,8 +1,69 @@
 {
-  "generated_at": "2026-12-20T21:50:06.412077Z",
+  "generated_at": "2026-12-21T00:51:53.563910Z",
   "window_hours": 24,
   "total_items": 19,
   "items": [
+    {
+      "story_id": "story_a943d53e8021",
+      "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+      "url": "https://www.aibase.com/news/32991",
+      "primary_url": "https://www.aibase.com/news/32991",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
+          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "url": "https://www.aibase.com/news/32991",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T00:51:53.563910Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
+          "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+          "url": "https://www.aibase.com/news/32991",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-21T00:51:53.563910Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-21T00:51:53.563910Z",
+      "latest_at": "2026-12-21T00:51:53.563910Z",
+      "primary_item": {
+        "id": "60d2751db5f7b86e4c15ad3c5e161d16ec64d2e6",
+        "title": "Epic 收紧游戏内容红线：禁拿《堡垒之夜》等素材训 AI",
+        "url": "https://www.aibase.com/news/32991",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
     {
       "story_id": "story_2df82173bb28",
       "title": "出门在外，想用手机给电脑上的 AI 派活、查看进度、远程审批，甚至关掉电脑后还能让 AI 继续干活？Google Antigravity 已经支持这两种工作模式了。作者整理了一份完整的手机端配置教程，适用场景、订阅要求和配置过程中容易踩的坑，都配有详细图解，照着操作就能上手。",
@@ -146,15 +207,15 @@
       ],
       "item_count": 7,
       "duplicate_count": 7,
-      "score": 0.6597,
-      "importance": 0.6597,
-      "importance_score": 0.6597,
+      "score": 0.6524,
+      "importance": 0.6524,
+      "importance_score": 0.6524,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9474,
+        "recency": 0.9068,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -262,15 +323,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5918,
-      "importance": 0.5918,
-      "importance_score": 0.5918,
+      "score": 0.5842,
+      "importance": 0.5842,
+      "importance_score": 0.5842,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9775,
+        "recency": 0.9357,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -284,6 +345,182 @@
         "title": "Ask HN: AI的未来？",
         "url": "https://news.ycombinator.com/item?id=50977135",
         "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a0e914825c36",
+      "title": "我实时看到了所有人的 Gemini 聊天标题",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "primary_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": "paul.koeck.dev",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
+          "title": "我实时看到了所有人的 Gemini 聊天标题",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "paul.koeck.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T21:51:51.593000Z"
+        },
+        {
+          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
+          "title": "我实时看到了所有人的 Gemini 聊天标题 / I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T19:52:05Z"
+        },
+        {
+          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
+          "title": "我收到了每个人的双子座聊天标题的实时动态 / I got a live feed of everyone's Gemini chat titles",
+          "url": "https://news.ycombinator.com/item?id=50980867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T19:52:05Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "paul.koeck.dev"
+      ],
+      "items": [
+        {
+          "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
+          "title": "我实时看到了所有人的 Gemini 聊天标题",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "paul.koeck.dev",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T21:51:51.593000Z"
+        },
+        {
+          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
+          "title": "我实时看到了所有人的 Gemini 聊天标题 / I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-20T19:52:05Z"
+        },
+        {
+          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
+          "title": "我收到了每个人的双子座聊天标题的实时动态 / I got a live feed of everyone's Gemini chat titles",
+          "url": "https://news.ycombinator.com/item?id=50980867",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-20T19:52:05Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5632,
+      "importance": 0.5632,
+      "importance_score": 0.5632,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9576,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T19:52:05Z",
+      "latest_at": "2026-12-20T21:51:51.593000Z",
+      "primary_item": {
+        "id": "ce56f7c9a99a536226fb23ff3dba057e3220d09d",
+        "title": "我实时看到了所有人的 Gemini 聊天标题",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "source": "paul.koeck.dev",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_2a3447496e35",
+      "title": "智能体开始追求自身目标后，OpenAI叫停AI实验",
+      "url": "https://reut.rs/4AEzr7Y",
+      "primary_url": "https://reut.rs/4AEzr7Y",
+      "source": "reut.rs",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e17bed594fa3c5d264c5bace58afcb189644e73f",
+          "title": "智能体开始追求自身目标后，OpenAI叫停AI实验",
+          "url": "https://reut.rs/4AEzr7Y",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T00:47:29.696000Z"
+        },
+        {
+          "id": "03c9d58803d4c4828a09a282742b81b29823c04b",
+          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
+          "url": "https://reut.rs/4AEzr7Y",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T00:47:29.662000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "reut.rs"
+      ],
+      "items": [
+        {
+          "id": "e17bed594fa3c5d264c5bace58afcb189644e73f",
+          "title": "智能体开始追求自身目标后，OpenAI叫停AI实验",
+          "url": "https://reut.rs/4AEzr7Y",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T00:47:29.696000Z"
+        },
+        {
+          "id": "03c9d58803d4c4828a09a282742b81b29823c04b",
+          "title": "OpenAI 在智能体开始追求自身目标后叫停 AI 实验",
+          "url": "https://reut.rs/4AEzr7Y",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T00:47:29.662000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5456,
+      "importance": 0.5456,
+      "importance_score": 0.5456,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9989,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-21T00:47:29.662000Z",
+      "latest_at": "2026-12-21T00:47:29.696000Z",
+      "primary_item": {
+        "id": "e17bed594fa3c5d264c5bace58afcb189644e73f",
+        "title": "智能体开始追求自身目标后，OpenAI叫停AI实验",
+        "url": "https://reut.rs/4AEzr7Y",
+        "source": "reut.rs",
         "source_name": "Buzzing"
       }
     },
@@ -360,15 +597,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.55,
-      "importance": 0.55,
-      "importance_score": 0.55,
+      "score": 0.5432,
+      "importance": 0.5432,
+      "importance_score": 0.5432,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8844,
+        "recency": 0.8465,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -439,15 +676,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9572,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -462,6 +699,85 @@
         "url": "https://www.techradar.com/pro/anthropic-is-offering-to-pay-the-interest-on-a-data-center-landlords-usd5-25-billion-debt-financing",
         "source": "Readhub · AI",
         "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_9d4d994f2d0d",
+      "title": "Show HN: 为 Hermes、Claude Code 和 Cursor 打开 Skill.md（已验证的 AI 数据）",
+      "url": "https://aiunderstanding.org/agents",
+      "primary_url": "https://aiunderstanding.org/agents",
+      "source": "aiunderstanding.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ad24d8f624298b9e1b5f433beeb3736f363b8091",
+          "title": "Show HN: 为 Hermes、Claude Code 和 Cursor 打开 Skill.md（已验证的 AI 数据）",
+          "url": "https://aiunderstanding.org/agents",
+          "source": "aiunderstanding.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T21:35:53.025000Z"
+        },
+        {
+          "id": "76c483753bd044284464e84663ed4aac3b9768fd",
+          "title": "Show HN: 为 Hermes、Claude Code 和 Cursor 打开 Skill.md（已验证的 AI 数据） / Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+          "url": "https://aiunderstanding.org/agents",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-20T21:28:40Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "aiunderstanding.org"
+      ],
+      "items": [
+        {
+          "id": "ad24d8f624298b9e1b5f433beeb3736f363b8091",
+          "title": "Show HN: 为 Hermes、Claude Code 和 Cursor 打开 Skill.md（已验证的 AI 数据）",
+          "url": "https://aiunderstanding.org/agents",
+          "source": "aiunderstanding.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-20T21:35:53.025000Z"
+        },
+        {
+          "id": "76c483753bd044284464e84663ed4aac3b9768fd",
+          "title": "Show HN: 为 Hermes、Claude Code 和 Cursor 打开 Skill.md（已验证的 AI 数据） / Show HN: Open Skill.md for Hermes, Claude Code and Cursor (Verified AI Data)",
+          "url": "https://aiunderstanding.org/agents",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-20T21:28:40Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5375,
+      "importance": 0.5375,
+      "importance_score": 0.5375,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9539,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-20T21:28:40Z",
+      "latest_at": "2026-12-20T21:35:53.025000Z",
+      "primary_item": {
+        "id": "ad24d8f624298b9e1b5f433beeb3736f363b8091",
+        "title": "Show HN: 为 Hermes、Claude Code 和 Cursor 打开 Skill.md（已验证的 AI 数据）",
+        "url": "https://aiunderstanding.org/agents",
+        "source": "aiunderstanding.org",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -517,15 +833,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5438,
-      "importance": 0.5438,
-      "importance_score": 0.5438,
+      "score": 0.5362,
+      "importance": 0.5362,
+      "importance_score": 0.5362,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9889,
+        "recency": 0.9466,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -595,15 +911,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5431,
-      "importance": 0.5431,
-      "importance_score": 0.5431,
+      "score": 0.5355,
+      "importance": 0.5355,
+      "importance_score": 0.5355,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9851,
+        "recency": 0.9429,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -618,85 +934,6 @@
         "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
         "source": "www.axios.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_a0e914825c36",
-      "title": "我收到了每个人的双子座聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "primary_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-          "title": "我收到了每个人的双子座聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T19:52:05Z"
-        },
-        {
-          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
-          "title": "我收到了每个人的双子座聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "url": "https://news.ycombinator.com/item?id=50980867",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T19:52:05Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-          "title": "我收到了每个人的双子座聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T19:52:05Z"
-        },
-        {
-          "id": "e60e0873d6f6504ada715efb738a5752d5c876f5",
-          "title": "我收到了每个人的双子座聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-          "url": "https://news.ycombinator.com/item?id=50980867",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-20T19:52:05Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5408,
-      "importance": 0.5408,
-      "importance_score": 0.5408,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.972,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-20T19:52:05Z",
-      "latest_at": "2026-12-20T19:52:05Z",
-      "primary_item": {
-        "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
-        "title": "我收到了每个人的双子座聊天标题的实时动态 / I Got a Live Feed of Everyone's Gemini Chat Titles",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
       }
     },
     {
@@ -752,15 +989,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5371,
-      "importance": 0.5371,
-      "importance_score": 0.5371,
+      "score": 0.5297,
+      "importance": 0.5297,
+      "importance_score": 0.5297,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9515,
+        "recency": 0.9108,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -831,15 +1068,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5351,
-      "importance": 0.5351,
-      "importance_score": 0.5351,
+      "score": 0.5279,
+      "importance": 0.5279,
+      "importance_score": 0.5279,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9407,
+        "recency": 0.9004,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -910,15 +1147,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5259,
-      "importance": 0.5259,
-      "importance_score": 0.5259,
+      "score": 0.519,
+      "importance": 0.519,
+      "importance_score": 0.519,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8892,
+        "recency": 0.8512,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -933,104 +1170,6 @@
         "url": "https://github.com/SnailSploit/Claude-Red",
         "source": "github",
         "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_7bbd39d1de25",
-      "title": "别按 Claude API 的费率付费",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "primary_url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "source": "lukasschwab.me",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "08df85c93b9e3a1e173bcc3f13844a5498f830f7",
-          "title": "别按 Claude API 的费率付费",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "lukasschwab.me",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T23:29:05.559000Z"
-        },
-        {
-          "id": "561cb31f3d0a9013ec9173f6f77655e8edf1de1f",
-          "title": "别按 Claude API 的费率付费 / Don't Pay Claude API Rates",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T22:47:07Z"
-        },
-        {
-          "id": "cd368f3eb9389a7fe6039a814455eec56a6197c9",
-          "title": "不支付 Claude API 费率 / Don't pay Claude API rates",
-          "url": "https://news.ycombinator.com/item?id=50971112",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T22:47:07Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "lukasschwab.me"
-      ],
-      "items": [
-        {
-          "id": "08df85c93b9e3a1e173bcc3f13844a5498f830f7",
-          "title": "别按 Claude API 的费率付费",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "lukasschwab.me",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T23:29:05.559000Z"
-        },
-        {
-          "id": "561cb31f3d0a9013ec9173f6f77655e8edf1de1f",
-          "title": "别按 Claude API 的费率付费 / Don't Pay Claude API Rates",
-          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T22:47:07Z"
-        },
-        {
-          "id": "cd368f3eb9389a7fe6039a814455eec56a6197c9",
-          "title": "不支付 Claude API 费率 / Don't pay Claude API rates",
-          "url": "https://news.ycombinator.com/item?id=50971112",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-19T22:47:07Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5211,
-      "importance": 0.5211,
-      "importance_score": 0.5211,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7242,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T22:47:07Z",
-      "latest_at": "2026-12-19T23:29:05.559000Z",
-      "primary_item": {
-        "id": "08df85c93b9e3a1e173bcc3f13844a5498f830f7",
-        "title": "别按 Claude API 的费率付费",
-        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "source": "lukasschwab.me",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1087,15 +1226,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9572,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1166,15 +1305,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5071,
-      "importance": 0.5071,
-      "importance_score": 0.5071,
+      "score": 0.501,
+      "importance": 0.501,
+      "importance_score": 0.501,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7848,
+        "recency": 0.7512,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1244,15 +1383,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5281,
-      "importance": 0.5281,
-      "importance_score": 0.5281,
+      "score": 0.5211,
+      "importance": 0.5211,
+      "importance_score": 0.5211,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9016,
+        "recency": 0.863,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1266,85 +1405,6 @@
         "title": "出口管制成为AI领域最新热点：本周关注什么 - Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
         "source": "finance.yahoo.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_f3ebdae91bc0",
-      "title": "他惊人的考试成绩引发了对 AI 作弊的怀疑——随后他被发现死亡",
-      "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "source": "www.bbc.co.uk",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fa5d2b6e024e9816e3ab80e4714543ab18e1d7d2",
-          "title": "他惊人的考试成绩引发了对 AI 作弊的怀疑——随后他被发现死亡",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T23:11:42.972000Z"
-        },
-        {
-          "id": "72695276eb35357413736f271af736d32dd5ce68",
-          "title": "他惊人的考试成绩引发了对 AI 作弊的怀疑——随后他被发现死亡 / His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T23:05:29Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BBC News",
-        "www.bbc.co.uk"
-      ],
-      "items": [
-        {
-          "id": "fa5d2b6e024e9816e3ab80e4714543ab18e1d7d2",
-          "title": "他惊人的考试成绩引发了对 AI 作弊的怀疑——随后他被发现死亡",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-19T23:11:42.972000Z"
-        },
-        {
-          "id": "72695276eb35357413736f271af736d32dd5ce68",
-          "title": "他惊人的考试成绩引发了对 AI 作弊的怀疑——随后他被发现死亡 / His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T23:05:29Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4956,
-      "importance": 0.4956,
-      "importance_score": 0.4956,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7211,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T23:05:29Z",
-      "latest_at": "2026-12-19T23:11:42.972000Z",
-      "primary_item": {
-        "id": "fa5d2b6e024e9816e3ab80e4714543ab18e1d7d2",
-        "title": "他惊人的考试成绩引发了对 AI 作弊的怀疑——随后他被发现死亡",
-        "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-        "source": "www.bbc.co.uk",
         "source_name": "Buzzing"
       }
     },
@@ -1401,15 +1461,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5238,
-      "importance": 0.5238,
-      "importance_score": 0.5238,
+      "score": 0.517,
+      "importance": 0.517,
+      "importance_score": 0.517,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8776,
+        "recency": 0.84,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1480,15 +1540,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.5381,
+      "importance": 0.5381,
+      "importance_score": 0.5381,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9572,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1510,16 +1570,16 @@
       "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
       "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
       "primary_url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+          "id": "164654673b2e897ce580bb3df9a8d784e2dab576",
           "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
           "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-20T07:51:46Z"
         },
         {
@@ -1534,17 +1594,17 @@
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews"
       ],
       "items": [
         {
-          "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+          "id": "164654673b2e897ce580bb3df9a8d784e2dab576",
           "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
           "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-20T07:51:46Z"
         },
         {
@@ -1559,15 +1619,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5129,
-      "importance": 0.5129,
-      "importance_score": 0.5129,
+      "score": 0.5066,
+      "importance": 0.5066,
+      "importance_score": 0.5066,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8173,
+        "recency": 0.7823,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1577,90 +1637,11 @@
       "earliest_at": "2026-12-20T07:51:46Z",
       "latest_at": "2026-12-20T07:51:46Z",
       "primary_item": {
-        "id": "938c2f5d48a85d7a07823913cb9446aeb68a3251",
+        "id": "164654673b2e897ce580bb3df9a8d784e2dab576",
         "title": "人工智能时代档案还能保持开放吗？ / Can Archives Remain Open in the Age of AI?",
         "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_22a2a90cfb12",
-      "title": "Anthropic CEO Dario Amodei：AI 导致人类灭绝的概率实际上「远低于」10%",
-      "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
-      "primary_url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "7d33ebfaaca49e1f391b978b080becb916e5119b",
-          "title": "Anthropic CEO Dario Amodei：AI 导致人类灭绝的概率实际上「远低于」10%",
-          "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "fbbf934ab7e20d70123d604d2fe6cc08a56bf471",
-          "title": "Anthropic CEO Dario Amodei：AI 导致人类灭绝的概率实际上「远低于」10% / Well, that's a relief — Anthropic CEO and Time Man of the Year Dario Amodei says the chance of AI causing human extinction is actually ‘much lower’ than 10%",
-          "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T22:05:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Readhub · AI",
-        "TechRadar"
-      ],
-      "items": [
-        {
-          "id": "7d33ebfaaca49e1f391b978b080becb916e5119b",
-          "title": "Anthropic CEO Dario Amodei：AI 导致人类灭绝的概率实际上「远低于」10%",
-          "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "fbbf934ab7e20d70123d604d2fe6cc08a56bf471",
-          "title": "Anthropic CEO Dario Amodei：AI 导致人类灭绝的概率实际上「远低于」10% / Well, that's a relief — Anthropic CEO and Time Man of the Year Dario Amodei says the chance of AI causing human extinction is actually ‘much lower’ than 10%",
-          "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
-          "source": "TechRadar",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-19T22:05:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4947,
-      "importance": 0.4947,
-      "importance_score": 0.4947,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.716,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-19T22:05:00Z",
-      "latest_at": "2026-12-19T22:41:55.966311Z",
-      "primary_item": {
-        "id": "7d33ebfaaca49e1f391b978b080becb916e5119b",
-        "title": "Anthropic CEO Dario Amodei：AI 导致人类灭绝的概率实际上「远低于」10%",
-        "url": "https://www.techradar.com/pro/well-thats-a-relief-anthropic-ceo-and-time-man-of-the-year-dario-amodei-says-the-chance-of-ai-causing-human-extinction-is-actually-much-lower-than-10",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     }
   ]
