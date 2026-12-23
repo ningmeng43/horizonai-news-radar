@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:42:47.262912Z",
+  "generated_at": "2026-12-23T18:31:14.660174Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,15 +38,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.838,
-      "importance": 0.838,
-      "importance_score": 0.838,
+      "score": 0.8238,
+      "importance": 0.8238,
+      "importance_score": 0.8238,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.98,
-        "recency": 0.8444,
+        "recency": 0.7653,
         "story_heat": 0.0
       },
       "category": "official",
@@ -66,270 +66,64 @@
       }
     },
     {
-      "story_id": "story_c0efd3bb69fc",
-      "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "primary_url": "https://openai.com/index/openai-safety-cases-update",
+      "story_id": "story_47c8b3394061",
+      "title": "动画世界 / Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "primary_url": "https://openai.com/index/animating-worlds",
       "source": "OpenAI News",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
+          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
+          "title": "动画世界 / Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "ab45d27ccbe766ddd7da5ffe0ac6abb7f8db84af",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T22:40:46Z"
+          "published_at": "2026-12-23T00:00:00Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
         "OpenAI News"
       ],
       "items": [
         {
-          "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
+          "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
+          "title": "动画世界 / Animating worlds",
+          "url": "https://openai.com/index/animating-worlds",
           "source": "OpenAI News",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "ab45d27ccbe766ddd7da5ffe0ac6abb7f8db84af",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T22:40:46Z"
+          "published_at": "2026-12-23T00:00:00Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8248,
-      "importance": 0.8248,
-      "importance_score": 0.8248,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8098,
+      "importance": 0.8098,
+      "importance_score": 0.8098,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.71,
-        "story_heat": 0.25
+        "recency": 0.7653,
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T12:00:00Z",
-      "latest_at": "2026-12-22T22:40:46Z",
+      "earliest_at": "2026-12-23T00:00:00Z",
+      "latest_at": "2026-12-23T00:00:00Z",
       "primary_item": {
-        "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-        "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update",
+        "id": "c9ee4e177bc120736d874adfc30bced543bc4ea8",
+        "title": "动画世界 / Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
         "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_37802988b772",
-      "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "primary_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8016,
-      "importance": 0.8016,
-      "importance_score": 0.8016,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7647,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T17:07:53Z",
-      "latest_at": "2026-12-22T17:07:53Z",
-      "primary_item": {
-        "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-        "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_dbd5e947011a",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7994,
-      "importance": 0.7994,
-      "importance_score": 0.7994,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7523,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T16:00:00Z",
-      "latest_at": "2026-12-22T16:00:00Z",
-      "primary_item": {
-        "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_05b4320b4b5f",
-      "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "primary_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7956,
-      "importance": 0.7956,
-      "importance_score": 0.7956,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7313,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T14:02:46Z",
-      "latest_at": "2026-12-22T14:02:46Z",
-      "primary_item": {
-        "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-        "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-        "source": "Google DeepMind",
         "source_name": "Official AI Updates"
       }
     },
@@ -368,15 +162,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8214,
-      "importance": 0.8214,
-      "importance_score": 0.8214,
+      "score": 0.8082,
+      "importance": 0.8082,
+      "importance_score": 0.8082,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.95,
-        "recency": 0.7856,
+        "recency": 0.712,
         "story_heat": 0.0
       },
       "category": "official",
@@ -392,68 +186,6 @@
         "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
         "url": "https://openai.com/index/chatgpt-financial-services-updates",
         "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_c63d5b94e62b",
-      "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-      "primary_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:03:34Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:03:34Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8015,
-      "importance": 0.8015,
-      "importance_score": 0.8015,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7639,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T17:03:34Z",
-      "latest_at": "2026-12-22T17:03:34Z",
-      "primary_item": {
-        "id": "007b703168f18081473512740aeb2e83cf1676a0",
-        "title": "公共监控增加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-        "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
@@ -492,15 +224,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -553,15 +285,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -614,15 +346,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -638,6 +370,283 @@
         "url": "https://www.aibase.com/news/33068",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-23",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "8a0e6e1952aa73bacf383f8329b0b703946b3b75",
+          "title": "AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "7d97dd0bbc68e6a3f8b42394875d099f2d177446",
+          "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "3d96ce4cacb4abed39cb0c618cb988c660ce23e3",
+          "title": "作者把自己儿子暑假做的交互网页交给AI，做出了一套包含66秒 3D 讲题微课、海报和PPT的完整课件。通过代码生成动画，让抽象的几何推导过程直观呈现，发现错误还能局部修改，无需重新生成。文中附有完整提示词、成品展示和踩坑记录，除了老师和家长，经常做工作汇报、产品演示的朋友也能从中找到灵感。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "e6d4ce9e03cc2c2670d81199164169264c166006",
+          "title": "最近在海外刷屏的弧线转场短片，甚至连 Claude 新模型的发布视频都用上了这种构图。只要让不同画面的主体轮廓沿着同一条圆弧排列，就能实现丝滑转场。冷逸用 TapNow 实测了 8 种热门 AI 视频玩法，从城市宣传片到格斗场面、30 秒一镜到底的雪崩大片，完整展示了如何让多个 AI 分工完成分镜设计、素材生成、配乐和剪辑。每个案例都附有成片、制作过程和完整提示词，想找视频创作灵感的朋友可以直接拿去试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "92de64adf2b1f5baadb5619575da60758144087f",
+          "title": "有没有发现，用 AI 查资料、解决问题的速度越来越快，但离开 AI，自己好像还是什么都不会？获取知识和真正掌握知识之间，还有很长一段距离。作者分享了一套利用 AI 快速进入陌生领域的六阶段学习法。从搭建知识地图、筛选最值得学习的 20% 核心知识，到通过真实项目练习、查漏补缺，逐步培养独立解决问题的能力。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "9de648fac17658d1411bab91fdd8b7528fcece48",
+          "title": "编程跑分超过了 GPT-6.3 Astra 的 Claude 5.6，能复刻此前那些刷屏的神级玩法吗？卡尔实测了 15 个案例，其中 6 个与 Astra 正面对比，结果却和跑分榜上的表现有些出入。最让人惊喜的是，免费版 Sonnet 5.6 仅用 22 分钟就做出了一款颇有《跑跑卡丁车》味道的网页游戏。文中附有完整提示词和成品演示，一起来看看！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "17670fe979e375b116b444b4fc2f1ac714be133e",
+          "title": "过去，Google DeepMind发布两代前沿模型要间隔 200 多天，如今却在 28 天内接连发布两款。谷歌的 AI 研发速度为什么突然变得这么快？宝玉整理了 Gemini 两位核心负责人在 a16z 播客中的深度访谈，揭秘谷歌如何通过研发团队协同、10 万名工程师及各岗位员工参与内测，将反馈周期从几个月缩短至一周。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "ab46c1d10e5c30bf897ce49d4ed76dde3fd17f5a",
+          "title": "Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "51cc013d17a5a910d652e86fb9cb940cb8fc021c",
+          "title": "做 AI 短片最怕的就是，花了大量积分生成视频，才发现画风不统一、镜头穿帮、配乐节奏对不上。等到下一次创作，又得从头摸索。作者用Orca搭建了一套视频创作工作流，陆续完成了《杭州》《节气》《山海经·异兽特展》等6 部国风短片。从多个 AI 分工协作、独立审查分镜，到先定配乐再做画面，每个环节都设置了质量检查，还能复用以往的素材和创作经验。来上手试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "8a091373ddd23ff72f587df69ce6985e2caff474",
+          "title": "公众号文章收藏了一堆，播客订阅了不少，电子书也囤了好几本，真正看完的却没几个。为了解决信息太多、根本看不过来的问题，向阳乔木做了一款免费开源的 AI 阅读工具 Sip。它能把散落在各个平台的内容汇总成每日早报，将长文转成知识卡片和讲解视频，给两小时的英文播客生成双语字幕，甚至还能自动关联你过去读过的内容。经常陷入信息过载的朋友，可以看看这段 10 分钟的上手演示。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "6163c21af05b7d741a3d2d84101f4c3176369e83",
+          "title": "只给一个字，让 AI 自己构思剧情、设计镜头，拍出一段 15 秒的真人电影短片，谁的演技最自然？冷逸在即梦里测评了 Seedance 2.6、可灵 4.5、PixVerse V7 和 HappyWan 四款视频模型。实测下来，Seedance 2.6 在叙事和人物表演上更胜一筹，HappyWan 则在电商广告中表现突出。文中附有完整提示词和成片对比，做 AI 视频的朋友可以直观看看，哪款模型更适合自己的创作需求。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "1e00747e92362cd89c7d665508a6218cbedef8a8",
+          "title": "同样是操作鼠标完成一幅 144 块的拼图，Claude Opus 5.5一次都没成功，Opus 5.6却5次全部完成。除了视觉理解和电脑操作能力，新模型在解决复杂问题上还有哪些提升？一起来看看",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "533a9229f84a621be9ee809b5f17e42fd993991f",
+          "title": "网站搜索排名下跌，第一反应就是让 AI 改页面、优化关键词？先别急，可能连问题都找错了。即使网站流量翻了一倍，真正使用工具并成功导出的用户却可能更少了。子木分享了一套 SEO 排查思路，从分析哪些关键词丢失了流量、哪些竞品抢走了排名，到追踪用户在哪一步放弃操作。做独立站和出海产品的朋友值得看看，除了关注流量涨跌，更要关注用户进来后，有没有真正解决问题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        }
+      ],
+      "source_count": 13,
+      "source_names": [
+        "社区更新 · 2026-12-22",
+        "社区更新 · 2026-12-23"
+      ],
+      "items": [
+        {
+          "id": "8a0e6e1952aa73bacf383f8329b0b703946b3b75",
+          "title": "AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "7d97dd0bbc68e6a3f8b42394875d099f2d177446",
+          "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "3d96ce4cacb4abed39cb0c618cb988c660ce23e3",
+          "title": "作者把自己儿子暑假做的交互网页交给AI，做出了一套包含66秒 3D 讲题微课、海报和PPT的完整课件。通过代码生成动画，让抽象的几何推导过程直观呈现，发现错误还能局部修改，无需重新生成。文中附有完整提示词、成品展示和踩坑记录，除了老师和家长，经常做工作汇报、产品演示的朋友也能从中找到灵感。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "e6d4ce9e03cc2c2670d81199164169264c166006",
+          "title": "最近在海外刷屏的弧线转场短片，甚至连 Claude 新模型的发布视频都用上了这种构图。只要让不同画面的主体轮廓沿着同一条圆弧排列，就能实现丝滑转场。冷逸用 TapNow 实测了 8 种热门 AI 视频玩法，从城市宣传片到格斗场面、30 秒一镜到底的雪崩大片，完整展示了如何让多个 AI 分工完成分镜设计、素材生成、配乐和剪辑。每个案例都附有成片、制作过程和完整提示词，想找视频创作灵感的朋友可以直接拿去试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "92de64adf2b1f5baadb5619575da60758144087f",
+          "title": "有没有发现，用 AI 查资料、解决问题的速度越来越快，但离开 AI，自己好像还是什么都不会？获取知识和真正掌握知识之间，还有很长一段距离。作者分享了一套利用 AI 快速进入陌生领域的六阶段学习法。从搭建知识地图、筛选最值得学习的 20% 核心知识，到通过真实项目练习、查漏补缺，逐步培养独立解决问题的能力。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "9de648fac17658d1411bab91fdd8b7528fcece48",
+          "title": "编程跑分超过了 GPT-6.3 Astra 的 Claude 5.6，能复刻此前那些刷屏的神级玩法吗？卡尔实测了 15 个案例，其中 6 个与 Astra 正面对比，结果却和跑分榜上的表现有些出入。最让人惊喜的是，免费版 Sonnet 5.6 仅用 22 分钟就做出了一款颇有《跑跑卡丁车》味道的网页游戏。文中附有完整提示词和成品演示，一起来看看！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "17670fe979e375b116b444b4fc2f1ac714be133e",
+          "title": "过去，Google DeepMind发布两代前沿模型要间隔 200 多天，如今却在 28 天内接连发布两款。谷歌的 AI 研发速度为什么突然变得这么快？宝玉整理了 Gemini 两位核心负责人在 a16z 播客中的深度访谈，揭秘谷歌如何通过研发团队协同、10 万名工程师及各岗位员工参与内测，将反馈周期从几个月缩短至一周。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T18:31:14.660174Z"
+        },
+        {
+          "id": "ab46c1d10e5c30bf897ce49d4ed76dde3fd17f5a",
+          "title": "Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "51cc013d17a5a910d652e86fb9cb940cb8fc021c",
+          "title": "做 AI 短片最怕的就是，花了大量积分生成视频，才发现画风不统一、镜头穿帮、配乐节奏对不上。等到下一次创作，又得从头摸索。作者用Orca搭建了一套视频创作工作流，陆续完成了《杭州》《节气》《山海经·异兽特展》等6 部国风短片。从多个 AI 分工协作、独立审查分镜，到先定配乐再做画面，每个环节都设置了质量检查，还能复用以往的素材和创作经验。来上手试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "8a091373ddd23ff72f587df69ce6985e2caff474",
+          "title": "公众号文章收藏了一堆，播客订阅了不少，电子书也囤了好几本，真正看完的却没几个。为了解决信息太多、根本看不过来的问题，向阳乔木做了一款免费开源的 AI 阅读工具 Sip。它能把散落在各个平台的内容汇总成每日早报，将长文转成知识卡片和讲解视频，给两小时的英文播客生成双语字幕，甚至还能自动关联你过去读过的内容。经常陷入信息过载的朋友，可以看看这段 10 分钟的上手演示。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "6163c21af05b7d741a3d2d84101f4c3176369e83",
+          "title": "只给一个字，让 AI 自己构思剧情、设计镜头，拍出一段 15 秒的真人电影短片，谁的演技最自然？冷逸在即梦里测评了 Seedance 2.6、可灵 4.5、PixVerse V7 和 HappyWan 四款视频模型。实测下来，Seedance 2.6 在叙事和人物表演上更胜一筹，HappyWan 则在电商广告中表现突出。文中附有完整提示词和成片对比，做 AI 视频的朋友可以直观看看，哪款模型更适合自己的创作需求。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "1e00747e92362cd89c7d665508a6218cbedef8a8",
+          "title": "同样是操作鼠标完成一幅 144 块的拼图，Claude Opus 5.5一次都没成功，Opus 5.6却5次全部完成。除了视觉理解和电脑操作能力，新模型在解决复杂问题上还有哪些提升？一起来看看",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        },
+        {
+          "id": "533a9229f84a621be9ee809b5f17e42fd993991f",
+          "title": "网站搜索排名下跌，第一反应就是让 AI 改页面、优化关键词？先别急，可能连问题都找错了。即使网站流量翻了一倍，真正使用工具并成功导出的用户却可能更少了。子木分享了一套 SEO 排查思路，从分析哪些关键词丢失了流量、哪些竞品抢走了排名，到追踪用户在哪一步放弃操作。做独立站和出海产品的朋友值得看看，除了关注流量涨跌，更要关注用户进来后，有没有真正解决问题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-22",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-23T11:42:47.262912Z"
+        }
+      ],
+      "item_count": 13,
+      "duplicate_count": 13,
+      "score": 0.6775,
+      "importance": 0.6775,
+      "importance_score": 0.6775,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.4824,
+        "source_tier": 0.54,
+        "ai_relevance": 0.67,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T11:42:47.262912Z",
+      "latest_at": "2026-12-23T18:31:14.660174Z",
+      "primary_item": {
+        "id": "7d97dd0bbc68e6a3f8b42394875d099f2d177446",
+        "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-23",
+        "source_name": "WaytoAGI"
       }
     },
     {
@@ -675,15 +684,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -699,156 +708,6 @@
         "url": "https://www.aibase.com/news/33073",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_2df82173bb28",
-      "title": "Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-22",
-      "source_name": "WaytoAGI",
-      "sources": [
-        {
-          "id": "ab46c1d10e5c30bf897ce49d4ed76dde3fd17f5a",
-          "title": "Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "51cc013d17a5a910d652e86fb9cb940cb8fc021c",
-          "title": "做 AI 短片最怕的就是，花了大量积分生成视频，才发现画风不统一、镜头穿帮、配乐节奏对不上。等到下一次创作，又得从头摸索。作者用Orca搭建了一套视频创作工作流，陆续完成了《杭州》《节气》《山海经·异兽特展》等6 部国风短片。从多个 AI 分工协作、独立审查分镜，到先定配乐再做画面，每个环节都设置了质量检查，还能复用以往的素材和创作经验。来上手试试！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "8a091373ddd23ff72f587df69ce6985e2caff474",
-          "title": "公众号文章收藏了一堆，播客订阅了不少，电子书也囤了好几本，真正看完的却没几个。为了解决信息太多、根本看不过来的问题，向阳乔木做了一款免费开源的 AI 阅读工具 Sip。它能把散落在各个平台的内容汇总成每日早报，将长文转成知识卡片和讲解视频，给两小时的英文播客生成双语字幕，甚至还能自动关联你过去读过的内容。经常陷入信息过载的朋友，可以看看这段 10 分钟的上手演示。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "6163c21af05b7d741a3d2d84101f4c3176369e83",
-          "title": "只给一个字，让 AI 自己构思剧情、设计镜头，拍出一段 15 秒的真人电影短片，谁的演技最自然？冷逸在即梦里测评了 Seedance 2.6、可灵 4.5、PixVerse V7 和 HappyWan 四款视频模型。实测下来，Seedance 2.6 在叙事和人物表演上更胜一筹，HappyWan 则在电商广告中表现突出。文中附有完整提示词和成片对比，做 AI 视频的朋友可以直观看看，哪款模型更适合自己的创作需求。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "1e00747e92362cd89c7d665508a6218cbedef8a8",
-          "title": "同样是操作鼠标完成一幅 144 块的拼图，Claude Opus 5.5一次都没成功，Opus 5.6却5次全部完成。除了视觉理解和电脑操作能力，新模型在解决复杂问题上还有哪些提升？一起来看看",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "533a9229f84a621be9ee809b5f17e42fd993991f",
-          "title": "网站搜索排名下跌，第一反应就是让 AI 改页面、优化关键词？先别急，可能连问题都找错了。即使网站流量翻了一倍，真正使用工具并成功导出的用户却可能更少了。子木分享了一套 SEO 排查思路，从分析哪些关键词丢失了流量、哪些竞品抢走了排名，到追踪用户在哪一步放弃操作。做独立站和出海产品的朋友值得看看，除了关注流量涨跌，更要关注用户进来后，有没有真正解决问题。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        }
-      ],
-      "source_count": 6,
-      "source_names": [
-        "社区更新 · 2026-12-22"
-      ],
-      "items": [
-        {
-          "id": "ab46c1d10e5c30bf897ce49d4ed76dde3fd17f5a",
-          "title": "Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "51cc013d17a5a910d652e86fb9cb940cb8fc021c",
-          "title": "做 AI 短片最怕的就是，花了大量积分生成视频，才发现画风不统一、镜头穿帮、配乐节奏对不上。等到下一次创作，又得从头摸索。作者用Orca搭建了一套视频创作工作流，陆续完成了《杭州》《节气》《山海经·异兽特展》等6 部国风短片。从多个 AI 分工协作、独立审查分镜，到先定配乐再做画面，每个环节都设置了质量检查，还能复用以往的素材和创作经验。来上手试试！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "8a091373ddd23ff72f587df69ce6985e2caff474",
-          "title": "公众号文章收藏了一堆，播客订阅了不少，电子书也囤了好几本，真正看完的却没几个。为了解决信息太多、根本看不过来的问题，向阳乔木做了一款免费开源的 AI 阅读工具 Sip。它能把散落在各个平台的内容汇总成每日早报，将长文转成知识卡片和讲解视频，给两小时的英文播客生成双语字幕，甚至还能自动关联你过去读过的内容。经常陷入信息过载的朋友，可以看看这段 10 分钟的上手演示。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "6163c21af05b7d741a3d2d84101f4c3176369e83",
-          "title": "只给一个字，让 AI 自己构思剧情、设计镜头，拍出一段 15 秒的真人电影短片，谁的演技最自然？冷逸在即梦里测评了 Seedance 2.6、可灵 4.5、PixVerse V7 和 HappyWan 四款视频模型。实测下来，Seedance 2.6 在叙事和人物表演上更胜一筹，HappyWan 则在电商广告中表现突出。文中附有完整提示词和成片对比，做 AI 视频的朋友可以直观看看，哪款模型更适合自己的创作需求。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "1e00747e92362cd89c7d665508a6218cbedef8a8",
-          "title": "同样是操作鼠标完成一幅 144 块的拼图，Claude Opus 5.5一次都没成功，Opus 5.6却5次全部完成。除了视觉理解和电脑操作能力，新模型在解决复杂问题上还有哪些提升？一起来看看",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        },
-        {
-          "id": "533a9229f84a621be9ee809b5f17e42fd993991f",
-          "title": "网站搜索排名下跌，第一反应就是让 AI 改页面、优化关键词？先别急，可能连问题都找错了。即使网站流量翻了一倍，真正使用工具并成功导出的用户却可能更少了。子木分享了一套 SEO 排查思路，从分析哪些关键词丢失了流量、哪些竞品抢走了排名，到追踪用户在哪一步放弃操作。做独立站和出海产品的朋友值得看看，除了关注流量涨跌，更要关注用户进来后，有没有真正解决问题。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-22",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-23T11:42:47.262912Z"
-        }
-      ],
-      "item_count": 6,
-      "duplicate_count": 6,
-      "score": 0.6692,
-      "importance": 0.6692,
-      "importance_score": 0.6692,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 1.0
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T11:42:47.262912Z",
-      "latest_at": "2026-12-23T11:42:47.262912Z",
-      "primary_item": {
-        "id": "ab46c1d10e5c30bf897ce49d4ed76dde3fd17f5a",
-        "title": "Claude Opus 5.6 正式发布前 19 天，部分用户可能就已经用上了，甚至有人在使用 Fable 5.2 时，背后实际运行的却是 Opus 5.6。作者通过近一个月的模型指纹监测，结合回答内容、生成速度和多组题库盲测，还原了 Claude 5.6 从小范围测试、多版本竞争到正式发布的全过程。平时觉得同一个模型突然变聪明、变笨，或者回答风格变了，或许并非错觉。来看看大模型厂商是如何悄悄测试新版本的。",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-22",
-        "source_name": "WaytoAGI"
       }
     },
     {
@@ -886,15 +745,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -947,15 +806,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1008,15 +867,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1032,6 +891,202 @@
         "url": "https://www.aibase.com/news/33063",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_caf11fb46704",
+      "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+      "url": "https://github.com/erfanzar/inferrex",
+      "primary_url": "https://github.com/erfanzar/inferrex",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:59:42.476000Z"
+        },
+        {
+          "id": "7137a9e8fb5c0bcf3fd8f7637ca7030d17a24f12",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:43:24Z"
+        },
+        {
+          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
+          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://news.ycombinator.com/item?id=51022963",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:43:24Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:59:42.476000Z"
+        },
+        {
+          "id": "7137a9e8fb5c0bcf3fd8f7637ca7030d17a24f12",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:43:24Z"
+        },
+        {
+          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
+          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://news.ycombinator.com/item?id=51022963",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:43:24Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5644,
+      "importance": 0.5644,
+      "importance_score": 0.5644,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9642,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T13:43:24Z",
+      "latest_at": "2026-12-23T15:59:42.476000Z",
+      "primary_item": {
+        "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+        "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+        "url": "https://github.com/erfanzar/inferrex",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_838522de5eff",
+      "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "primary_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "www.notebookcheck.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "www.notebookcheck.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:12:42.045000Z"
+        },
+        {
+          "id": "2972ffac3540d32dc59e998aff0ad6ade65cbea8",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:19:20Z"
+        },
+        {
+          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
+          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "url": "https://news.ycombinator.com/item?id=51022703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:19:20Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.notebookcheck.net"
+      ],
+      "items": [
+        {
+          "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "www.notebookcheck.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:12:42.045000Z"
+        },
+        {
+          "id": "2972ffac3540d32dc59e998aff0ad6ade65cbea8",
+          "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T13:19:20Z"
+        },
+        {
+          "id": "6ddc80715bfe8125a7b273d19f70c7890af19c3a",
+          "title": "Claude 5.6 终止有保证的 JSON 输出，并在失败时向您收费 / Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+          "url": "https://news.ycombinator.com/item?id=51022703",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:19:20Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5624,
+      "importance": 0.5624,
+      "importance_score": 0.5624,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9533,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T13:19:20Z",
+      "latest_at": "2026-12-23T15:12:42.045000Z",
+      "primary_item": {
+        "id": "307e8f5bf0d03418f639f81303a19a958fce718c",
+        "title": "Claude 5.6 取消了 JSON 输出保证，失败时还向你收费",
+        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "source": "www.notebookcheck.net",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1126,15 +1181,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5637,
-      "importance": 0.5637,
-      "importance_score": 0.5637,
+      "score": 0.5499,
+      "importance": 0.5499,
+      "importance_score": 0.5499,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8219,
+        "recency": 0.745,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -1224,15 +1279,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5634,
-      "importance": 0.5634,
-      "importance_score": 0.5634,
+      "score": 0.5472,
+      "importance": 0.5472,
+      "importance_score": 0.5472,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9587,
+        "recency": 0.869,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1247,6 +1302,84 @@
         "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
         "source": "metr.org",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_799d7395d3f7",
+      "title": "克劳德 3D 构建 / Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+          "title": "克劳德 3D 构建 / Claude 3D Builds",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T18:20:28.626000Z"
+        },
+        {
+          "id": "7e8b800056ac858fd510dee045c70771e62a168e",
+          "title": "近距离工作 5.6 / Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T18:40:17.356000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+          "title": "克劳德 3D 构建 / Claude 3D Builds",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T18:20:28.626000Z"
+        },
+        {
+          "id": "7e8b800056ac858fd510dee045c70771e62a168e",
+          "title": "近距离工作 5.6 / Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-22T18:40:17.356000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5453,
+      "importance": 0.5453,
+      "importance_score": 0.5453,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9974,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-22T18:40:17.356000Z",
+      "latest_at": "2026-12-23T18:20:28.626000Z",
+      "primary_item": {
+        "id": "c100fa0d9903de62efd7fde9b940be4bcd170491",
+        "title": "克劳德 3D 构建 / Claude 3D Builds",
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "producthunt",
+        "source_name": "NewsNow"
       }
     },
     {
@@ -1284,15 +1417,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7676,
-      "importance": 0.7676,
-      "importance_score": 0.7676,
+      "score": 0.7507,
+      "importance": 0.7507,
+      "importance_score": 0.7507,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9064,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1308,6 +1441,85 @@
         "url": "https://www.aibase.com/news/33066",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_a8f7dfc4bab6",
+      "title": "OpenAI也变得无法使用了——接下来怎么办？",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "primary_url": "https://news.ycombinator.com/item?id=51025085",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "524b7b84d84a68e15f9fae05930f73eadd235085",
+          "title": "OpenAI也变得无法使用了——接下来怎么办？",
+          "url": "https://news.ycombinator.com/item?id=51025085",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T16:31:52.861000Z"
+        },
+        {
+          "id": "f9a62d37fdf52f1a586760eb99caf14097b85138",
+          "title": "OpenAI也变得无法使用了——接下来怎么办？ / OpenAI also becomes unusable – what next?",
+          "url": "https://news.ycombinator.com/item?id=51025085",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T16:17:24Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "524b7b84d84a68e15f9fae05930f73eadd235085",
+          "title": "OpenAI也变得无法使用了——接下来怎么办？",
+          "url": "https://news.ycombinator.com/item?id=51025085",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T16:31:52.861000Z"
+        },
+        {
+          "id": "f9a62d37fdf52f1a586760eb99caf14097b85138",
+          "title": "OpenAI也变得无法使用了——接下来怎么办？ / OpenAI also becomes unusable – what next?",
+          "url": "https://news.ycombinator.com/item?id=51025085",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T16:17:24Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5407,
+      "importance": 0.5407,
+      "importance_score": 0.5407,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9717,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T16:17:24Z",
+      "latest_at": "2026-12-23T16:31:52.861000Z",
+      "primary_item": {
+        "id": "524b7b84d84a68e15f9fae05930f73eadd235085",
+        "title": "OpenAI也变得无法使用了——接下来怎么办？",
+        "url": "https://news.ycombinator.com/item?id=51025085",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1381,15 +1593,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5556,
-      "importance": 0.5556,
-      "importance_score": 0.5556,
+      "score": 0.5402,
+      "importance": 0.5402,
+      "importance_score": 0.5402,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9155,
+        "recency": 0.8298,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1407,81 +1619,81 @@
       }
     },
     {
-      "story_id": "story_accfebce9b94",
-      "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "primary_url": "https://news.ycombinator.com/item?id=51020354",
-      "source": "news.ycombinator.com",
+      "story_id": "story_00c6b5b8fed3",
+      "title": "Ars Live：从《人工智能权利法案》到州级行动",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "primary_url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+      "source": "arstechnica.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-          "url": "https://news.ycombinator.com/item?id=51020354",
-          "source": "news.ycombinator.com",
+          "id": "2342a197c3fa9a8b5394f93174e0edc76d76e9d7",
+          "title": "Ars Live：从《人工智能权利法案》到州级行动",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+          "source": "arstechnica.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-23T11:27:46.483000Z"
+          "published_at": "2026-12-23T16:15:45.195000Z"
         },
         {
-          "id": "c47204d5cd21e7716f862afbaf7fc414b2938aa9",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？ / Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "url": "https://news.ycombinator.com/item?id=51020354",
-          "source": "Hacker News",
+          "id": "8cc3047ea95ae8b442b25dd06db8562a4c744454",
+          "title": "Ars Live：从《人工智能权利法案》到州级行动 / US AI regulations, from principles to (a lack of) actions",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+          "source": "Ars Technica",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-23T08:57:45Z"
+          "published_at": "2026-12-23T16:01:07Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
+        "Ars Technica",
+        "arstechnica.com"
       ],
       "items": [
         {
-          "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-          "url": "https://news.ycombinator.com/item?id=51020354",
-          "source": "news.ycombinator.com",
+          "id": "2342a197c3fa9a8b5394f93174e0edc76d76e9d7",
+          "title": "Ars Live：从《人工智能权利法案》到州级行动",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+          "source": "arstechnica.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-23T11:27:46.483000Z"
+          "published_at": "2026-12-23T16:15:45.195000Z"
         },
         {
-          "id": "c47204d5cd21e7716f862afbaf7fc414b2938aa9",
-          "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？ / Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-          "url": "https://news.ycombinator.com/item?id=51020354",
-          "source": "Hacker News",
+          "id": "8cc3047ea95ae8b442b25dd06db8562a4c744454",
+          "title": "Ars Live：从《人工智能权利法案》到州级行动 / US AI regulations, from principles to (a lack of) actions",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+          "source": "Ars Technica",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-23T08:57:45Z"
+          "published_at": "2026-12-23T16:01:07Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5452,
-      "importance": 0.5452,
-      "importance_score": 0.5452,
+      "score": 0.54,
+      "importance": 0.54,
+      "importance_score": 0.54,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9964,
+        "recency": 0.9679,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-23T08:57:45Z",
-      "latest_at": "2026-12-23T11:27:46.483000Z",
+      "earliest_at": "2026-12-23T16:01:07Z",
+      "latest_at": "2026-12-23T16:15:45.195000Z",
       "primary_item": {
-        "id": "a412c3e5c93506a7c6fe1fbff6c045270ca1ac09",
-        "title": "Ask HN: “AI安全与防护机制”最终会把我们引向反乌托邦吗？",
-        "url": "https://news.ycombinator.com/item?id=51020354",
-        "source": "news.ycombinator.com",
+        "id": "2342a197c3fa9a8b5394f93174e0edc76d76e9d7",
+        "title": "Ars Live：从《人工智能权利法案》到州级行动",
+        "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+        "source": "arstechnica.com",
         "source_name": "Buzzing"
       }
     }
