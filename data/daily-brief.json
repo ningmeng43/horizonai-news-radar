@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:08:52.381076Z",
+  "generated_at": "2026-12-25T03:16:05.996597Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,15 +38,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.843,
-      "importance": 0.843,
-      "importance_score": 0.843,
+      "score": 0.8331,
+      "importance": 0.8331,
+      "importance_score": 0.8331,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9499,
+        "recency": 0.895,
         "story_heat": 0.0
       },
       "category": "official",
@@ -66,81 +66,102 @@
       }
     },
     {
-      "story_id": "story_2bbd192def85",
-      "title": "Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放",
-      "url": "https://www.aibase.com/news/33093",
-      "primary_url": "https://www.aibase.com/news/33093",
+      "story_id": "story_f4f12eb02d33",
+      "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+      "url": "https://www.aibase.com/news/33102",
+      "primary_url": "https://www.aibase.com/news/33102",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "46c080a833328cf7eee1fa290be2a14ce1e7107d",
-          "title": "Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放",
-          "url": "https://www.aibase.com/news/33093",
+          "id": "276bf5016939dd900698686fe02af843e1bfa77a",
+          "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+          "url": "https://www.aibase.com/news/33102",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        },
+        {
+          "id": "3dcbb8c1c56643de8356a3895418d1ed57961479",
+          "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+          "url": "https://www.ithome.com/1/047/257.htm",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "AIbase",
+        "Readhub · AI"
       ],
       "items": [
         {
-          "id": "46c080a833328cf7eee1fa290be2a14ce1e7107d",
-          "title": "Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放",
-          "url": "https://www.aibase.com/news/33093",
+          "id": "276bf5016939dd900698686fe02af843e1bfa77a",
+          "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+          "url": "https://www.aibase.com/news/33102",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        },
+        {
+          "id": "3dcbb8c1c56643de8356a3895418d1ed57961479",
+          "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+          "url": "https://www.ithome.com/1/047/257.htm",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7926,
+      "importance": 0.7926,
+      "importance_score": 0.7926,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8494,
-        "story_heat": 0.0
+        "recency": 1.0,
+        "story_heat": 0.25
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
       "primary_item": {
-        "id": "46c080a833328cf7eee1fa290be2a14ce1e7107d",
-        "title": "Claude Code上线跨项目互发消息，Beta版面向Pro/Max/Ultra开放",
-        "url": "https://www.aibase.com/news/33093",
+        "id": "276bf5016939dd900698686fe02af843e1bfa77a",
+        "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+        "url": "https://www.aibase.com/news/33102",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f92e5832ca24",
-      "title": "Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代",
-      "url": "https://www.aibase.com/news/33098",
-      "primary_url": "https://www.aibase.com/news/33098",
+      "story_id": "story_22069ddd10ac",
+      "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+      "url": "https://www.aibase.com/news/33104",
+      "primary_url": "https://www.aibase.com/news/33104",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "4332cc13806cebfe17ab40813513988d44894e94",
-          "title": "Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代",
-          "url": "https://www.aibase.com/news/33098",
+          "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
+          "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+          "url": "https://www.aibase.com/news/33104",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "source_count": 1,
@@ -149,58 +170,59 @@
       ],
       "items": [
         {
-          "id": "4332cc13806cebfe17ab40813513988d44894e94",
-          "title": "Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代",
-          "url": "https://www.aibase.com/news/33098",
+          "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
+          "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+          "url": "https://www.aibase.com/news/33104",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8494,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
       "primary_item": {
-        "id": "4332cc13806cebfe17ab40813513988d44894e94",
-        "title": "Figure发布真实世界强化学习设施The Loop，400台Figure03机器人5分钟闭环迭代",
-        "url": "https://www.aibase.com/news/33098",
+        "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
+        "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+        "url": "https://www.aibase.com/news/33104",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cd9f86210637",
-      "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
-      "url": "https://www.aibase.com/news/33095",
-      "primary_url": "https://www.aibase.com/news/33095",
+      "story_id": "story_64488dafe1fb",
+      "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
+      "url": "https://www.aibase.com/news/33107",
+      "primary_url": "https://www.aibase.com/news/33107",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e83f0815061f90c1a4b5d0858f8f22a94cba1e7d",
-          "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
-          "url": "https://www.aibase.com/news/33095",
+          "id": "b916a28da9ad2027879ffcaba09b3ddd7aa6588f",
+          "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
+          "url": "https://www.aibase.com/news/33107",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "source_count": 1,
@@ -209,58 +231,59 @@
       ],
       "items": [
         {
-          "id": "e83f0815061f90c1a4b5d0858f8f22a94cba1e7d",
-          "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
-          "url": "https://www.aibase.com/news/33095",
+          "id": "b916a28da9ad2027879ffcaba09b3ddd7aa6588f",
+          "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
+          "url": "https://www.aibase.com/news/33107",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8494,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
       "primary_item": {
-        "id": "e83f0815061f90c1a4b5d0858f8f22a94cba1e7d",
-        "title": "上海推出OPC专项扶持政策，每家企业每月最高获5000元Token补贴",
-        "url": "https://www.aibase.com/news/33095",
+        "id": "b916a28da9ad2027879ffcaba09b3ddd7aa6588f",
+        "title": "原定 Grok 4.9提前变 Grok 4.8 ，马斯克调整 Grok 发布计划",
+        "url": "https://www.aibase.com/news/33107",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f15db5bee1a1",
-      "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
-      "url": "https://www.aibase.com/news/33094",
-      "primary_url": "https://www.aibase.com/news/33094",
+      "story_id": "story_74f63323b112",
+      "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
+      "url": "https://www.aibase.com/news/33106",
+      "primary_url": "https://www.aibase.com/news/33106",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0cb673bf0709c5a7a5d5e68eacf0c6ff12891df0",
-          "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
-          "url": "https://www.aibase.com/news/33094",
+          "id": "8aa895f0a2d3a77310b4917a0a24e4083925d77a",
+          "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
+          "url": "https://www.aibase.com/news/33106",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "source_count": 1,
@@ -269,58 +292,59 @@
       ],
       "items": [
         {
-          "id": "0cb673bf0709c5a7a5d5e68eacf0c6ff12891df0",
-          "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
-          "url": "https://www.aibase.com/news/33094",
+          "id": "8aa895f0a2d3a77310b4917a0a24e4083925d77a",
+          "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
+          "url": "https://www.aibase.com/news/33106",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8494,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
       "primary_item": {
-        "id": "0cb673bf0709c5a7a5d5e68eacf0c6ff12891df0",
-        "title": "写代码搭 3D 世界！OpenAI 用 GPT-Ada 做出可拆解修改的动画",
-        "url": "https://www.aibase.com/news/33094",
+        "id": "8aa895f0a2d3a77310b4917a0a24e4083925d77a",
+        "title": "原定Grok4.9提前变4.8，马斯克宣布1.8万亿参数新模型即将测试",
+        "url": "https://www.aibase.com/news/33106",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_2d279bfa1fff",
-      "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
-      "url": "https://www.aibase.com/news/33096",
-      "primary_url": "https://www.aibase.com/news/33096",
+      "story_id": "story_12abd7169667",
+      "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+      "url": "https://www.aibase.com/news/33100",
+      "primary_url": "https://www.aibase.com/news/33100",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6409b58a399da2056e605ebad1ddcc70e3cbe66a",
-          "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
-          "url": "https://www.aibase.com/news/33096",
+          "id": "c8a6d7470798fa3223e878c2046f6ad5930bcb4e",
+          "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+          "url": "https://www.aibase.com/news/33100",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "source_count": 1,
@@ -329,58 +353,59 @@
       ],
       "items": [
         {
-          "id": "6409b58a399da2056e605ebad1ddcc70e3cbe66a",
-          "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
-          "url": "https://www.aibase.com/news/33096",
+          "id": "c8a6d7470798fa3223e878c2046f6ad5930bcb4e",
+          "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+          "url": "https://www.aibase.com/news/33100",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8494,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
       "primary_item": {
-        "id": "6409b58a399da2056e605ebad1ddcc70e3cbe66a",
-        "title": "成本砍掉 98%！DeepSeek V4.1 Flash 逼近前沿闭源模型",
-        "url": "https://www.aibase.com/news/33096",
+        "id": "c8a6d7470798fa3223e878c2046f6ad5930bcb4e",
+        "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+        "url": "https://www.aibase.com/news/33100",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f21a7057537d",
-      "title": "瘦身近四成、窗口暴涨八倍！Win11 本地 AI 换血 Aion 1.0",
-      "url": "https://www.aibase.com/news/33092",
-      "primary_url": "https://www.aibase.com/news/33092",
+      "story_id": "story_564905e350a3",
+      "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+      "url": "https://www.aibase.com/news/33101",
+      "primary_url": "https://www.aibase.com/news/33101",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "40e452537f3d33745bd3ade1bef1faa7a2fdc1f3",
-          "title": "瘦身近四成、窗口暴涨八倍！Win11 本地 AI 换血 Aion 1.0",
-          "url": "https://www.aibase.com/news/33092",
+          "id": "1393106625cefc8be3ca0dc0f75a0ae60505b99e",
+          "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+          "url": "https://www.aibase.com/news/33101",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "source_count": 1,
@@ -389,38 +414,161 @@
       ],
       "items": [
         {
-          "id": "40e452537f3d33745bd3ade1bef1faa7a2fdc1f3",
-          "title": "瘦身近四成、窗口暴涨八倍！Win11 本地 AI 换血 Aion 1.0",
-          "url": "https://www.aibase.com/news/33092",
+          "id": "1393106625cefc8be3ca0dc0f75a0ae60505b99e",
+          "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+          "url": "https://www.aibase.com/news/33101",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "published_at": "2026-12-25T03:16:05.996597Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8494,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
       "primary_item": {
-        "id": "40e452537f3d33745bd3ade1bef1faa7a2fdc1f3",
-        "title": "瘦身近四成、窗口暴涨八倍！Win11 本地 AI 换血 Aion 1.0",
-        "url": "https://www.aibase.com/news/33092",
+        "id": "1393106625cefc8be3ca0dc0f75a0ae60505b99e",
+        "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+        "url": "https://www.aibase.com/news/33101",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_3882c6be144b",
+      "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+      "url": "https://www.aibase.com/news/33103",
+      "primary_url": "https://www.aibase.com/news/33103",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "93aa95c80c96e7bfb4efa2b7de62426f3a9bbee9",
+          "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+          "url": "https://www.aibase.com/news/33103",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "93aa95c80c96e7bfb4efa2b7de62426f3a9bbee9",
+          "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+          "url": "https://www.aibase.com/news/33103",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
+      "primary_item": {
+        "id": "93aa95c80c96e7bfb4efa2b7de62426f3a9bbee9",
+        "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+        "url": "https://www.aibase.com/news/33103",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_54ce5ee15eca",
+      "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+      "url": "https://www.aibase.com/news/33105",
+      "primary_url": "https://www.aibase.com/news/33105",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3c43d79ec7dac42402039991225d34af9b710fc4",
+          "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+          "url": "https://www.aibase.com/news/33105",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3c43d79ec7dac42402039991225d34af9b710fc4",
+          "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+          "url": "https://www.aibase.com/news/33105",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
+      "primary_item": {
+        "id": "3c43d79ec7dac42402039991225d34af9b710fc4",
+        "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+        "url": "https://www.aibase.com/news/33105",
         "source": "AIbase",
         "source_name": "AIbase"
       }
@@ -498,15 +646,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5661,
-      "importance": 0.5661,
-      "importance_score": 0.5661,
+      "score": 0.556,
+      "importance": 0.556,
+      "importance_score": 0.556,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9741,
+        "recency": 0.9178,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -615,15 +763,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5644,
-      "importance": 0.5644,
-      "importance_score": 0.5644,
+      "score": 0.5558,
+      "importance": 0.5558,
+      "importance_score": 0.5558,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8254,
+        "recency": 0.7777,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -641,63 +789,81 @@
       }
     },
     {
-      "story_id": "story_6fee3bcc30d0",
-      "title": "腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%",
-      "url": "https://www.aibase.com/news/33091",
-      "primary_url": "https://www.aibase.com/news/33091",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_774f7412d1a3",
+      "title": "数学改变的那一天：AI危机——Alain Goriely",
+      "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+      "primary_url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+      "source": "www.youtube.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "fbf7de16611f7f1431efa3bae69aaf91c58d9b43",
-          "title": "腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%",
-          "url": "https://www.aibase.com/news/33091",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "id": "a3810e8e54b91576378c75b3c476f4d4c9787e57",
+          "title": "数学改变的那一天：AI危机——Alain Goriely",
+          "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+          "source": "www.youtube.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T02:23:34.047000Z"
+        },
+        {
+          "id": "8eeed542ab68bfc17736cd2ddfbdffb3fa51cb86",
+          "title": "AI智能体看起来很像恶意软件",
+          "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+          "source": "www.youtube.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T22:39:43.219000Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "www.youtube.com"
       ],
       "items": [
         {
-          "id": "fbf7de16611f7f1431efa3bae69aaf91c58d9b43",
-          "title": "腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%",
-          "url": "https://www.aibase.com/news/33091",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
+          "id": "a3810e8e54b91576378c75b3c476f4d4c9787e57",
+          "title": "数学改变的那一天：AI危机——Alain Goriely",
+          "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+          "source": "www.youtube.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T02:23:34.047000Z"
+        },
+        {
+          "id": "8eeed542ab68bfc17736cd2ddfbdffb3fa51cb86",
+          "title": "AI智能体看起来很像恶意软件",
+          "url": "https://www.youtube.com/watch?v=YgsgyhA4LpU",
+          "source": "www.youtube.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T22:39:43.219000Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5435,
+      "importance": 0.5435,
+      "importance_score": 0.5435,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8494,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9874,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
+      "earliest_at": "2026-12-24T22:39:43.219000Z",
+      "latest_at": "2026-12-25T02:23:34.047000Z",
       "primary_item": {
-        "id": "fbf7de16611f7f1431efa3bae69aaf91c58d9b43",
-        "title": "腾讯混元发布并开源 Hy4.1flash:单任务成本降约83%",
-        "url": "https://www.aibase.com/news/33091",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "a3810e8e54b91576378c75b3c476f4d4c9787e57",
+        "title": "数学改变的那一天：AI危机——Alain Goriely",
+        "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+        "source": "www.youtube.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -773,15 +939,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5452,
-      "importance": 0.5452,
-      "importance_score": 0.5452,
+      "score": 0.5363,
+      "importance": 0.5363,
+      "importance_score": 0.5363,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8579,
+        "recency": 0.8083,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -852,15 +1018,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5435,
-      "importance": 0.5435,
-      "importance_score": 0.5435,
+      "score": 0.5333,
+      "importance": 0.5333,
+      "importance_score": 0.5333,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9874,
+        "recency": 0.9304,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -930,15 +1096,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5432,
-      "importance": 0.5432,
-      "importance_score": 0.5432,
+      "score": 0.5329,
+      "importance": 0.5329,
+      "importance_score": 0.5329,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9854,
+        "recency": 0.9285,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -952,85 +1118,6 @@
         "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
         "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
         "source": "www.theguardian.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_0412a1533ed2",
-      "title": "意识的难题与任何事物都不相关",
-      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "primary_url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "source": "www.astralcodexten.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d4066727143743b11445c8d7d875c165827cd450",
-          "title": "意识的难题与任何事物都不相关",
-          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-          "source": "www.astralcodexten.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T21:36:06.940000Z"
-        },
-        {
-          "id": "a2959a2cb7b10ca421a58402bdad21b04f886763",
-          "title": "意识的难题与任何事物都不相关 / The hard problem of consciousness doesn't correlate with anything",
-          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T23:50:16Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.astralcodexten.com"
-      ],
-      "items": [
-        {
-          "id": "d4066727143743b11445c8d7d875c165827cd450",
-          "title": "意识的难题与任何事物都不相关",
-          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-          "source": "www.astralcodexten.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T21:36:06.940000Z"
-        },
-        {
-          "id": "a2959a2cb7b10ca421a58402bdad21b04f886763",
-          "title": "意识的难题与任何事物都不相关 / The hard problem of consciousness doesn't correlate with anything",
-          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-23T23:50:16Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5418,
-      "importance": 0.5418,
-      "importance_score": 0.5418,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9779,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-23T23:50:16Z",
-      "latest_at": "2026-12-24T21:36:06.940000Z",
-      "primary_item": {
-        "id": "d4066727143743b11445c8d7d875c165827cd450",
-        "title": "意识的难题与任何事物都不相关",
-        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-        "source": "www.astralcodexten.com",
         "source_name": "Buzzing"
       }
     },
@@ -1088,15 +1175,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5398,
-      "importance": 0.5398,
-      "importance_score": 0.5398,
+      "score": 0.5297,
+      "importance": 0.5297,
+      "importance_score": 0.5297,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9666,
+        "recency": 0.9108,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1166,15 +1253,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5398,
-      "importance": 0.5398,
-      "importance_score": 0.5398,
+      "score": 0.5297,
+      "importance": 0.5297,
+      "importance_score": 0.5297,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9666,
+        "recency": 0.9108,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1189,6 +1276,67 @@
         "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
         "source": "finance.yahoo.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a001f80bf4e6",
+      "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
+      "url": "https://www.aibase.com/news/33110",
+      "primary_url": "https://www.aibase.com/news/33110",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
+          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
+          "url": "https://www.aibase.com/news/33110",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
+          "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
+          "url": "https://www.aibase.com/news/33110",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T03:16:05.996597Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T03:16:05.996597Z",
+      "latest_at": "2026-12-25T03:16:05.996597Z",
+      "primary_item": {
+        "id": "ca8bafe25292fbbf700f04c42ceccd41c4cf2c79",
+        "title": "蚂蚁灵光上线“AI许愿”，个人智能体托管服务面向大众铺开",
+        "url": "https://www.aibase.com/news/33110",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
@@ -1244,15 +1392,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5358,
-      "importance": 0.5358,
-      "importance_score": 0.5358,
+      "score": 0.526,
+      "importance": 0.526,
+      "importance_score": 0.526,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9446,
+        "recency": 0.89,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1323,15 +1471,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5352,
-      "importance": 0.5352,
-      "importance_score": 0.5352,
+      "score": 0.5254,
+      "importance": 0.5254,
+      "importance_score": 0.5254,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9409,
+        "recency": 0.8865,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1346,145 +1494,6 @@
         "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_3968608b978d",
-      "title": "OpenAI 正在招聘人员负责实体门店业务，薪酬最高达 42.3 万美元 - Business Insider",
-      "url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-      "primary_url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6b92c818f797f56b6df5c6c3e9e33dec202a5997",
-          "title": "OpenAI 正在招聘人员负责实体门店业务，薪酬最高达 42.3 万美元 - Business Insider",
-          "url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T17:19:35.018000Z"
-        },
-        {
-          "id": "bbeae4e08244e5dc48609951d2130cf0a76150ee",
-          "title": "OpenAI 正在招聘人员负责实体门店业务，薪酬最高达 42.3 万美元 - Business Insider / OpenAI is hiring people to work on physical stores — and paying them up to $423K",
-          "url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T11:35:35Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "6b92c818f797f56b6df5c6c3e9e33dec202a5997",
-          "title": "OpenAI 正在招聘人员负责实体门店业务，薪酬最高达 42.3 万美元 - Business Insider",
-          "url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T17:19:35.018000Z"
-        },
-        {
-          "id": "bbeae4e08244e5dc48609951d2130cf0a76150ee",
-          "title": "OpenAI 正在招聘人员负责实体门店业务，薪酬最高达 42.3 万美元 - Business Insider / OpenAI is hiring people to work on physical stores — and paying them up to $423K",
-          "url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T11:35:35Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5313,
-      "importance": 0.5313,
-      "importance_score": 0.5313,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9194,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T11:35:35Z",
-      "latest_at": "2026-12-24T17:19:35.018000Z",
-      "primary_item": {
-        "id": "6b92c818f797f56b6df5c6c3e9e33dec202a5997",
-        "title": "OpenAI 正在招聘人员负责实体门店业务，薪酬最高达 42.3 万美元 - Business Insider",
-        "url": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_8a7c75e2b9e1",
-      "title": "艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间",
-      "url": "https://www.aibase.com/news/33099",
-      "primary_url": "https://www.aibase.com/news/33099",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7aad59848763d5218c15f9f434e10998ab534ab8",
-          "title": "艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间",
-          "url": "https://www.aibase.com/news/33099",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "7aad59848763d5218c15f9f434e10998ab534ab8",
-          "title": "艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间",
-          "url": "https://www.aibase.com/news/33099",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-24T11:50:38.573961Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7405,
-      "importance": 0.7405,
-      "importance_score": 0.7405,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8494,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-24T11:50:38.573961Z",
-      "latest_at": "2026-12-24T11:50:38.573961Z",
-      "primary_item": {
-        "id": "7aad59848763d5218c15f9f434e10998ab534ab8",
-        "title": "艾维操刀 AI 硬件要进实体店！OpenAI 筹备自主体验空间",
-        "url": "https://www.aibase.com/news/33099",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     }
   ]
