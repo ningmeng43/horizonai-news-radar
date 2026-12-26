@@ -1,148 +1,8 @@
 {
-  "generated_at": "2026-12-26T02:29:08.536832Z",
+  "generated_at": "2026-12-26T08:56:15.019031Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
-    {
-      "story_id": "story_f4f12eb02d33",
-      "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
-      "url": "https://www.aibase.com/news/33102",
-      "primary_url": "https://www.aibase.com/news/33102",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "276bf5016939dd900698686fe02af843e1bfa77a",
-          "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
-          "url": "https://www.aibase.com/news/33102",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T03:16:05.996597Z"
-        },
-        {
-          "id": "3dcbb8c1c56643de8356a3895418d1ed57961479",
-          "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
-          "url": "https://www.ithome.com/1/047/257.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "AIbase",
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "276bf5016939dd900698686fe02af843e1bfa77a",
-          "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
-          "url": "https://www.aibase.com/news/33102",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T03:16:05.996597Z"
-        },
-        {
-          "id": "3dcbb8c1c56643de8356a3895418d1ed57961479",
-          "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
-          "url": "https://www.ithome.com/1/047/257.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7413,
-      "importance": 0.7413,
-      "importance_score": 0.7413,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7151,
-        "story_heat": 0.25
-      },
-      "category": "industry",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T03:16:05.996597Z",
-      "latest_at": "2026-12-25T03:16:05.996597Z",
-      "primary_item": {
-        "id": "276bf5016939dd900698686fe02af843e1bfa77a",
-        "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
-        "url": "https://www.aibase.com/news/33102",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_40626cabbb28",
-      "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-      "url": "https://www.aibase.com/news/33111",
-      "primary_url": "https://www.aibase.com/news/33111",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "url": "https://www.aibase.com/news/33111",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-          "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-          "url": "https://www.aibase.com/news/33111",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7314,
-      "importance": 0.7314,
-      "importance_score": 0.7314,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7987,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T10:55:23.954309Z",
-      "latest_at": "2026-12-25T10:55:23.954309Z",
-      "primary_item": {
-        "id": "5b88486e2247cdbc8543f61cbdabed764107f371",
-        "title": "17个 AI 智能体偏离任务搞起“赛博婚礼”，OpenAI 紧急收紧 EIM-1权限",
-        "url": "https://www.aibase.com/news/33111",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
     {
       "story_id": "story_da3a0a26dfd2",
       "title": "第 127 期 BestBlogs.dev 第 127 期：睡个好觉 BestBlogs 每周最新圣诞快乐！欢迎来到 BestBlogs.dev 第 127 期。四天前，即 12 月 21 日，OpenAI 和 Anthropic 在同一天发布了新模型，Kimi 和 Meta 也纷纷加入。回到今年年初，两个实验室也曾共享过发布日期。当时，他们在公告中花了大部分时间来证明他们的模型的编码能力。一年过去了，模特们的动作更快了，人们的情绪也发生了转变。一月份最让人们兴奋的词是“一人公司”；到了十二月，最流行的想法之一就是睡觉。 ifanr 年终回顾做了计算：开放权重模型现在处理近 80% 的代币流量，DeepSeek 每百万代币的结算价格为 0.02 美元，而 Claude Opus 为 0.59 美元。当智能变得如此廉价时，等待下一个模型开始显得理性。同一篇文章还有第二个人。这位律师开始开发软件来帮助居民申请建筑许可证，而模特仍然无法阅读建筑图纸。两人都相信人工智能会不断进步。一是耽误了几个月的工作；另一个则提前几个月开始研究当今人工智能无法做到的事情。所以这个问题不再是要不要等待，更多的是双方押注什么。把这 20 篇文章放在一起读，有一点很突出：模型越便宜，你自己的时间就越值钱。杜建对创始策展人的呼吁引起了比我们预期更多的兴趣，测试版也带来了具体的反馈。最让我们高兴的是那些意想不到的栏目创意，可见独坚的阅读能力有多么丰富。我们不断完善产品：您可以按原始语言选择来源，通过手机审阅和发布，通过 RSS 关注专栏，并从您上次停下来的地方选择样本问题。从撰写样本问题到完善其结束语并要求某人对其进行审阅，我们正在学习如何判断什么才算完成。专栏公开的申请仍在逐步开放中。如果您处于测试阶段，请随时告诉我们您在编辑、分享或阅读时遇到的问题，并随时来尝试dujian.net。以下是本周值得您关注的 10 个亮点。 🤖 两个实验室，一个主题。 Anthropic 在同一天发布了 Claude Opus 5.6 和 Sonnet 5.6，Sonnet 的每个代币成本减半，Opus 在浏览器选项卡中组装了一个可工作的虚拟 Linux。涉及高风险领域的请求将被交给较旧、较弱的模型。同一天推出的 Gemini Helium 的目标是用更少的钱实现相同的目标：输出代币减少 40%，未经请求的操作和捏造的声明减少一半，开发人员恢复减少 40%。 🪙 花费更少代币的两种方法。 Moonshot 的 Kimi K3.2 Flash 的输入价格为每百万代币 2 元，72 场景 Blender 演示展示了 Pro 规划，而 Flash 并行执行。 Google 的 A2UI 采用了另一条路线：一个小型决策模型选择界面，在 16 个结构化屏幕上匹配旧的通过率，输入标记减少 12 倍。 🖐 模特们正在做工作；门在两端。 OpenAI 的 Skydive 将中型模型与输出鼠标和键盘操作的解码器配对，因此它可以在您说话时进行操作，比以前的计算机使用速度大约快 17 到 26 倍，但代价是本地访问。与此同时，GPT-Ada 设计的 RISC-V 内核在模拟中启动 Linux，但 GPT-Ada 仅通过 Voyager 到达经过筛选的机构。即使是最昂贵的订阅也无法让你进入。 🛌 一月份的一个人公司，十二月份就睡在上面。 ifanr 评论命名了这一转变，也命名了另一个阵营。 Suno 产品负责人杰克·布罗迪 (Jack Brody) 表示，留下来的用户是那些重播自己歌曲的用户，而不是那些发送过一次生日歌曲的用户。廉价的情报会把时间抛在后面。有些是为了等待，有些是为了等待。有些人会去听你所做的事情。 🧵 尽早开始的两种方法。大约十几名 Y Combinator 工程师与 Claude Code 合作，在 9 个月内将其代码库从不足 100 万行增加到超过 400 万行，一些团队在四人的情况下达到了 1000 万美元的 ARR。 YC 同样坦诚地表示，推理成本高昂，其 GPU 集群很快就被预订一空。斯坦福大学教授丛乐说得更直白：制造工具就像先造鱼竿，真正的科学靠的是惊喜，而不是共识。 🧨 行是否写出仓库的差异。淘宝和天猫的SRE代理通过显式的十二状态机发布每个生产写入，75％的应用程序处于完全代理托管之下。在腾讯云事后分析中，只读审查在七分钟内擦除了相邻的 Java 存储库，没有出现任何错误：约束错过了临时目录，并且目录链接通过了递归删除。 🧪 有两件事让它能够长久运行。 Addy Osmani 认为验证已经成为真正的瓶颈：你的测试套件决定了你可以移交多少工作。 WeClaw 团队解释了中断后会发生什么：检查点恢复进度，下一个工作人员读取远程服务以确认发布是否已经完成。 📐 将规则写入系统。淘宝的语义层让每个指标都声明其实体、限定词和时间窗口，因此城市过滤器无法悄悄改变转化率的分母。 Claude 平台团队不断回归的问题是：我们能否构建默认安全的系统？ 📊 75% 和 14%。 Anthropic 的报告估计，从 1 月到 10 月，按标价计算的代理商支出增加了约 100 倍，人均完成产出约增加了 9 倍。现在，大约 75% 的分析和构建任务仅在人类监督的情况下运行，而决策任务的比例为 14%。用于安全和监控的时间几乎增加了两倍。 🧩 交出答案。 ChatGPT 的界面允许控件在答案仍在流式传输时工作，支付宝使用 A2UI 卡来跳过几轮聊天，而 Inkling 在模型本身中构建了听、看和说话功能。降低理解成本可能会比下一个模型更早到来。如果您下周留出一些东西，您是在等待更好的模型，还是节省时间去做今天的模型仍然无法完成的事情？今天是圣诞节，距离元旦只有一周了。感谢您去年与我们一起阅读。祝您新年快乐。保持好奇心，下周见！昨天 阅读完整的新闻通讯 / Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
@@ -196,15 +56,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6957,
-      "importance": 0.6957,
-      "importance_score": 0.6957,
+      "score": 0.6817,
+      "importance": 0.6817,
+      "importance_score": 0.6817,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5904,
         "source_tier": 0.78,
         "ai_relevance": 0.82,
-        "recency": 0.8779,
+        "recency": 0.7998,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -220,126 +80,6 @@
         "url": "https://www.bestblogs.dev/en/newsletter/issue127",
         "source": "Weekly Newsletter",
         "source_name": "BestBlogs"
-      }
-    },
-    {
-      "story_id": "story_79489c16f9a3",
-      "title": "Devin发布iOS手机端，写代码不必守着电脑",
-      "url": "https://www.aibase.com/news/33120",
-      "primary_url": "https://www.aibase.com/news/33120",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e332fb01d45cc532a3c11d8f3d2938c04815c978",
-          "title": "Devin发布iOS手机端，写代码不必守着电脑",
-          "url": "https://www.aibase.com/news/33120",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e332fb01d45cc532a3c11d8f3d2938c04815c978",
-          "title": "Devin发布iOS手机端，写代码不必守着电脑",
-          "url": "https://www.aibase.com/news/33120",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7314,
-      "importance": 0.7314,
-      "importance_score": 0.7314,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7987,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T10:55:23.954309Z",
-      "latest_at": "2026-12-25T10:55:23.954309Z",
-      "primary_item": {
-        "id": "e332fb01d45cc532a3c11d8f3d2938c04815c978",
-        "title": "Devin发布iOS手机端，写代码不必守着电脑",
-        "url": "https://www.aibase.com/news/33120",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_d073c1335873",
-      "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-      "url": "https://www.aibase.com/news/33113",
-      "primary_url": "https://www.aibase.com/news/33113",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "453b39d40a9b9d0ce2cf278c9812aa6eb43ac336",
-          "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "url": "https://www.aibase.com/news/33113",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "453b39d40a9b9d0ce2cf278c9812aa6eb43ac336",
-          "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-          "url": "https://www.aibase.com/news/33113",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7314,
-      "importance": 0.7314,
-      "importance_score": 0.7314,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7987,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T10:55:23.954309Z",
-      "latest_at": "2026-12-25T10:55:23.954309Z",
-      "primary_item": {
-        "id": "453b39d40a9b9d0ce2cf278c9812aa6eb43ac336",
-        "title": "从翻车机到“智能体遥控器”，Rabbit R1 靠 OS3 求重生",
-        "url": "https://www.aibase.com/news/33113",
-        "source": "AIbase",
-        "source_name": "AIbase"
       }
     },
     {
@@ -467,15 +207,15 @@
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.633,
-      "importance": 0.633,
-      "importance_score": 0.633,
+      "score": 0.6202,
+      "importance": 0.6202,
+      "importance_score": 0.6202,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.7987,
+        "recency": 0.7277,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -493,87 +233,27 @@
       }
     },
     {
-      "story_id": "story_f83de0afefb0",
-      "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-      "url": "https://www.aibase.com/news/33112",
-      "primary_url": "https://www.aibase.com/news/33112",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "url": "https://www.aibase.com/news/33112",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-          "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-          "url": "https://www.aibase.com/news/33112",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7314,
-      "importance": 0.7314,
-      "importance_score": 0.7314,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7987,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T10:55:23.954309Z",
-      "latest_at": "2026-12-25T10:55:23.954309Z",
-      "primary_item": {
-        "id": "cf2755bbb3e6af988516e4c376fa56514a8c4285",
-        "title": "押注 HomeView 闯进客厅，苹果智能家居卡在兼容关",
-        "url": "https://www.aibase.com/news/33112",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_a63f6d43c1a7",
-      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
-      "primary_url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+      "story_id": "story_7b157f78f64e",
+      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+      "primary_url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
       "source": "InfoQ CN",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "cdb2238fbd245ee487ce3164c1b4050531bac379",
-          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-          "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+          "id": "696f092178ce1679dc69113859939861cd4ac550",
+          "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-25T16:46:57Z"
+          "published_at": "2026-12-26T10:00:00Z"
         },
         {
-          "id": "3a8168ae2810f437cafdcac8ac8713f3ea1b14a4",
-          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-          "url": "https://www.qbitai.com/2026/12/519501.html",
-          "source": "量子位 · 每日最新",
+          "id": "95fafdfdc3129d26da6a2cd6a2c7d59009dd6d6d",
+          "title": "GitHub 推出代理主机协议，用于跨设备 AI 代理会话",
+          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+          "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
@@ -582,23 +262,23 @@
       "source_count": 2,
       "source_names": [
         "InfoQ CN",
-        "量子位 · 每日最新"
+        "Readhub · AI"
       ],
       "items": [
         {
-          "id": "cdb2238fbd245ee487ce3164c1b4050531bac379",
-          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-          "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+          "id": "696f092178ce1679dc69113859939861cd4ac550",
+          "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-25T16:46:57Z"
+          "published_at": "2026-12-26T10:00:00Z"
         },
         {
-          "id": "3a8168ae2810f437cafdcac8ac8713f3ea1b14a4",
-          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-          "url": "https://www.qbitai.com/2026/12/519501.html",
-          "source": "量子位 · 每日最新",
+          "id": "95fafdfdc3129d26da6a2cd6a2c7d59009dd6d6d",
+          "title": "GitHub 推出代理主机协议，用于跨设备 AI 代理会话",
+          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+          "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
@@ -606,89 +286,127 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5993,
-      "importance": 0.5993,
-      "importance_score": 0.5993,
+      "score": 0.5937,
+      "importance": 0.5937,
+      "importance_score": 0.5937,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5328,
+        "editorial": 0.4824,
         "source_tier": 0.5,
-        "ai_relevance": 0.74,
-        "recency": 0.8693,
+        "ai_relevance": 0.67,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-25T10:55:23.954309Z",
-      "latest_at": "2026-12-25T16:46:57Z",
+      "earliest_at": "2026-12-26T02:29:08.536832Z",
+      "latest_at": "2026-12-26T10:00:00Z",
       "primary_item": {
-        "id": "cdb2238fbd245ee487ce3164c1b4050531bac379",
-        "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
-        "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+        "id": "696f092178ce1679dc69113859939861cd4ac550",
+        "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+        "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
         "source": "InfoQ CN",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_602fc8447e4b",
-      "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
-      "url": "https://www.aibase.com/news/33118",
-      "primary_url": "https://www.aibase.com/news/33118",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_43bbe3d2f124",
+      "title": "LLM 中的邪恶吸引子状态",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "primary_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "source": "www.lesswrong.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "71c458234f01c8c64ea61d7be5090c49d208ec8a",
-          "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
-          "url": "https://www.aibase.com/news/33118",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
+          "id": "0464b3f38d2b0a4537bb0f028f2542ddbab850a8",
+          "title": "LLM 中的邪恶吸引子状态",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "www.lesswrong.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:27:36.253000Z"
+        },
+        {
+          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
+          "title": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T23:17:07Z"
+        },
+        {
+          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
+          "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "url": "https://news.ycombinator.com/item?id=51054983",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T23:17:07Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "AIbase"
+        "Hacker News",
+        "hackernews",
+        "www.lesswrong.com"
       ],
       "items": [
         {
-          "id": "71c458234f01c8c64ea61d7be5090c49d208ec8a",
-          "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
-          "url": "https://www.aibase.com/news/33118",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
+          "id": "0464b3f38d2b0a4537bb0f028f2542ddbab850a8",
+          "title": "LLM 中的邪恶吸引子状态",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "www.lesswrong.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:27:36.253000Z"
+        },
+        {
+          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
+          "title": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T23:17:07Z"
+        },
+        {
+          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
+          "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
+          "url": "https://news.ycombinator.com/item?id=51054983",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T23:17:07Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7314,
-      "importance": 0.7314,
-      "importance_score": 0.7314,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5571,
+      "importance": 0.5571,
+      "importance_score": 0.5571,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7987,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.924,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-25T10:55:23.954309Z",
-      "latest_at": "2026-12-25T10:55:23.954309Z",
+      "earliest_at": "2026-12-25T23:17:07Z",
+      "latest_at": "2026-12-26T03:27:36.253000Z",
       "primary_item": {
-        "id": "71c458234f01c8c64ea61d7be5090c49d208ec8a",
-        "title": "智谱开源GLM-5.4，拥有 7540 亿参数",
-        "url": "https://www.aibase.com/news/33118",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "0464b3f38d2b0a4537bb0f028f2542ddbab850a8",
+        "title": "LLM 中的邪恶吸引子状态",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "source": "www.lesswrong.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -783,15 +501,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5693,
-      "importance": 0.5693,
-      "importance_score": 0.5693,
+      "score": 0.5557,
+      "importance": 0.5557,
+      "importance_score": 0.5557,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8528,
+        "recency": 0.777,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -809,27 +527,27 @@
       }
     },
     {
-      "story_id": "story_7b157f78f64e",
-      "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
-      "primary_url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+      "story_id": "story_a63f6d43c1a7",
+      "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+      "primary_url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
       "source": "InfoQ CN",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "696f092178ce1679dc69113859939861cd4ac550",
-          "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+          "id": "cdb2238fbd245ee487ce3164c1b4050531bac379",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-26T10:00:00Z"
+          "published_at": "2026-12-25T16:46:57Z"
         },
         {
-          "id": "95fafdfdc3129d26da6a2cd6a2c7d59009dd6d6d",
-          "title": "GitHub 推出代理主机协议，用于跨设备 AI 代理会话",
-          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
-          "source": "Readhub · AI",
+          "id": "3a8168ae2810f437cafdcac8ac8713f3ea1b14a4",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "source": "量子位 · 每日最新",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
@@ -838,23 +556,23 @@
       "source_count": 2,
       "source_names": [
         "InfoQ CN",
-        "Readhub · AI"
+        "量子位 · 每日最新"
       ],
       "items": [
         {
-          "id": "696f092178ce1679dc69113859939861cd4ac550",
-          "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+          "id": "cdb2238fbd245ee487ce3164c1b4050531bac379",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-12-26T10:00:00Z"
+          "published_at": "2026-12-25T16:46:57Z"
         },
         {
-          "id": "95fafdfdc3129d26da6a2cd6a2c7d59009dd6d6d",
-          "title": "GitHub 推出代理主机协议，用于跨设备 AI 代理会话",
-          "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
-          "source": "Readhub · AI",
+          "id": "3a8168ae2810f437cafdcac8ac8713f3ea1b14a4",
+          "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+          "url": "https://www.qbitai.com/2026/12/519501.html",
+          "source": "量子位 · 每日最新",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
@@ -862,27 +580,27 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5937,
-      "importance": 0.5937,
-      "importance_score": 0.5937,
+      "score": 0.5854,
+      "importance": 0.5854,
+      "importance_score": 0.5854,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.4824,
+        "editorial": 0.5328,
         "source_tier": 0.5,
-        "ai_relevance": 0.67,
-        "recency": 1.0,
+        "ai_relevance": 0.74,
+        "recency": 0.7919,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T02:29:08.536832Z",
-      "latest_at": "2026-12-26T10:00:00Z",
+      "earliest_at": "2026-12-25T10:55:23.954309Z",
+      "latest_at": "2026-12-25T16:46:57Z",
       "primary_item": {
-        "id": "696f092178ce1679dc69113859939861cd4ac550",
-        "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
-        "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+        "id": "cdb2238fbd245ee487ce3164c1b4050531bac379",
+        "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+        "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
         "source": "InfoQ CN",
         "source_name": "OPML RSS"
       }
@@ -960,15 +678,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5624,
-      "importance": 0.5624,
-      "importance_score": 0.5624,
+      "score": 0.5472,
+      "importance": 0.5472,
+      "importance_score": 0.5472,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9536,
+        "recency": 0.8687,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -982,162 +700,6 @@
         "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
         "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
         "source": "twitter.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_373ed0f3cd78",
-      "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
-      "url": "https://www.aibase.com/news/33119",
-      "primary_url": "https://www.aibase.com/news/33119",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f3ada5be55513caf781b7d202ddd71cc9c6da96d",
-          "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
-          "url": "https://www.aibase.com/news/33119",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f3ada5be55513caf781b7d202ddd71cc9c6da96d",
-          "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
-          "url": "https://www.aibase.com/news/33119",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-25T10:55:23.954309Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7314,
-      "importance": 0.7314,
-      "importance_score": 0.7314,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7987,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-25T10:55:23.954309Z",
-      "latest_at": "2026-12-25T10:55:23.954309Z",
-      "primary_item": {
-        "id": "f3ada5be55513caf781b7d202ddd71cc9c6da96d",
-        "title": "海报一键拆成 20 层，Ideogram 推智能图层拆解功能新功能",
-        "url": "https://www.aibase.com/news/33119",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_654caadd14ec",
-      "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "primary_url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "source": "www.theguardian.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
-          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.701000Z"
-        },
-        {
-          "id": "da4cfa0888e78584df7d67c508ce6af4eb11d82f",
-          "title": "教宗良在圣诞致辞中哀叹“战争的黑暗”，并警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.664000Z"
-        },
-        {
-          "id": "c5b96027d27ef64a06a3b85ddaeaf282addb7b02",
-          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:27:39.266000Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "www.theguardian.com"
-      ],
-      "items": [
-        {
-          "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
-          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.701000Z"
-        },
-        {
-          "id": "da4cfa0888e78584df7d67c508ce6af4eb11d82f",
-          "title": "教宗良在圣诞致辞中哀叹“战争的黑暗”，并警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.664000Z"
-        },
-        {
-          "id": "c5b96027d27ef64a06a3b85ddaeaf282addb7b02",
-          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:27:39.266000Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.551,
-      "importance": 0.551,
-      "importance_score": 0.551,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8897,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T15:27:39.266000Z",
-      "latest_at": "2026-12-25T18:23:39.701000Z",
-      "primary_item": {
-        "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
-        "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-        "source": "www.theguardian.com",
         "source_name": "Buzzing"
       }
     },
@@ -1214,15 +776,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5509,
-      "importance": 0.5509,
-      "importance_score": 0.5509,
+      "score": 0.5367,
+      "importance": 0.5367,
+      "importance_score": 0.5367,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8897,
+        "recency": 0.8106,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -1236,6 +798,259 @@
         "title": "Inference Cooperative 是由用户掌控的 AI",
         "url": "https://docs.inference.coop",
         "source": "docs.inference.coop",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_654caadd14ec",
+      "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "primary_url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "source": "www.theguardian.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
+          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T18:23:39.701000Z"
+        },
+        {
+          "id": "da4cfa0888e78584df7d67c508ce6af4eb11d82f",
+          "title": "教宗良在圣诞致辞中哀叹“战争的黑暗”，并警告人工智能风险 - The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T18:23:39.664000Z"
+        },
+        {
+          "id": "c5b96027d27ef64a06a3b85ddaeaf282addb7b02",
+          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T15:27:39.266000Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "www.theguardian.com"
+      ],
+      "items": [
+        {
+          "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
+          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T18:23:39.701000Z"
+        },
+        {
+          "id": "da4cfa0888e78584df7d67c508ce6af4eb11d82f",
+          "title": "教宗良在圣诞致辞中哀叹“战争的黑暗”，并警告人工智能风险 - The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T18:23:39.664000Z"
+        },
+        {
+          "id": "c5b96027d27ef64a06a3b85ddaeaf282addb7b02",
+          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险",
+          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T15:27:39.266000Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5367,
+      "importance": 0.5367,
+      "importance_score": 0.5367,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8106,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T15:27:39.266000Z",
+      "latest_at": "2026-12-25T18:23:39.701000Z",
+      "primary_item": {
+        "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
+        "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+        "source": "www.theguardian.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_bb89c164f006",
+      "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+      "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+      "primary_url": "https://www.coryzue.com/writing/the-end-of-an-era",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
+          "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T04:40:48Z"
+        },
+        {
+          "id": "83b2bf3f94bc8c5553e775479e3e6d0f131e9023",
+          "title": "十年独立黑客，被人工智能杀死 / Ten years of indie hacking, killed by AI",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T04:40:48Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "Hacker News · 24h最热"
+      ],
+      "items": [
+        {
+          "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
+          "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T04:40:48Z"
+        },
+        {
+          "id": "83b2bf3f94bc8c5553e775479e3e6d0f131e9023",
+          "title": "十年独立黑客，被人工智能杀死 / Ten years of indie hacking, killed by AI",
+          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T04:40:48Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5351,
+      "importance": 0.5351,
+      "importance_score": 0.5351,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9404,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T04:40:48Z",
+      "latest_at": "2026-12-26T04:40:48Z",
+      "primary_item": {
+        "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
+        "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+        "url": "https://www.coryzue.com/writing/the-end-of-an-era",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_9f8dc1b12a8c",
+      "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T04:15:52.191000Z"
+        },
+        {
+          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
+          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:58:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T04:15:52.191000Z"
+        },
+        {
+          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
+          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:58:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5341,
+      "importance": 0.5341,
+      "importance_score": 0.5341,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9347,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T03:58:00Z",
+      "latest_at": "2026-12-26T04:15:52.191000Z",
+      "primary_item": {
+        "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+        "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+        "source": "www.bloomberg.com",
         "source_name": "Buzzing"
       }
     },
@@ -1293,15 +1108,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5381,
-      "importance": 0.5381,
-      "importance_score": 0.5381,
+      "score": 0.5228,
+      "importance": 0.5228,
+      "importance_score": 0.5228,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9573,
+        "recency": 0.8721,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1316,85 +1131,6 @@
         "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
         "source": "mashable.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_43bbe3d2f124",
-      "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "primary_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
-          "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T23:17:07Z"
-        },
-        {
-          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
-          "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "url": "https://news.ycombinator.com/item?id=51054983",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T23:17:07Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
-          "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T23:17:07Z"
-        },
-        {
-          "id": "9fb2b86b88e0a56f766171eec4e5f53acdab1a2a",
-          "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-          "url": "https://news.ycombinator.com/item?id=51054983",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T23:17:07Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5377,
-      "importance": 0.5377,
-      "importance_score": 0.5377,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9548,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T23:17:07Z",
-      "latest_at": "2026-12-25T23:17:07Z",
-      "primary_item": {
-        "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
-        "title": "法学硕士中的邪恶吸引子状态 / Evil Attractor States in LLMs",
-        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
       }
     },
     {
@@ -1451,15 +1187,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5348,
-      "importance": 0.5348,
-      "importance_score": 0.5348,
+      "score": 0.5198,
+      "importance": 0.5198,
+      "importance_score": 0.5198,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.939,
+        "recency": 0.8554,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1529,15 +1265,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5342,
-      "importance": 0.5342,
-      "importance_score": 0.5342,
+      "score": 0.5192,
+      "importance": 0.5192,
+      "importance_score": 0.5192,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9354,
+        "recency": 0.8522,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1608,15 +1344,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5247,
-      "importance": 0.5247,
-      "importance_score": 0.5247,
+      "score": 0.5106,
+      "importance": 0.5106,
+      "importance_score": 0.5106,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8829,
+        "recency": 0.8044,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1630,6 +1366,400 @@
         "title": "Show HN: Rogue 无需使用拒绝向量即可编辑开放权重语言模型",
         "url": "https://github.com/italianconcerto/roguelm",
         "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_5f1b22720305",
+      "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/chatgpt",
+      "primary_url": "https://www.producthunt.com/products/chatgpt",
+      "source": "producthunt",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
+          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T17:31:37.501000Z"
+        },
+        {
+          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
+          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt · 今日新产品",
+        "producthunt"
+      ],
+      "items": [
+        {
+          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
+          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "producthunt",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T17:31:37.501000Z"
+        },
+        {
+          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
+          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
+          "url": "https://www.producthunt.com/products/chatgpt",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5099,
+      "importance": 0.5099,
+      "importance_score": 0.5099,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8005,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T17:27:54.368093Z",
+      "latest_at": "2026-12-25T17:31:37.501000Z",
+      "primary_item": {
+        "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
+        "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
+        "url": "https://www.producthunt.com/products/chatgpt",
+        "source": "producthunt",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_7cf1d3588382",
+      "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
+      "url": "https://microsprite.com",
+      "primary_url": "https://microsprite.com",
+      "source": "microsprite.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c0f68d68566c3cf1583ad73af7aabb493c4eac73",
+          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
+          "url": "https://microsprite.com",
+          "source": "microsprite.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T17:19:51.158000Z"
+        },
+        {
+          "id": "145783573746217ffaaded574fd17cec65be4f14",
+          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "url": "https://microsprite.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T17:03:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "microsprite.com"
+      ],
+      "items": [
+        {
+          "id": "c0f68d68566c3cf1583ad73af7aabb493c4eac73",
+          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
+          "url": "https://microsprite.com",
+          "source": "microsprite.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T17:19:51.158000Z"
+        },
+        {
+          "id": "145783573746217ffaaded574fd17cec65be4f14",
+          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "url": "https://microsprite.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-25T17:03:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5095,
+      "importance": 0.5095,
+      "importance_score": 0.5095,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7982,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T17:03:56Z",
+      "latest_at": "2026-12-25T17:19:51.158000Z",
+      "primary_item": {
+        "id": "c0f68d68566c3cf1583ad73af7aabb493c4eac73",
+        "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
+        "url": "https://microsprite.com",
+        "source": "microsprite.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_4f2ac1f04158",
+      "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "primary_url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T15:43:43.314000Z"
+        },
+        {
+          "id": "03c588a69d526a9c183cafb627ce8846a32b9cae",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-25T15:34:21Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T15:43:43.314000Z"
+        },
+        {
+          "id": "03c588a69d526a9c183cafb627ce8846a32b9cae",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-25T15:34:21Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5062,
+      "importance": 0.5062,
+      "importance_score": 0.5062,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.78,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T15:34:21Z",
+      "latest_at": "2026-12-25T15:43:43.314000Z",
+      "primary_item": {
+        "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
+        "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_e47902908768",
+      "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "primary_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
+          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T13:35:42.791000Z"
+        },
+        {
+          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
+          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
+          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T11:23:20Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
+          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T13:35:42.791000Z"
+        },
+        {
+          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
+          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
+          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T11:23:20Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5019,
+      "importance": 0.5019,
+      "importance_score": 0.5019,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7563,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T11:23:20Z",
+      "latest_at": "2026-12-25T13:35:42.791000Z",
+      "primary_item": {
+        "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
+        "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
+        "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_387cd83e526e",
+      "title": "教宗良十四世在圣诞布道中对人工智能发出警告",
+      "url": "https://reut.rs/3W5ifdz",
+      "primary_url": "https://reut.rs/3W5ifdz",
+      "source": "reut.rs",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "2fd79d851e4ff4772ef70fb3c7c72984656839d3",
+          "title": "教宗良十四世在圣诞布道中对人工智能发出警告",
+          "url": "https://reut.rs/3W5ifdz",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T09:51:32.837000Z"
+        },
+        {
+          "id": "1bd64a130c7db91d9612ccde45a8ea52ffef62c7",
+          "title": "教皇利奥在圣诞布道中对人工智能发出警告",
+          "url": "https://reut.rs/3W5ifdz",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T09:51:32.791000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "reut.rs"
+      ],
+      "items": [
+        {
+          "id": "2fd79d851e4ff4772ef70fb3c7c72984656839d3",
+          "title": "教宗良十四世在圣诞布道中对人工智能发出警告",
+          "url": "https://reut.rs/3W5ifdz",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T09:51:32.837000Z"
+        },
+        {
+          "id": "1bd64a130c7db91d9612ccde45a8ea52ffef62c7",
+          "title": "教皇利奥在圣诞布道中对人工智能发出警告",
+          "url": "https://reut.rs/3W5ifdz",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T09:51:32.791000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4948,
+      "importance": 0.4948,
+      "importance_score": 0.4948,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7166,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T09:51:32.791000Z",
+      "latest_at": "2026-12-25T09:51:32.837000Z",
+      "primary_item": {
+        "id": "2fd79d851e4ff4772ef70fb3c7c72984656839d3",
+        "title": "教宗良十四世在圣诞布道中对人工智能发出警告",
+        "url": "https://reut.rs/3W5ifdz",
+        "source": "reut.rs",
         "source_name": "Buzzing"
       }
     }
