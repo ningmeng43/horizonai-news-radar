@@ -1,8 +1,122 @@
 {
-  "generated_at": "2026-12-26T15:29:03.877522Z",
+  "generated_at": "2026-12-26T19:35:12.461334Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 18,
   "items": [
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-25",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "b2c87b3e607cadce941caa801bcbf9753d049fab",
+          "title": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        },
+        {
+          "id": "e44b92cf067f0024f3055028b52b79dceb887b6f",
+          "title": "同一个项目，明明已经新开了对话，为什么 Claude 还能记得你之前定下的规矩，甚至记得曾经踩过的坑？这背后藏着一套很有意思的机制，一起来了解下！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        },
+        {
+          "id": "f4dccf6ca776c08b6ffd6f38459a09a4643f2e72",
+          "title": "周一让 AI 帮你排查了一次系统故障，到了周四，同样的问题再次出现，它还能记得上次的处理经验，主动发现问题并通知你吗？这篇文章以真实的智能体项目为例，拆解了如何让 AI 拥有长期记忆、主动执行任务、遵守权限规则，甚至在程序崩溃后接着干活。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        },
+        {
+          "id": "e21e01cf941ff826f1c899274650d3be4107aeb5",
+          "title": "搭建一个 AI 知识库只需要 30 分钟，让它真正好用却可能要花上 3 个月。明明资料都存进去了，为什么换个问法就搜不到，甚至还会拿着过期的资料回答问题？作者用动态图解拆解了 8 种RAG架构，从自动改写提问、筛选有效信息，到跨文档查找线索，每种方案都附有实际运行过程、适用场景和成本对比。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "社区更新 · 2026-12-25"
+      ],
+      "items": [
+        {
+          "id": "b2c87b3e607cadce941caa801bcbf9753d049fab",
+          "title": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        },
+        {
+          "id": "e44b92cf067f0024f3055028b52b79dceb887b6f",
+          "title": "同一个项目，明明已经新开了对话，为什么 Claude 还能记得你之前定下的规矩，甚至记得曾经踩过的坑？这背后藏着一套很有意思的机制，一起来了解下！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        },
+        {
+          "id": "f4dccf6ca776c08b6ffd6f38459a09a4643f2e72",
+          "title": "周一让 AI 帮你排查了一次系统故障，到了周四，同样的问题再次出现，它还能记得上次的处理经验，主动发现问题并通知你吗？这篇文章以真实的智能体项目为例，拆解了如何让 AI 拥有长期记忆、主动执行任务、遵守权限规则，甚至在程序崩溃后接着干活。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        },
+        {
+          "id": "e21e01cf941ff826f1c899274650d3be4107aeb5",
+          "title": "搭建一个 AI 知识库只需要 30 分钟，让它真正好用却可能要花上 3 个月。明明资料都存进去了，为什么换个问法就搜不到，甚至还会拿着过期的资料回答问题？作者用动态图解拆解了 8 种RAG架构，从自动改写提问、筛选有效信息，到跨文档查找线索，每种方案都附有实际运行过程、适用场景和成本对比。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-25",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-26T19:35:12.461334Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.6442,
+      "importance": 0.6442,
+      "importance_score": 0.6442,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T19:35:12.461334Z",
+      "latest_at": "2026-12-26T19:35:12.461334Z",
+      "primary_item": {
+        "id": "b2c87b3e607cadce941caa801bcbf9753d049fab",
+        "title": "AI 智能体只是想读一个文件，却要唤醒整台虚拟机，再让它空转几分钟。随着越来越多的 Agent 开始承担视频生成、3D 渲染等高算力任务，这笔隐形成本也会越来越高。正在开发 Agent 应用的朋友，可以看看作者这套方案，以及它在实际落地中还需要解决哪些难题。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-25",
+        "source_name": "WaytoAGI"
+      }
+    },
     {
       "story_id": "story_7b157f78f64e",
       "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
@@ -57,15 +171,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.58,
-      "importance": 0.58,
-      "importance_score": 0.58,
+      "score": 0.5704,
+      "importance": 0.5704,
+      "importance_score": 0.5704,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.4824,
         "source_tier": 0.5,
         "ai_relevance": 0.67,
-        "recency": 0.9239,
+        "recency": 0.8707,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -80,6 +194,104 @@
         "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
         "source": "InfoQ CN",
         "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_a9af9ae6594c",
+      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "epoch.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
+          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T17:19:49.725000Z"
+        },
+        {
+          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T16:19:19Z"
+        },
+        {
+          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://news.ycombinator.com/item?id=51062875",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:19:19Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "epoch.ai",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
+          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T17:19:49.725000Z"
+        },
+        {
+          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
+          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T16:19:19Z"
+        },
+        {
+          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
+          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://news.ycombinator.com/item?id=51062875",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:19:19Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.565,
+      "importance": 0.565,
+      "importance_score": 0.565,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9679,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T16:19:19Z",
+      "latest_at": "2026-12-26T17:19:49.725000Z",
+      "primary_item": {
+        "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
+        "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "source": "epoch.ai",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -154,15 +366,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.566,
-      "importance": 0.566,
-      "importance_score": 0.566,
+      "score": 0.5559,
+      "importance": 0.5559,
+      "importance_score": 0.5559,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9733,
+        "recency": 0.9174,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -176,6 +388,322 @@
         "title": "患者抵触时，大语言模型放弃安全的医疗建议",
         "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
         "source": "www.science.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_cba9a4f4f7ff",
+      "title": "Ask HN: 你希望如何在人工智能时代创业？",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "primary_url": "https://news.ycombinator.com/item?id=51063812",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？",
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T17:35:38.886000Z"
+        },
+        {
+          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T17:23:59Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？",
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T17:35:38.886000Z"
+        },
+        {
+          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
+          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T17:23:59Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5407,
+      "importance": 0.5407,
+      "importance_score": 0.5407,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9716,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T17:23:59Z",
+      "latest_at": "2026-12-26T17:35:38.886000Z",
+      "primary_item": {
+        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
+        "title": "Ask HN: 你希望如何在人工智能时代创业？",
+        "url": "https://news.ycombinator.com/item?id=51063812",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_19079e728e5c",
+      "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
+      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+      "primary_url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
+          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
+          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T17:04:01.262000Z"
+        },
+        {
+          "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
+          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider / Meet the coders searching for AI-proof careers in unexpected places",
+          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T10:00:02Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
+          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
+          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T17:04:01.262000Z"
+        },
+        {
+          "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
+          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider / Meet the coders searching for AI-proof careers in unexpected places",
+          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T10:00:02Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5394,
+      "importance": 0.5394,
+      "importance_score": 0.5394,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9643,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T10:00:02Z",
+      "latest_at": "2026-12-26T17:04:01.262000Z",
+      "primary_item": {
+        "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
+        "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
+        "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_2dd5cb59a388",
+      "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "primary_url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
+          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T16:47:50.447000Z"
+        },
+        {
+          "id": "53927de5badf200b9262f8c05c7419c730acf935",
+          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T15:29:30Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "github.com"
+      ],
+      "items": [
+        {
+          "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
+          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T16:47:50.447000Z"
+        },
+        {
+          "id": "53927de5badf200b9262f8c05c7419c730acf935",
+          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T15:29:30Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5387,
+      "importance": 0.5387,
+      "importance_score": 0.5387,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9605,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T15:29:30Z",
+      "latest_at": "2026-12-26T16:47:50.447000Z",
+      "primary_item": {
+        "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
+        "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_b22f0f4dfc6c",
+      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "primary_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source": "futurism.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "futurism.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T16:32:15.806000Z"
+        },
+        {
+          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:20:23Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "futurism.com"
+      ],
+      "items": [
+        {
+          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "futurism.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T16:32:15.806000Z"
+        },
+        {
+          "id": "c2c91bb1a8fe6a50e50110c7d64d0d69d234208f",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:20:23Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.538,
+      "importance": 0.538,
+      "importance_score": 0.538,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9569,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T15:20:23Z",
+      "latest_at": "2026-12-26T16:32:15.806000Z",
+      "primary_item": {
+        "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
+        "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "source": "futurism.com",
         "source_name": "Buzzing"
       }
     },
@@ -233,15 +761,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.5354,
+      "importance": 0.5354,
+      "importance_score": 0.5354,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.9425,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -276,12 +804,12 @@
           "published_at": "2026-12-26T03:27:36.253000Z"
         },
         {
-          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
+          "id": "8d77bfae4a52de6896555ba6b2cd3e2934df032f",
           "title": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs",
           "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-25T23:17:07Z"
         },
         {
@@ -296,7 +824,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.lesswrong.com"
       ],
@@ -311,12 +839,12 @@
           "published_at": "2026-12-26T03:27:36.253000Z"
         },
         {
-          "id": "67e2ca17761ff3a301786b11e1f838f30363e9f2",
+          "id": "8d77bfae4a52de6896555ba6b2cd3e2934df032f",
           "title": "LLM 中的邪恶吸引子状态 / Evil Attractor States in LLMs",
           "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-25T23:17:07Z"
         },
         {
@@ -331,15 +859,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5421,
-      "importance": 0.5421,
-      "importance_score": 0.5421,
+      "score": 0.5334,
+      "importance": 0.5334,
+      "importance_score": 0.5334,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8406,
+        "recency": 0.7922,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -357,82 +885,82 @@
       }
     },
     {
-      "story_id": "story_50a8c245c7a5",
-      "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
-      "url": "https://news.ycombinator.com/item?id=51060903",
-      "primary_url": "https://news.ycombinator.com/item?id=51060903",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
+      "story_id": "story_496dd7e42247",
+      "title": "如果 AI 这么好，为什么没人用它？ Eduardo Porter / If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "primary_url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
-          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
-          "url": "https://news.ycombinator.com/item?id=51060903",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T13:51:26.433000Z"
+          "id": "2b2d6ddc37bae7a5b7040dcc2ec11350dc2326e5",
+          "title": "如果 AI 这么好，为什么没人用它？ Eduardo Porter / If AI is so good, why is no one using it?",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T14:04:26Z"
         },
         {
-          "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
-          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？ / Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-          "url": "https://news.ycombinator.com/item?id=51060903",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T13:37:46Z"
+          "id": "07f3396cdb54526a0ed3c6dfb17f748dfdc0cb57",
+          "title": "如果 AI 这么好，为什么没人用它？ Eduardo Porter",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:19:36.924000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
+        "Hacker News · 24h最热",
+        "www.theguardian.com"
       ],
       "items": [
         {
-          "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
-          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
-          "url": "https://news.ycombinator.com/item?id=51060903",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T13:51:26.433000Z"
+          "id": "2b2d6ddc37bae7a5b7040dcc2ec11350dc2326e5",
+          "title": "如果 AI 这么好，为什么没人用它？ Eduardo Porter / If AI is so good, why is no one using it?",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T14:04:26Z"
         },
         {
-          "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
-          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？ / Ask HN: When was last time AI answered you honestly \"I Don't know\"",
-          "url": "https://news.ycombinator.com/item?id=51060903",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T13:37:46Z"
+          "id": "07f3396cdb54526a0ed3c6dfb17f748dfdc0cb57",
+          "title": "如果 AI 这么好，为什么没人用它？ Eduardo Porter",
+          "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:19:36.924000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5416,
-      "importance": 0.5416,
-      "importance_score": 0.5416,
+      "score": 0.532,
+      "importance": 0.532,
+      "importance_score": 0.532,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9768,
+        "recency": 0.9235,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T13:37:46Z",
-      "latest_at": "2026-12-26T13:51:26.433000Z",
+      "earliest_at": "2026-12-26T13:19:36.924000Z",
+      "latest_at": "2026-12-26T14:04:26Z",
       "primary_item": {
-        "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
-        "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
-        "url": "https://news.ycombinator.com/item?id=51060903",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
+        "id": "2b2d6ddc37bae7a5b7040dcc2ec11350dc2326e5",
+        "title": "如果 AI 这么好，为什么没人用它？ Eduardo Porter / If AI is so good, why is no one using it?",
+        "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -489,15 +1017,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5415,
-      "importance": 0.5415,
-      "importance_score": 0.5415,
+      "score": 0.5314,
+      "importance": 0.5314,
+      "importance_score": 0.5314,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9762,
+        "recency": 0.92,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -587,15 +1115,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5331,
-      "importance": 0.5331,
-      "importance_score": 0.5331,
+      "score": 0.5249,
+      "importance": 0.5249,
+      "importance_score": 0.5249,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7904,
+        "recency": 0.7449,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -613,100 +1141,237 @@
       }
     },
     {
-      "story_id": "story_bb1b0b527350",
-      "title": "Inference Cooperative 是由用户掌控的 AI",
-      "url": "https://docs.inference.coop",
-      "primary_url": "https://docs.inference.coop",
-      "source": "docs.inference.coop",
+      "story_id": "story_9f8dc1b12a8c",
+      "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+      "source": "www.bloomberg.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
-          "title": "Inference Cooperative 是由用户掌控的 AI",
-          "url": "https://docs.inference.coop",
-          "source": "docs.inference.coop",
+          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:38.526000Z"
+          "published_at": "2026-12-26T04:15:52.191000Z"
         },
         {
-          "id": "59c712574d36e5fea0e713d9cffa90714b18ab4c",
-          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative",
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T15:49:54Z"
-        },
-        {
-          "id": "5c072ff35306c2034fd32011c36f695024493e37",
-          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:49:54Z"
+          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
+          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:58:00Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "docs.inference.coop"
+        "www.bloomberg.com"
       ],
       "items": [
         {
-          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
-          "title": "Inference Cooperative 是由用户掌控的 AI",
-          "url": "https://docs.inference.coop",
-          "source": "docs.inference.coop",
+          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:38.526000Z"
+          "published_at": "2026-12-26T04:15:52.191000Z"
         },
         {
-          "id": "59c712574d36e5fea0e713d9cffa90714b18ab4c",
-          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative",
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T15:49:54Z"
-        },
-        {
-          "id": "5c072ff35306c2034fd32011c36f695024493e37",
-          "title": "Inference Cooperative 是由用户掌控的 AI / Inference Cooperative is AI under users' control",
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:49:54Z"
+          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
+          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T03:58:00Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5235,
-      "importance": 0.5235,
-      "importance_score": 0.5235,
-      "importance_label": "多源热议",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5101,
+      "importance": 0.5101,
+      "importance_score": 0.5101,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7375,
-        "story_heat": 0.5
+        "recency": 0.8015,
+        "story_heat": 0.25
       },
-      "category": "multi_source",
+      "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-25T15:49:54Z",
-      "latest_at": "2026-12-25T18:23:38.526000Z",
+      "earliest_at": "2026-12-26T03:58:00Z",
+      "latest_at": "2026-12-26T04:15:52.191000Z",
       "primary_item": {
-        "id": "12fed2d173cf22138854e36aa8f457851ae36036",
-        "title": "Inference Cooperative 是由用户掌控的 AI",
-        "url": "https://docs.inference.coop",
-        "source": "docs.inference.coop",
+        "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
+        "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_50a8c245c7a5",
+      "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "primary_url": "https://news.ycombinator.com/item?id=51060903",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:51:26.433000Z"
+        },
+        {
+          "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？ / Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:37:46Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:51:26.433000Z"
+        },
+        {
+          "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？ / Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:37:46Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5315,
+      "importance": 0.5315,
+      "importance_score": 0.5315,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9206,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T13:37:46Z",
+      "latest_at": "2026-12-26T13:51:26.433000Z",
+      "primary_item": {
+        "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
+        "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+        "url": "https://news.ycombinator.com/item?id=51060903",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_dfb9cd850503",
+      "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+      "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+      "primary_url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+      "source": "www.cbsnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
+          "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.701000Z"
+        },
+        {
+          "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
+          "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.669000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.cbsnews.com"
+      ],
+      "items": [
+        {
+          "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
+          "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.701000Z"
+        },
+        {
+          "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
+          "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
+          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+          "source": "www.cbsnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T21:51:32.669000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4973,
+      "importance": 0.4973,
+      "importance_score": 0.4973,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7307,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-25T21:51:32.669000Z",
+      "latest_at": "2026-12-25T21:51:32.701000Z",
+      "primary_item": {
+        "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
+        "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
+        "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
+        "source": "www.cbsnews.com",
         "source_name": "Buzzing"
       }
     },
@@ -764,15 +1429,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5198,
-      "importance": 0.5198,
-      "importance_score": 0.5198,
+      "score": 0.5109,
+      "importance": 0.5109,
+      "importance_score": 0.5109,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8555,
+        "recency": 0.8063,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -790,659 +1455,30 @@
       }
     },
     {
-      "story_id": "story_9f8dc1b12a8c",
-      "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-      "source": "www.bloomberg.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
-          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T04:15:52.191000Z"
-        },
-        {
-          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
-          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T03:58:00Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.bloomberg.com"
-      ],
-      "items": [
-        {
-          "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
-          "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T04:15:52.191000Z"
-        },
-        {
-          "id": "0ce2512fc13f8cfef373b21dbb0797ef949442bd",
-          "title": "据央视报道，中国将加快数据规则制定以支持人工智能训练 - Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-          "source": "www.bloomberg.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T03:58:00Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5189,
-      "importance": 0.5189,
-      "importance_score": 0.5189,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8504,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T03:58:00Z",
-      "latest_at": "2026-12-26T04:15:52.191000Z",
-      "primary_item": {
-        "id": "6b03a3891fcf63c3e42ec30530ed7a5c58b4ea9a",
-        "title": "据央视报道，中国将加快出台数据规则以支持人工智能训练",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports",
-        "source": "www.bloomberg.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_0fea10b9acc2",
-      "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
-      "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-      "primary_url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-      "source": "mashable.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "5571063bca48466ba502c06fcdf9756342db1b6b",
-          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
-          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-          "source": "mashable.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T23:27:36.964000Z"
-        },
-        {
-          "id": "764927740a117e52c25edda825961ac13d2ac74c",
-          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable / Inside the bizarre virtual wedding of 17 OpenAI agents",
-          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-          "source": "Mashable",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T16:54:36Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Mashable",
-        "mashable.com"
-      ],
-      "items": [
-        {
-          "id": "5571063bca48466ba502c06fcdf9756342db1b6b",
-          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
-          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-          "source": "mashable.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T23:27:36.964000Z"
-        },
-        {
-          "id": "764927740a117e52c25edda825961ac13d2ac74c",
-          "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable / Inside the bizarre virtual wedding of 17 OpenAI agents",
-          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-          "source": "Mashable",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T16:54:36Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5086,
-      "importance": 0.5086,
-      "importance_score": 0.5086,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7934,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T16:54:36Z",
-      "latest_at": "2026-12-25T23:27:36.964000Z",
-      "primary_item": {
-        "id": "5571063bca48466ba502c06fcdf9756342db1b6b",
-        "title": "OpenAI发布AI智能体婚礼照片及调查结果 - Mashable",
-        "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-        "source": "mashable.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_df397f7f5b0a",
-      "title": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "primary_url": "https://typesafe.ai/blog/jev-1-16",
-      "source": "typesafe.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b100a1213724d67624c8c5c704a00dd4d1c47084",
-          "title": "Jev 1.16",
-          "url": "https://typesafe.ai/blog/jev-1-16",
-          "source": "typesafe.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T22:07:29.544000Z"
-        },
-        {
-          "id": "10380fb75ff31bebc01a9b982ceb96b71df56031",
-          "title": "Jev 1.16 发布 / Jev 1.16 Released",
-          "url": "https://typesafe.ai/blog/jev-1-16",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T19:15:02Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "typesafe.ai"
-      ],
-      "items": [
-        {
-          "id": "b100a1213724d67624c8c5c704a00dd4d1c47084",
-          "title": "Jev 1.16",
-          "url": "https://typesafe.ai/blog/jev-1-16",
-          "source": "typesafe.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T22:07:29.544000Z"
-        },
-        {
-          "id": "10380fb75ff31bebc01a9b982ceb96b71df56031",
-          "title": "Jev 1.16 发布 / Jev 1.16 Released",
-          "url": "https://typesafe.ai/blog/jev-1-16",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T19:15:02Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5059,
-      "importance": 0.5059,
-      "importance_score": 0.5059,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7783,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T19:15:02Z",
-      "latest_at": "2026-12-25T22:07:29.544000Z",
-      "primary_item": {
-        "id": "b100a1213724d67624c8c5c704a00dd4d1c47084",
-        "title": "Jev 1.16",
-        "url": "https://typesafe.ai/blog/jev-1-16",
-        "source": "typesafe.ai",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_dfb9cd850503",
-      "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
-      "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-      "primary_url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-      "source": "www.cbsnews.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
-          "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
-          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-          "source": "www.cbsnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T21:51:32.701000Z"
-        },
-        {
-          "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
-          "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-          "source": "www.cbsnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T21:51:32.669000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.cbsnews.com"
-      ],
-      "items": [
-        {
-          "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
-          "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
-          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-          "source": "www.cbsnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T21:51:32.701000Z"
-        },
-        {
-          "id": "2dc408db9025766ab99c30e9c102b5efdd1daecb",
-          "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-          "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-          "source": "www.cbsnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T21:51:32.669000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5054,
-      "importance": 0.5054,
-      "importance_score": 0.5054,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7753,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T21:51:32.669000Z",
-      "latest_at": "2026-12-25T21:51:32.701000Z",
-      "primary_item": {
-        "id": "73283b4379b330c8a39f161eab82853d0a0bf920",
-        "title": "教皇利奥在圣诞节致辞中敦促世界在战争频发、人工智能崛起之际为人的尊严“醒来” - CBS News",
-        "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-        "source": "www.cbsnews.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_654caadd14ec",
-      "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "primary_url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-      "source": "www.theguardian.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
-          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.701000Z"
-        },
-        {
-          "id": "da4cfa0888e78584df7d67c508ce6af4eb11d82f",
-          "title": "教宗良在圣诞致辞中哀叹“战争的黑暗”，并警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.664000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.theguardian.com"
-      ],
-      "items": [
-        {
-          "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
-          "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.701000Z"
-        },
-        {
-          "id": "da4cfa0888e78584df7d67c508ce6af4eb11d82f",
-          "title": "教宗良在圣诞致辞中哀叹“战争的黑暗”，并警告人工智能风险 - The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:39.664000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4985,
-      "importance": 0.4985,
-      "importance_score": 0.4985,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7375,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T18:23:39.664000Z",
-      "latest_at": "2026-12-25T18:23:39.701000Z",
-      "primary_item": {
-        "id": "334a212cb00d43f406f6ed79653cb2dcc003e490",
-        "title": "教宗良哀叹“战争的黑暗”，并在圣诞致辞中警告人工智能风险 - The Guardian",
-        "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
-        "source": "www.theguardian.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_43919d176085",
-      "title": "Show HN: Rogue 无需使用拒绝向量即可编辑开放权重语言模型",
-      "url": "https://github.com/italianconcerto/roguelm",
-      "primary_url": "https://github.com/italianconcerto/roguelm",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "97368d832f372ce2c1cbb598974e34c83982e3d9",
-          "title": "Show HN: Rogue 无需使用拒绝向量即可编辑开放权重语言模型",
-          "url": "https://github.com/italianconcerto/roguelm",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T17:51:46.215000Z"
-        },
-        {
-          "id": "413ebf0780197430363dbdfe2dce463c6fd16830",
-          "title": "Show HN: Rogue 无需使用拒绝向量即可编辑开放权重语言模型 / Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-          "url": "https://github.com/italianconcerto/roguelm",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T17:48:18Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "97368d832f372ce2c1cbb598974e34c83982e3d9",
-          "title": "Show HN: Rogue 无需使用拒绝向量即可编辑开放权重语言模型",
-          "url": "https://github.com/italianconcerto/roguelm",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T17:51:46.215000Z"
-        },
-        {
-          "id": "413ebf0780197430363dbdfe2dce463c6fd16830",
-          "title": "Show HN: Rogue 无需使用拒绝向量即可编辑开放权重语言模型 / Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-          "url": "https://github.com/italianconcerto/roguelm",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T17:48:18Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4975,
-      "importance": 0.4975,
-      "importance_score": 0.4975,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7318,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T17:48:18Z",
-      "latest_at": "2026-12-25T17:51:46.215000Z",
-      "primary_item": {
-        "id": "97368d832f372ce2c1cbb598974e34c83982e3d9",
-        "title": "Show HN: Rogue 无需使用拒绝向量即可编辑开放权重语言模型",
-        "url": "https://github.com/italianconcerto/roguelm",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5f1b22720305",
-      "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-      "url": "https://www.producthunt.com/products/chatgpt",
-      "primary_url": "https://www.producthunt.com/products/chatgpt",
-      "source": "producthunt",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T17:31:37.501000Z"
-        },
-        {
-          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
-          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt · 今日新产品",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-          "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T17:31:37.501000Z"
-        },
-        {
-          "id": "98b52a679f900da40f5a5c1a7e4a8c9d6c0dc9b5",
-          "title": "ChatGPT 会议点 / ChatGPT Dot for Meetings",
-          "url": "https://www.producthunt.com/products/chatgpt",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4969,
-      "importance": 0.4969,
-      "importance_score": 0.4969,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7283,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T17:27:54.368093Z",
-      "latest_at": "2026-12-25T17:31:37.501000Z",
-      "primary_item": {
-        "id": "016e32f8959eb9faaf067e69d71b452cf7884941",
-        "title": "ChatGPT 和 Codex 中的声音生成 / Sound Generation in ChatGPT and Codex",
-        "url": "https://www.producthunt.com/products/chatgpt",
-        "source": "producthunt",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_7cf1d3588382",
-      "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
-      "url": "https://microsprite.com",
-      "primary_url": "https://microsprite.com",
-      "source": "microsprite.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c0f68d68566c3cf1583ad73af7aabb493c4eac73",
-          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
-          "url": "https://microsprite.com",
-          "source": "microsprite.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T17:19:51.158000Z"
-        },
-        {
-          "id": "145783573746217ffaaded574fd17cec65be4f14",
-          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "url": "https://microsprite.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T17:03:56Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "microsprite.com"
-      ],
-      "items": [
-        {
-          "id": "c0f68d68566c3cf1583ad73af7aabb493c4eac73",
-          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
-          "url": "https://microsprite.com",
-          "source": "microsprite.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T17:19:51.158000Z"
-        },
-        {
-          "id": "145783573746217ffaaded574fd17cec65be4f14",
-          "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器 / Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
-          "url": "https://microsprite.com",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T17:03:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4965,
-      "importance": 0.4965,
-      "importance_score": 0.4965,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7262,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T17:03:56Z",
-      "latest_at": "2026-12-25T17:19:51.158000Z",
-      "primary_item": {
-        "id": "c0f68d68566c3cf1583ad73af7aabb493c4eac73",
-        "title": "Show HN: Microsprite – 支持导出到 Godot/Phaser 和 MCP 的像素艺术编辑器",
-        "url": "https://microsprite.com",
-        "source": "microsprite.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_9148e31342dd",
-      "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
-      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
-      "primary_url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "story_id": "story_614c26e40230",
+      "title": "建立私人人工智能家庭实验室 / Building a Private AI Homelab",
+      "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
+      "primary_url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "d10e9dfd2ef86dfeed2505960832b9e806fae31a",
-          "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
-          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+          "id": "d8adf1903c9a75b133244715b7ecacbf2adbb96c",
+          "title": "建立私人人工智能家庭实验室 / Building a Private AI Homelab",
+          "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-25T17:35:19Z"
+          "published_at": "2026-12-25T19:46:29Z"
         },
         {
-          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
-          "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
-          "url": "https://news.ycombinator.com/item?id=51051727",
+          "id": "6cdb4ee18966ac19d17fed61942cf9eae2a9cf33",
+          "title": "建立私人人工智能家庭实验室 / Building a Private AI Homelab",
+          "url": "https://news.ycombinator.com/item?id=51053076",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T17:35:19Z"
+          "published_at": "2026-12-25T19:46:29Z"
         }
       ],
       "source_count": 2,
@@ -1452,207 +1488,49 @@
       ],
       "items": [
         {
-          "id": "d10e9dfd2ef86dfeed2505960832b9e806fae31a",
-          "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
-          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+          "id": "d8adf1903c9a75b133244715b7ecacbf2adbb96c",
+          "title": "建立私人人工智能家庭实验室 / Building a Private AI Homelab",
+          "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-25T17:35:19Z"
+          "published_at": "2026-12-25T19:46:29Z"
         },
         {
-          "id": "d2d200783e653c15b3f69f9cdb041235d27661a8",
-          "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
-          "url": "https://news.ycombinator.com/item?id=51051727",
+          "id": "6cdb4ee18966ac19d17fed61942cf9eae2a9cf33",
+          "title": "建立私人人工智能家庭实验室 / Building a Private AI Homelab",
+          "url": "https://news.ycombinator.com/item?id=51053076",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-25T17:35:19Z"
+          "published_at": "2026-12-25T19:46:29Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.497,
-      "importance": 0.497,
-      "importance_score": 0.497,
+      "score": 0.4934,
+      "importance": 0.4934,
+      "importance_score": 0.4934,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7289,
+        "recency": 0.709,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-25T17:35:19Z",
-      "latest_at": "2026-12-25T17:35:19Z",
+      "earliest_at": "2026-12-25T19:46:29Z",
+      "latest_at": "2026-12-25T19:46:29Z",
       "primary_item": {
-        "id": "d10e9dfd2ef86dfeed2505960832b9e806fae31a",
-        "title": "谷歌如何利用ADK和MCP构建数据中心供应链AI平台 / How Google builds a data center supply chain AI platform with ADK and MCP",
-        "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+        "id": "d8adf1903c9a75b133244715b7ecacbf2adbb96c",
+        "title": "建立私人人工智能家庭实验室 / Building a Private AI Homelab",
+        "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_b8553593681e",
-      "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-      "url": "https://github.com/cr0sh/leo-public",
-      "primary_url": "https://github.com/cr0sh/leo-public",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "da1d215b5d130669ed18cf9c8f5022d4e880a5aa",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T16:32:04.586000Z"
-        },
-        {
-          "id": "04664602a16cfd7d4c487af23128e23d9a170289",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行 / Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T16:15:17Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "da1d215b5d130669ed18cf9c8f5022d4e880a5aa",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T16:32:04.586000Z"
-        },
-        {
-          "id": "04664602a16cfd7d4c487af23128e23d9a170289",
-          "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行 / Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T16:15:17Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.495,
-      "importance": 0.495,
-      "importance_score": 0.495,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7179,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T16:15:17Z",
-      "latest_at": "2026-12-25T16:32:04.586000Z",
-      "primary_item": {
-        "id": "da1d215b5d130669ed18cf9c8f5022d4e880a5aa",
-        "title": "Show HN: “完整权重” DeepSeek v4.1 Flash，2x M5 Ultra 256GB，张量并行",
-        "url": "https://github.com/cr0sh/leo-public",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_4f2ac1f04158",
-      "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "primary_url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:43:43.314000Z"
-        },
-        {
-          "id": "03c588a69d526a9c183cafb627ce8846a32b9cae",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-25T15:34:21Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "HN Algolia · AI 24h",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:43:43.314000Z"
-        },
-        {
-          "id": "03c588a69d526a9c183cafb627ce8846a32b9cae",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-25T15:34:21Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4935,
-      "importance": 0.4935,
-      "importance_score": 0.4935,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7096,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T15:34:21Z",
-      "latest_at": "2026-12-25T15:43:43.314000Z",
-      "primary_item": {
-        "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
-        "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-        "url": "https://news.ycombinator.com/item?id=51050528",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
       }
     }
   ]
