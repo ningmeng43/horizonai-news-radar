@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:13:38.073036Z",
+  "generated_at": "2026-12-28T01:27:14.405030Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -76,15 +76,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.8861,
-      "importance": 0.8861,
-      "importance_score": 0.8861,
+      "score": 0.8764,
+      "importance": 0.8764,
+      "importance_score": 0.8764,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9119,
+        "recency": 0.8579,
         "story_heat": 0.5
       },
       "category": "official",
@@ -105,63 +105,247 @@
       }
     },
     {
-      "story_id": "story_143f4e4271f1",
-      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-      "source": "Daily Digest",
-      "source_name": "AI HubToday",
+      "story_id": "story_a06650ad235f",
+      "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+      "url": "https://www.aibase.com/news/43123",
+      "primary_url": "https://www.aibase.com/news/43123",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z"
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Daily Digest"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-          "source": "Daily Digest",
-          "source_name": "AI HubToday",
-          "site_id": "aihubtoday",
-          "published_at": "2026-12-27T03:33:35Z"
+          "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+          "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+          "url": "https://www.aibase.com/news/43123",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7271,
-      "importance": 0.7271,
-      "importance_score": 0.7271,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7748,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-27T03:33:35Z",
-      "latest_at": "2026-12-27T03:33:35Z",
+      "earliest_at": "2026-12-28T01:27:14.405030Z",
+      "latest_at": "2026-12-28T01:27:14.405030Z",
       "primary_item": {
-        "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
-        "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
-        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
-        "source": "Daily Digest",
-        "source_name": "AI HubToday"
+        "id": "65f41884b494e36e94ae6184d9c5c7ebb3cde70c",
+        "title": "Mercor 测试显示 GPT-6.2Astra 在《纽约客》配文大赛中74% 败给人类，AI 评委却高度认可",
+        "url": "https://www.aibase.com/news/43123",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_ac81552fde1f",
+      "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+      "url": "https://www.aibase.com/news/43124",
+      "primary_url": "https://www.aibase.com/news/43124",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9202f741144636d53fe27b8604468159975b46e7",
+          "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+          "url": "https://www.aibase.com/news/43124",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T01:27:14.405030Z",
+      "latest_at": "2026-12-28T01:27:14.405030Z",
+      "primary_item": {
+        "id": "9202f741144636d53fe27b8604468159975b46e7",
+        "title": "Mistral AI 遭网络攻击，Vibe 沙盒环境疑现泄露风险",
+        "url": "https://www.aibase.com/news/43124",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_e0ea285563c4",
+      "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+      "url": "https://www.aibase.com/news/43122",
+      "primary_url": "https://www.aibase.com/news/43122",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "url": "https://www.aibase.com/news/43122",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+          "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+          "url": "https://www.aibase.com/news/43122",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T01:27:14.405030Z",
+      "latest_at": "2026-12-28T01:27:14.405030Z",
+      "primary_item": {
+        "id": "ebb5935fd08d224a63cc63e7813b61402c2aeea0",
+        "title": "谷歌 DeepMind 为 Carbon 与 Neon 推出新防护，限制 Gemini 协助破解加密",
+        "url": "https://www.aibase.com/news/43122",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_5436b1e52072",
+      "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+      "url": "https://www.aibase.com/news/43125",
+      "primary_url": "https://www.aibase.com/news/43125",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "url": "https://www.aibase.com/news/43125",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+          "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+          "url": "https://www.aibase.com/news/43125",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-28T01:27:14.405030Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7676,
+      "importance": 0.7676,
+      "importance_score": 0.7676,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-28T01:27:14.405030Z",
+      "latest_at": "2026-12-28T01:27:14.405030Z",
+      "primary_item": {
+        "id": "1039079790cfbdecfee6ab5ea2f5b652dd0b60fa",
+        "title": "谷歌为 Gemini 加装密码分析防护，严禁 AI 用于破解主流加密体系",
+        "url": "https://www.aibase.com/news/43125",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
@@ -271,15 +455,15 @@
       ],
       "item_count": 5,
       "duplicate_count": 5,
-      "score": 0.6579,
-      "importance": 0.6579,
-      "importance_score": 0.6579,
+      "score": 0.648,
+      "importance": 0.648,
+      "importance_score": 0.648,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.9375,
+        "recency": 0.882,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -297,30 +481,30 @@
       }
     },
     {
-      "story_id": "story_91b43cc492d4",
-      "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
-      "primary_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "story_id": "story_ee7dbe586347",
+      "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+      "primary_url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
       "source": "TechCrunch AI",
       "source_name": "Curated Media",
       "sources": [
         {
-          "id": "a6f0cf6e752388635b3a7335023f3191cb5880b2",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
           "source": "TechCrunch AI",
           "source_name": "Curated Media",
           "site_id": "curated_media",
-          "published_at": "2026-12-26T21:30:32Z"
+          "published_at": "2026-12-27T19:32:22Z"
         },
         {
-          "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "id": "f7c8bbed7d8a3203d13fde3c10b3fd8323bfa53d",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
           "source": "techcrunch.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T06:39:32.986000Z"
+          "published_at": "2026-12-28T01:04:21.918000Z"
         }
       ],
       "source_count": 2,
@@ -330,49 +514,146 @@
       ],
       "items": [
         {
-          "id": "a6f0cf6e752388635b3a7335023f3191cb5880b2",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
           "source": "TechCrunch AI",
           "source_name": "Curated Media",
           "site_id": "curated_media",
-          "published_at": "2026-12-26T21:30:32Z"
+          "published_at": "2026-12-27T19:32:22Z"
         },
         {
-          "id": "be481cd7d3749b3a9b49b016fe8ebc5b810def8c",
-          "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+          "id": "f7c8bbed7d8a3203d13fde3c10b3fd8323bfa53d",
+          "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
           "source": "techcrunch.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-27T06:39:32.986000Z"
+          "published_at": "2026-12-28T01:04:21.918000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5966,
-      "importance": 0.5966,
-      "importance_score": 0.5966,
+      "score": 0.6465,
+      "importance": 0.6465,
+      "importance_score": 0.6465,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.5472,
+        "editorial": 0.5688,
         "source_tier": 0.58,
-        "ai_relevance": 0.76,
-        "recency": 0.71,
+        "ai_relevance": 0.79,
+        "recency": 0.9181,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-26T21:30:32Z",
-      "latest_at": "2026-12-27T06:39:32.986000Z",
+      "earliest_at": "2026-12-27T19:32:22Z",
+      "latest_at": "2026-12-28T01:04:21.918000Z",
       "primary_item": {
-        "id": "a6f0cf6e752388635b3a7335023f3191cb5880b2",
-        "title": "据报道，朝鲜的加密货币黑客行动由人工智能和社会工程驱动 - TechCrunch / North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+        "id": "29d78b6be3d104c31667169e7e55d93f09882bf4",
+        "title": "Google表示，将添加防护措施，防止Gemini削弱密码学 - TechCrunch / Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
         "source": "TechCrunch AI",
         "source_name": "Curated Media"
+      }
+    },
+    {
+      "story_id": "story_1aaf3cbed4e5",
+      "title": "AI债务保险成本飙升至创纪录水平",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "source": "www.ft.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "953f85a80988ede319a13131d063880d34e33d47",
+          "title": "AI债务保险飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.539000Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "www.ft.com"
+      ],
+      "items": [
+        {
+          "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+          "title": "AI债务保险成本飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T22:23:42.031000Z"
+        },
+        {
+          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
+          "title": "AI债务保险成本飙升至创纪录水平 / AI debt insurance cost surges to record level",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:28:49Z"
+        },
+        {
+          "id": "953f85a80988ede319a13131d063880d34e33d47",
+          "title": "AI债务保险飙升至创纪录水平",
+          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+          "source": "www.ft.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T17:36:01.539000Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.563,
+      "importance": 0.563,
+      "importance_score": 0.563,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9568,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T17:36:01.539000Z",
+      "latest_at": "2026-12-27T22:23:42.031000Z",
+      "primary_item": {
+        "id": "f02133ad46d3a9019630cf93779a7ffa148d820e",
+        "title": "AI债务保险成本飙升至创纪录水平",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "source": "www.ft.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -448,15 +729,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
+      "score": 0.5491,
+      "importance": 0.5491,
+      "importance_score": 0.5491,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9345,
+        "recency": 0.8792,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -491,12 +772,12 @@
           "published_at": "2026-12-27T16:32:12.588000Z"
         },
         {
-          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
           "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T13:29:24Z"
         },
         {
@@ -511,7 +792,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "epoch.ai",
         "hackernews"
       ],
@@ -526,12 +807,12 @@
           "published_at": "2026-12-27T16:32:12.588000Z"
         },
         {
-          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "id": "2b10398b9cc241783065bdaf302b5e49c7072680",
           "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T13:29:24Z"
         },
         {
@@ -546,15 +827,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.559,
-      "importance": 0.559,
-      "importance_score": 0.559,
+      "score": 0.5491,
+      "importance": 0.5491,
+      "importance_score": 0.5491,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9345,
+        "recency": 0.8792,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -569,6 +850,164 @@
         "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
         "source": "epoch.ai",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_e2a0e8235432",
+      "title": "AI 在 2027 年不会做的事",
+      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "primary_url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+      "source": "arnoldkling.substack.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z"
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "arnoldkling.substack.com"
+      ],
+      "items": [
+        {
+          "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+          "title": "AI 在 2027 年不会做的事",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "arnoldkling.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-28T01:19:44.442000Z"
+        },
+        {
+          "id": "f6cd384e56ec356c8c64232622ad1922e9d08fe3",
+          "title": "AI 在 2027 年不会做的事 / Things AI won't do in 2027",
+          "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T19:18:59Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5455,
+      "importance": 0.5455,
+      "importance_score": 0.5455,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9982,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T19:18:59Z",
+      "latest_at": "2026-12-28T01:19:44.442000Z",
+      "primary_item": {
+        "id": "f3ce38bb48f5a85b9ce44e07eb593cae5d7ec73b",
+        "title": "AI 在 2027 年不会做的事",
+        "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+        "source": "arnoldkling.substack.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_594b78570a58",
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://news.ycombinator.com/item?id=51080089",
+      "primary_url": "https://news.ycombinator.com/item?id=51080089",
+      "source": "hackernews",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "f20dfc2ca788d8da42a3af6319f201f5e64cf6c1",
+          "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+          "url": "https://news.ycombinator.com/item?id=51080089",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T01:04:18Z"
+        },
+        {
+          "id": "34c3066a1dbab66b1776271579822c469633bf37",
+          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T23:05:55Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "f20dfc2ca788d8da42a3af6319f201f5e64cf6c1",
+          "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+          "url": "https://news.ycombinator.com/item?id=51080089",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-28T01:04:18Z"
+        },
+        {
+          "id": "34c3066a1dbab66b1776271579822c469633bf37",
+          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T23:05:55Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5448,
+      "importance": 0.5448,
+      "importance_score": 0.5448,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9945,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T23:05:55Z",
+      "latest_at": "2026-12-28T01:04:18Z",
+      "primary_item": {
+        "id": "f20dfc2ca788d8da42a3af6319f201f5e64cf6c1",
+        "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+        "url": "https://news.ycombinator.com/item?id=51080089",
+        "source": "hackernews",
+        "source_name": "NewsNow"
       }
     },
     {
@@ -589,12 +1028,12 @@
           "published_at": "2026-12-27T11:27:44.809000Z"
         },
         {
-          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
           "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T09:16:39Z"
         },
         {
@@ -609,7 +1048,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "www.nippon.com"
       ],
@@ -624,12 +1063,12 @@
           "published_at": "2026-12-27T11:27:44.809000Z"
         },
         {
-          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "id": "6c7ad230a71a5e72a9db75a564f0234107deaf95",
           "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
           "url": "https://www.nippon.com/en/articles/-/58275",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2026-12-27T09:16:39Z"
         },
         {
@@ -644,15 +1083,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5471,
-      "importance": 0.5471,
-      "importance_score": 0.5471,
+      "score": 0.5379,
+      "importance": 0.5379,
+      "importance_score": 0.5379,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8685,
+        "recency": 0.8171,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -666,6 +1105,84 @@
         "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
         "url": "https://www.nippon.com/en/articles/-/58275",
         "source": "www.nippon.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_472a0604c663",
+      "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+      "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+      "primary_url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+      "source": "thehill.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "de1bade2563e7ed871a4e74a1bee1f8f7c91875d",
+          "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.750000Z"
+        },
+        {
+          "id": "abea56685d8203cb0f83d065568d248cc5a35d78",
+          "title": "“AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.604000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "thehill.com"
+      ],
+      "items": [
+        {
+          "id": "de1bade2563e7ed871a4e74a1bee1f8f7c91875d",
+          "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.750000Z"
+        },
+        {
+          "id": "abea56685d8203cb0f83d065568d248cc5a35d78",
+          "title": "“AI教父”警告称，AI几乎没有“让我们继续存在下去”的动力 - The Hill",
+          "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+          "source": "thehill.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T21:51:40.604000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5367,
+      "importance": 0.5367,
+      "importance_score": 0.5367,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9494,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T21:51:40.604000Z",
+      "latest_at": "2026-12-27T21:51:40.750000Z",
+      "primary_item": {
+        "id": "de1bade2563e7ed871a4e74a1bee1f8f7c91875d",
+        "title": "“AI教父”警告称，AI几乎没有动力“让我们继续存在” - The Hill",
+        "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster",
+        "source": "thehill.com",
         "source_name": "Buzzing"
       }
     },
@@ -723,15 +1240,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5425,
-      "importance": 0.5425,
-      "importance_score": 0.5425,
+      "score": 0.5321,
+      "importance": 0.5321,
+      "importance_score": 0.5321,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9818,
+        "recency": 0.9236,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -746,85 +1263,6 @@
         "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai",
         "source": "Hacker News",
         "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_7ed392a0a4fd",
-      "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
-      "url": "https://news.ycombinator.com/item?id=51076754",
-      "primary_url": "https://news.ycombinator.com/item?id=51076754",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d1dbd830ba571f926fb87bc71b02dbe8b5679e9d",
-          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
-          "url": "https://news.ycombinator.com/item?id=51076754",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T18:39:33.047000Z"
-        },
-        {
-          "id": "da71c0b0bdbbefb1100b82f0c7b6bf14b8cc9506",
-          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了 / Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
-          "url": "https://news.ycombinator.com/item?id=51076754",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-27T18:33:48Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "HN Algolia · AI 24h",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "d1dbd830ba571f926fb87bc71b02dbe8b5679e9d",
-          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
-          "url": "https://news.ycombinator.com/item?id=51076754",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T18:39:33.047000Z"
-        },
-        {
-          "id": "da71c0b0bdbbefb1100b82f0c7b6bf14b8cc9506",
-          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了 / Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
-          "url": "https://news.ycombinator.com/item?id=51076754",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2026-12-27T18:33:48Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5392,
-      "importance": 0.5392,
-      "importance_score": 0.5392,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9636,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T18:33:48Z",
-      "latest_at": "2026-12-27T18:39:33.047000Z",
-      "primary_item": {
-        "id": "d1dbd830ba571f926fb87bc71b02dbe8b5679e9d",
-        "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
-        "url": "https://news.ycombinator.com/item?id=51076754",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -900,15 +1338,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5389,
-      "importance": 0.5389,
-      "importance_score": 0.5389,
+      "score": 0.5301,
+      "importance": 0.5301,
+      "importance_score": 0.5301,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8228,
+        "recency": 0.7741,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -922,6 +1360,85 @@
         "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
         "url": "https://osaidefense.org",
         "source": "osaidefense.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_7ed392a0a4fd",
+      "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
+      "url": "https://news.ycombinator.com/item?id=51076754",
+      "primary_url": "https://news.ycombinator.com/item?id=51076754",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d1dbd830ba571f926fb87bc71b02dbe8b5679e9d",
+          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
+          "url": "https://news.ycombinator.com/item?id=51076754",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T18:39:33.047000Z"
+        },
+        {
+          "id": "da71c0b0bdbbefb1100b82f0c7b6bf14b8cc9506",
+          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了 / Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
+          "url": "https://news.ycombinator.com/item?id=51076754",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-27T18:33:48Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "d1dbd830ba571f926fb87bc71b02dbe8b5679e9d",
+          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
+          "url": "https://news.ycombinator.com/item?id=51076754",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T18:39:33.047000Z"
+        },
+        {
+          "id": "da71c0b0bdbbefb1100b82f0c7b6bf14b8cc9506",
+          "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了 / Ask HN: Burned through $500 (codex) plan and $200 plan (Claude)",
+          "url": "https://news.ycombinator.com/item?id=51076754",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2026-12-27T18:33:48Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.529,
+      "importance": 0.529,
+      "importance_score": 0.529,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9065,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T18:33:48Z",
+      "latest_at": "2026-12-27T18:39:33.047000Z",
+      "primary_item": {
+        "id": "d1dbd830ba571f926fb87bc71b02dbe8b5679e9d",
+        "title": "Ask HN: 500 的计划（codex）和 200 的计划（Claude）都用光了",
+        "url": "https://news.ycombinator.com/item?id=51076754",
+        "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
     },
@@ -978,15 +1495,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5379,
-      "importance": 0.5379,
-      "importance_score": 0.5379,
+      "score": 0.5277,
+      "importance": 0.5277,
+      "importance_score": 0.5277,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9563,
+        "recency": 0.8996,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1056,15 +1573,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5353,
-      "importance": 0.5353,
-      "importance_score": 0.5353,
+      "score": 0.5253,
+      "importance": 0.5253,
+      "importance_score": 0.5253,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9416,
+        "recency": 0.8859,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1135,15 +1652,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5345,
-      "importance": 0.5345,
-      "importance_score": 0.5345,
+      "score": 0.5246,
+      "importance": 0.5246,
+      "importance_score": 0.5246,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9375,
+        "recency": 0.882,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1158,555 +1675,6 @@
         "url": "https://github.com/openai/whisper",
         "source": "GitHub · Trending Today",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_91b66bad2c28",
-      "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
-      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-      "primary_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-      "source": "abcnews.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ff2326467b0a54b854b5774858551e65008dd485",
-          "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
-          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-          "source": "abcnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T15:59:39.006000Z"
-        },
-        {
-          "id": "bc8ca64b7e93b2ad74701b4794ef3cb5f295214b",
-          "title": "“AI教父”警告称，如果AI得不到充分管控，世界将面临“非常黯淡的未来” - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-          "source": "abcnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T15:59:38.963000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "abcnews.com"
-      ],
-      "items": [
-        {
-          "id": "ff2326467b0a54b854b5774858551e65008dd485",
-          "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
-          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-          "source": "abcnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T15:59:39.006000Z"
-        },
-        {
-          "id": "bc8ca64b7e93b2ad74701b4794ef3cb5f295214b",
-          "title": "“AI教父”警告称，如果AI得不到充分管控，世界将面临“非常黯淡的未来” - ABC News - Breaking News, Latest News and Videos",
-          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-          "source": "abcnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T15:59:38.963000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5327,
-      "importance": 0.5327,
-      "importance_score": 0.5327,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9272,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T15:59:38.963000Z",
-      "latest_at": "2026-12-27T15:59:39.006000Z",
-      "primary_item": {
-        "id": "ff2326467b0a54b854b5774858551e65008dd485",
-        "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
-        "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
-        "source": "abcnews.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_9544241178be",
-      "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "primary_url": "https://eprint.iacr.org/2026/3595",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "dc90b40a61d11986e51260c8075f7b3e42529766",
-          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
-          "url": "https://eprint.iacr.org/2026/3595",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T11:10:56Z"
-        },
-        {
-          "id": "c2e6297ed8713f52032ea50a48b08b6156388e59",
-          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-          "url": "https://eprint.iacr.org/2026/3595",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T11:10:56Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "dc90b40a61d11986e51260c8075f7b3e42529766",
-          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
-          "url": "https://eprint.iacr.org/2026/3595",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T11:10:56Z"
-        },
-        {
-          "id": "c2e6297ed8713f52032ea50a48b08b6156388e59",
-          "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-          "url": "https://eprint.iacr.org/2026/3595",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T11:10:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5215,
-      "importance": 0.5215,
-      "importance_score": 0.5215,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.865,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T11:10:56Z",
-      "latest_at": "2026-12-27T11:10:56Z",
-      "primary_item": {
-        "id": "dc90b40a61d11986e51260c8075f7b3e42529766",
-        "title": "针对 SHA-512 的新碰撞攻击（37 步和 38 步实用碰撞） / New Collision Attacks on SHA-512",
-        "url": "https://eprint.iacr.org/2026/3595",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_1aaf3cbed4e5",
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "primary_url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z"
-        },
-        {
-          "id": "953f85a80988ede319a13131d063880d34e33d47",
-          "title": "AI债务保险飙升至创纪录水平",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T17:36:01.539000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "www.ft.com"
-      ],
-      "items": [
-        {
-          "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-          "title": "AI debt insurance cost surges to record level",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-27T19:28:49Z"
-        },
-        {
-          "id": "953f85a80988ede319a13131d063880d34e33d47",
-          "title": "AI债务保险飙升至创纪录水平",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T17:36:01.539000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5413,
-      "importance": 0.5413,
-      "importance_score": 0.5413,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9751,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T17:36:01.539000Z",
-      "latest_at": "2026-12-27T19:28:49Z",
-      "primary_item": {
-        "id": "fd87df8ab8a232ea0c3f9e48a9cb5e667e393cd2",
-        "title": "AI debt insurance cost surges to record level",
-        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_de49032f2ec7",
-      "title": "财新报道：AI驱动的黑客攻击波及50多家中国支付公司",
-      "url": "https://reut.rs/4ma6jSg",
-      "primary_url": "https://reut.rs/4ma6jSg",
-      "source": "reut.rs",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6e0acfa08d496ff361079757f5734b5704556f37",
-          "title": "财新报道：AI驱动的黑客攻击波及50多家中国支付公司",
-          "url": "https://reut.rs/4ma6jSg",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T05:51:36.436000Z"
-        },
-        {
-          "id": "01129359dae5c8be86ab25d5f44041fec6c7da20",
-          "title": "财新报道：人工智能驱动的黑客攻击影响了50多家中国支付公司",
-          "url": "https://reut.rs/4ma6jSg",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T05:51:36.429000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "reut.rs"
-      ],
-      "items": [
-        {
-          "id": "6e0acfa08d496ff361079757f5734b5704556f37",
-          "title": "财新报道：AI驱动的黑客攻击波及50多家中国支付公司",
-          "url": "https://reut.rs/4ma6jSg",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T05:51:36.436000Z"
-        },
-        {
-          "id": "01129359dae5c8be86ab25d5f44041fec6c7da20",
-          "title": "财新报道：人工智能驱动的黑客攻击影响了50多家中国支付公司",
-          "url": "https://reut.rs/4ma6jSg",
-          "source": "reut.rs",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T05:51:36.429000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.51,
-      "importance": 0.51,
-      "importance_score": 0.51,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.801,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T05:51:36.429000Z",
-      "latest_at": "2026-12-27T05:51:36.436000Z",
-      "primary_item": {
-        "id": "6e0acfa08d496ff361079757f5734b5704556f37",
-        "title": "财新报道：AI驱动的黑客攻击波及50多家中国支付公司",
-        "url": "https://reut.rs/4ma6jSg",
-        "source": "reut.rs",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_57ab4b0422e2",
-      "title": "玩家 AI / 玩家 / lusor-ai / lusor",
-      "url": "https://github.com/lusor-ai/lusor",
-      "primary_url": "https://github.com/lusor-ai/lusor",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
-          "title": "玩家 AI / 玩家 / lusor-ai / lusor",
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
-          "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T16:20:23.977000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
-          "title": "玩家 AI / 玩家 / lusor-ai / lusor",
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
-          "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
-          "url": "https://github.com/lusor-ai/lusor",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T16:20:23.977000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5345,
-      "importance": 0.5345,
-      "importance_score": 0.5345,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9375,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-27T16:20:23.977000Z",
-      "latest_at": "2026-12-27T16:45:26.538426Z",
-      "primary_item": {
-        "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
-        "title": "玩家 AI / 玩家 / lusor-ai / lusor",
-        "url": "https://github.com/lusor-ai/lusor",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_ca76c4c363a9",
-      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "source": "www.biometricupdate.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z"
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.biometricupdate.com"
-      ],
-      "items": [
-        {
-          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "www.biometricupdate.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-27T02:55:38.352000Z"
-        },
-        {
-          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
-          "title": "美国法案拟要求下载某些AI模型时进行身份核验 / US bill would require identity checks to download certain AI models",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T23:38:35Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.504,
-      "importance": 0.504,
-      "importance_score": 0.504,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7678,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T23:38:35Z",
-      "latest_at": "2026-12-27T02:55:38.352000Z",
-      "primary_item": {
-        "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
-        "title": "美国法案拟要求下载某些AI模型时进行身份核验",
-        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-        "source": "www.biometricupdate.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_774f7412d1a3",
-      "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-      "primary_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
-        },
-        {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-27T09:10:31Z"
-        },
-        {
-          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
-          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T21:27:34Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.517,
-      "importance": 0.517,
-      "importance_score": 0.517,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8403,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T21:27:34Z",
-      "latest_at": "2026-12-27T09:10:31Z",
-      "primary_item": {
-        "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
-        "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
-        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     }
   ]
