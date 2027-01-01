@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:21:14.548052Z",
+  "generated_at": "2027-01-01T09:58:51.329610Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,15 +38,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7263,
+      "importance": 0.7263,
+      "importance_score": 0.7263,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8601,
+        "recency": 0.7704,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -98,15 +98,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7263,
+      "importance": 0.7263,
+      "importance_score": 0.7263,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8601,
+        "recency": 0.7704,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -121,6 +121,156 @@
         "url": "https://www.aibase.com/news/43214",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_2df82173bb28",
+      "title": "你是不是常遇到智能体说任务完成了，实际却没做好的情况？文中提到可以用独立的验收环节来核实，比如让专门的智能体验收员调用工具查证，像核对研究简报的引用链接是否真实有效，避免被表面的完成报告误导。这篇内容适合做智能体开发和测试的工程师看，能帮你少走“只靠智能体自报完成状态”的弯路。你可以先给手头的智能体验收环节做个小检查，看看它判断通过时依据的是不是实际查证的内容，还是只有智能体自己的总结。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-31",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "0f3d338a4e1d20756cde63d3fdfafe137ed11ff0",
+          "title": "你是不是常遇到智能体说任务完成了，实际却没做好的情况？文中提到可以用独立的验收环节来核实，比如让专门的智能体验收员调用工具查证，像核对研究简报的引用链接是否真实有效，避免被表面的完成报告误导。这篇内容适合做智能体开发和测试的工程师看，能帮你少走“只靠智能体自报完成状态”的弯路。你可以先给手头的智能体验收环节做个小检查，看看它判断通过时依据的是不是实际查证的内容，还是只有智能体自己的总结。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "3cc3f09fd4a612ffc0b5e51de411af79092c82c9",
+          "title": "总依赖Agent做调研试错，事后却记不清决策细节、攒不下实打实的经验？作者对比了AI对话时代和Agent时代的思考差异，点出我们看似能低成本试更多方向，实则缺了在不确定性里为判断下注的沉淀过程。常靠Agent处理数字工作、复盘时只剩零散AI资料的人，可以对照梳理自己的思考变化。下次遇到需要拿主意的事，先自己写一遍核心判断再交给Agent执行。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "c52d5494eed9590a6d87a894c74af2ba3487169e",
+          "title": "想在AI领域创业却摸不清实际节奏？作者用自己独立创业第一年的真实经历给出参考，他做的gpt-image开源项目拿到37k+星标，还登顶过全球开源项目日趋势榜第一，能看到实打实的落地路径。适合想入行AI创业、做开源项目的普通人，能避开盲目跟风找方向的弯路。你可以先梳理自己手头能启动的小项目，从一个细分需求开始尝试落地。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "fb016ab6c5f899aa50c10cea4a3151cad95aa0a3",
+          "title": "想快速理清2026年AI的核心变化，却被零散的模型发布、技术新闻绕得晕头转向？作者整理了全年356条AI大事，只挑出会改变做事方式的四个观察，比如AI从回答单个问题，变成能接手整理文件夹这类完整办公任务。适合想跟上AI进展却没时间刷新闻的普通人，能帮你跳过无效信息，直接抓准实用变化。你可以先挑一家常用的AI公司，对照年表看看它今年新增了哪些能帮到你的功能。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "6d15bebe0ff29557cb9c86a12148207282431c95",
+          "title": "想搞懂大模型怎么做到参数超大却算得快？作者拆解了混合专家模型的核心逻辑，用Mixtral 8x7B举例，它总参数约47B，处理每个词只激活约13B参数，靠路由器选对应专家干活。适合刚接触大模型架构、想搞懂稀疏计算逻辑的学习者，能帮你跳过零散搜概念的弯路。你可以先试着对照文中的Top-2路由示例，算下两个选中专家的归一化权重。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "c872fcea12954f414359658fd3f7c1d29e948f01",
+          "title": "想让生活型个人AI助手记住你的喜好经历，却总出现记混话题、回忆错重点的问题？作者用大模型直接总结记忆内容，替代人工分类或聚类，比如把聊配速训练、选跑鞋、半马饮食的内容，合并成「长跑与半马备赛」话题组，原子记忆准确率和召回率达90%以上。适合想搭建或优化生活型个人AI助手记忆功能的开发者，能少走人工搭建话题分类框架的弯路。你可以先把自己和AI的近期对话，用大模型合并成几个核心话题组，观察贴合度。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        }
+      ],
+      "source_count": 6,
+      "source_names": [
+        "社区更新 · 2026-12-31"
+      ],
+      "items": [
+        {
+          "id": "0f3d338a4e1d20756cde63d3fdfafe137ed11ff0",
+          "title": "你是不是常遇到智能体说任务完成了，实际却没做好的情况？文中提到可以用独立的验收环节来核实，比如让专门的智能体验收员调用工具查证，像核对研究简报的引用链接是否真实有效，避免被表面的完成报告误导。这篇内容适合做智能体开发和测试的工程师看，能帮你少走“只靠智能体自报完成状态”的弯路。你可以先给手头的智能体验收环节做个小检查，看看它判断通过时依据的是不是实际查证的内容，还是只有智能体自己的总结。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "3cc3f09fd4a612ffc0b5e51de411af79092c82c9",
+          "title": "总依赖Agent做调研试错，事后却记不清决策细节、攒不下实打实的经验？作者对比了AI对话时代和Agent时代的思考差异，点出我们看似能低成本试更多方向，实则缺了在不确定性里为判断下注的沉淀过程。常靠Agent处理数字工作、复盘时只剩零散AI资料的人，可以对照梳理自己的思考变化。下次遇到需要拿主意的事，先自己写一遍核心判断再交给Agent执行。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "c52d5494eed9590a6d87a894c74af2ba3487169e",
+          "title": "想在AI领域创业却摸不清实际节奏？作者用自己独立创业第一年的真实经历给出参考，他做的gpt-image开源项目拿到37k+星标，还登顶过全球开源项目日趋势榜第一，能看到实打实的落地路径。适合想入行AI创业、做开源项目的普通人，能避开盲目跟风找方向的弯路。你可以先梳理自己手头能启动的小项目，从一个细分需求开始尝试落地。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "fb016ab6c5f899aa50c10cea4a3151cad95aa0a3",
+          "title": "想快速理清2026年AI的核心变化，却被零散的模型发布、技术新闻绕得晕头转向？作者整理了全年356条AI大事，只挑出会改变做事方式的四个观察，比如AI从回答单个问题，变成能接手整理文件夹这类完整办公任务。适合想跟上AI进展却没时间刷新闻的普通人，能帮你跳过无效信息，直接抓准实用变化。你可以先挑一家常用的AI公司，对照年表看看它今年新增了哪些能帮到你的功能。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "6d15bebe0ff29557cb9c86a12148207282431c95",
+          "title": "想搞懂大模型怎么做到参数超大却算得快？作者拆解了混合专家模型的核心逻辑，用Mixtral 8x7B举例，它总参数约47B，处理每个词只激活约13B参数，靠路由器选对应专家干活。适合刚接触大模型架构、想搞懂稀疏计算逻辑的学习者，能帮你跳过零散搜概念的弯路。你可以先试着对照文中的Top-2路由示例，算下两个选中专家的归一化权重。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        },
+        {
+          "id": "c872fcea12954f414359658fd3f7c1d29e948f01",
+          "title": "想让生活型个人AI助手记住你的喜好经历，却总出现记混话题、回忆错重点的问题？作者用大模型直接总结记忆内容，替代人工分类或聚类，比如把聊配速训练、选跑鞋、半马饮食的内容，合并成「长跑与半马备赛」话题组，原子记忆准确率和召回率达90%以上。适合想搭建或优化生活型个人AI助手记忆功能的开发者，能少走人工搭建话题分类框架的弯路。你可以先把自己和AI的近期对话，用大模型合并成几个核心话题组，观察贴合度。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-31",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-01T09:58:51.329610Z"
+        }
+      ],
+      "item_count": 6,
+      "duplicate_count": 6,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T09:58:51.329610Z",
+      "latest_at": "2027-01-01T09:58:51.329610Z",
+      "primary_item": {
+        "id": "0f3d338a4e1d20756cde63d3fdfafe137ed11ff0",
+        "title": "你是不是常遇到智能体说任务完成了，实际却没做好的情况？文中提到可以用独立的验收环节来核实，比如让专门的智能体验收员调用工具查证，像核对研究简报的引用链接是否真实有效，避免被表面的完成报告误导。这篇内容适合做智能体开发和测试的工程师看，能帮你少走“只靠智能体自报完成状态”的弯路。你可以先给手头的智能体验收环节做个小检查，看看它判断通过时依据的是不是实际查证的内容，还是只有智能体自己的总结。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-31",
+        "source_name": "WaytoAGI"
       }
     },
     {
@@ -158,15 +308,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7263,
+      "importance": 0.7263,
+      "importance_score": 0.7263,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8601,
+        "recency": 0.7704,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -218,15 +368,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7263,
+      "importance": 0.7263,
+      "importance_score": 0.7263,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8601,
+        "recency": 0.7704,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -278,15 +428,15 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7424,
-      "importance": 0.7424,
-      "importance_score": 0.7424,
+      "score": 0.7263,
+      "importance": 0.7263,
+      "importance_score": 0.7263,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "editorial": 0.72,
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8601,
+        "recency": 0.7704,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -357,15 +507,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6162,
-      "importance": 0.6162,
-      "importance_score": 0.6162,
+      "score": 0.6009,
+      "importance": 0.6009,
+      "importance_score": 0.6009,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.5472,
         "source_tier": 0.58,
         "ai_relevance": 0.76,
-        "recency": 0.8194,
+        "recency": 0.7339,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -383,63 +533,216 @@
       }
     },
     {
-      "story_id": "story_3fd9c8253be0",
-      "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
-      "url": "https://www.aibase.com/news/43199",
-      "primary_url": "https://www.aibase.com/news/43199",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_32cc0a7aa8e2",
+      "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "primary_url": "https://github.com/openai/codex/issues/71902",
+      "source": "github.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "fee07146fb6222aba854a38efee310b14401d9c7",
-          "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
-          "url": "https://www.aibase.com/news/43199",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-31T07:36:20.347385Z"
+          "id": "d7f26321bef67282024a0b15ced40004481e2356",
+          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T09:00:59.493000Z"
+        },
+        {
+          "id": "a57ce04121ec2eeaed6c84266569e64d067517b2",
+          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T07:21:10Z"
+        },
+        {
+          "id": "0e6ad8828abae68975c807a73453532e521044f2",
+          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "url": "https://news.ycombinator.com/item?id=51143884",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T07:21:10Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "AIbase"
+        "Hacker News",
+        "github.com",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "fee07146fb6222aba854a38efee310b14401d9c7",
-          "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
-          "url": "https://www.aibase.com/news/43199",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-31T07:36:20.347385Z"
+          "id": "d7f26321bef67282024a0b15ced40004481e2356",
+          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T09:00:59.493000Z"
+        },
+        {
+          "id": "a57ce04121ec2eeaed6c84266569e64d067517b2",
+          "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "url": "https://github.com/openai/codex/issues/71902",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T07:21:10Z"
+        },
+        {
+          "id": "0e6ad8828abae68975c807a73453532e521044f2",
+          "title": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析 / Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+          "url": "https://news.ycombinator.com/item?id=51143884",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T07:21:10Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7249,
-      "importance": 0.7249,
-      "importance_score": 0.7249,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5683,
+      "importance": 0.5683,
+      "importance_score": 0.5683,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7628,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9862,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-31T07:36:20.347385Z",
-      "latest_at": "2026-12-31T07:36:20.347385Z",
+      "earliest_at": "2027-01-01T07:21:10Z",
+      "latest_at": "2027-01-01T09:00:59.493000Z",
       "primary_item": {
-        "id": "fee07146fb6222aba854a38efee310b14401d9c7",
-        "title": "130万亿token与10万个样本之差:SpaceX被曝借Claude训练Grok，马斯克斥报道撒谎",
-        "url": "https://www.aibase.com/news/43199",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "d7f26321bef67282024a0b15ced40004481e2356",
+        "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
+        "url": "https://github.com/openai/codex/issues/71902",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_774f7412d1a3",
+      "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
+      "url": "https://www.youtube.com/watch?v=l86856vWoec",
+      "primary_url": "https://www.youtube.com/watch?v=l86856vWoec",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
+          "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
+          "url": "https://www.youtube.com/watch?v=l86856vWoec",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T20:56:34Z"
+        },
+        {
+          "id": "38aead16c22eec21ddca73d3a2d5c604a5f19338",
+          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 plays soccer [video]",
+          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T19:00:02Z"
+        },
+        {
+          "id": "17bb41b39aacdf3c185ff2b1af6654b6ed177e0f",
+          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 – Tesla [video]",
+          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T19:00:02Z"
+        },
+        {
+          "id": "33a377d5a023f5fb06837a70e05a57c22b944322",
+          "title": "FOSSY 2026：版权其实很糟糕，而且或许并非所有 LLM 都是 Matthew Garrett 创作的",
+          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+          "source": "www.youtube.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-31T17:02:29.424000Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "www.youtube.com"
+      ],
+      "items": [
+        {
+          "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
+          "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
+          "url": "https://www.youtube.com/watch?v=l86856vWoec",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T20:56:34Z"
+        },
+        {
+          "id": "38aead16c22eec21ddca73d3a2d5c604a5f19338",
+          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 plays soccer [video]",
+          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T19:00:02Z"
+        },
+        {
+          "id": "17bb41b39aacdf3c185ff2b1af6654b6ed177e0f",
+          "title": "Optimus Gen 3踢足球 [视频] / Optimus Gen 3 – Tesla [video]",
+          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T19:00:02Z"
+        },
+        {
+          "id": "33a377d5a023f5fb06837a70e05a57c22b944322",
+          "title": "FOSSY 2026：版权其实很糟糕，而且或许并非所有 LLM 都是 Matthew Garrett 创作的",
+          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
+          "source": "www.youtube.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-31T17:02:29.424000Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.5649,
+      "importance": 0.5649,
+      "importance_score": 0.5649,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8284,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T17:02:29.424000Z",
+      "latest_at": "2026-12-31T20:56:34Z",
+      "primary_item": {
+        "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
+        "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
+        "url": "https://www.youtube.com/watch?v=l86856vWoec",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -533,15 +836,15 @@
       ],
       "item_count": 4,
       "duplicate_count": 4,
-      "score": 0.5732,
-      "importance": 0.5732,
-      "importance_score": 0.5732,
+      "score": 0.5567,
+      "importance": 0.5567,
+      "importance_score": 0.5567,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8742,
+        "recency": 0.783,
         "story_heat": 0.75
       },
       "category": "multi_source",
@@ -555,6 +858,103 @@
         "title": "ChatGPT Desktop 在关闭训练和分析功能时上传本地代码",
         "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
         "source": "mooth.ai",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_289ee55cfadf",
+      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "primary_url": "https://news.ycombinator.com/item?id=51140488",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:56:35.351000Z"
+        },
+        {
+          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T00:12:33.883000Z"
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:56:35.351000Z"
+        },
+        {
+          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T00:12:33.883000Z"
+        },
+        {
+          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
+          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-31T23:58:38Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5558,
+      "importance": 0.5558,
+      "importance_score": 0.5558,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9165,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-31T23:58:38Z",
+      "latest_at": "2027-01-01T03:56:35.351000Z",
+      "primary_item": {
+        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
+        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
+        "url": "https://news.ycombinator.com/item?id=51140488",
+        "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
     },
@@ -631,15 +1031,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5667,
-      "importance": 0.5667,
-      "importance_score": 0.5667,
+      "score": 0.5483,
+      "importance": 0.5483,
+      "importance_score": 0.5483,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.977,
+        "recency": 0.8752,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -654,200 +1054,6 @@
         "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
         "source": "www.science.org",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_d1da8a168b51",
-      "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "primary_url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-      "source": "www.gnu.org",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:44:40.666000Z"
-        },
-        {
-          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
-          "title": "请勿将 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T12:16:33Z"
-        },
-        {
-          "id": "f3adddf2c5fed8a925f10fc23f602be49f3b371c",
-          "title": "请勿将 LLM 生成的代码安装到 GNU 软件包中",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T07:25:37.756000Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.gnu.org"
-      ],
-      "items": [
-        {
-          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:44:40.666000Z"
-        },
-        {
-          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
-          "title": "请勿将 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T12:16:33Z"
-        },
-        {
-          "id": "f3adddf2c5fed8a925f10fc23f602be49f3b371c",
-          "title": "请勿将 LLM 生成的代码安装到 GNU 软件包中",
-          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-          "source": "www.gnu.org",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T07:25:37.756000Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5667,
-      "importance": 0.5667,
-      "importance_score": 0.5667,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.977,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T07:25:37.756000Z",
-      "latest_at": "2027-01-01T00:44:40.666000Z",
-      "primary_item": {
-        "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
-        "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
-        "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "source": "www.gnu.org",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_774f7412d1a3",
-      "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-      "url": "https://www.youtube.com/watch?v=l86856vWoec",
-      "primary_url": "https://www.youtube.com/watch?v=l86856vWoec",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
-          "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-          "url": "https://www.youtube.com/watch?v=l86856vWoec",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T20:56:34Z"
-        },
-        {
-          "id": "17bb41b39aacdf3c185ff2b1af6654b6ed177e0f",
-          "title": "Optimus Gen 3 – 特斯拉 [视频] / Optimus Gen 3 – Tesla [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:00:02Z"
-        },
-        {
-          "id": "33a377d5a023f5fb06837a70e05a57c22b944322",
-          "title": "FOSSY 2026：版权其实很糟糕，而且或许并非所有 LLM 都是 Matthew Garrett 创作的",
-          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
-          "source": "www.youtube.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:02:29.424000Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.youtube.com"
-      ],
-      "items": [
-        {
-          "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
-          "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-          "url": "https://www.youtube.com/watch?v=l86856vWoec",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T20:56:34Z"
-        },
-        {
-          "id": "17bb41b39aacdf3c185ff2b1af6654b6ed177e0f",
-          "title": "Optimus Gen 3 – 特斯拉 [视频] / Optimus Gen 3 – Tesla [video]",
-          "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T19:00:02Z"
-        },
-        {
-          "id": "33a377d5a023f5fb06837a70e05a57c22b944322",
-          "title": "FOSSY 2026：版权其实很糟糕，而且或许并非所有 LLM 都是 Matthew Garrett 创作的",
-          "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
-          "source": "www.youtube.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T17:02:29.424000Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5573,
-      "importance": 0.5573,
-      "importance_score": 0.5573,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9248,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T17:02:29.424000Z",
-      "latest_at": "2026-12-31T20:56:34Z",
-      "primary_item": {
-        "id": "b6f5f3221ad0d28db247ae4d3a1ed3d7852bb809",
-        "title": "人择已经完成了[视频] / Anthropic is f***ing done [video]",
-        "url": "https://www.youtube.com/watch?v=l86856vWoec",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     },
     {
@@ -923,15 +1129,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5487,
-      "importance": 0.5487,
-      "importance_score": 0.5487,
+      "score": 0.5323,
+      "importance": 0.5323,
+      "importance_score": 0.5323,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8774,
+        "recency": 0.7859,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -949,63 +1155,161 @@
       }
     },
     {
-      "story_id": "story_074c202984e3",
-      "title": "AI 用电飙升逼老煤厂延退，美国多州拉响电网警报",
-      "url": "https://www.aibase.com/news/43207",
-      "primary_url": "https://www.aibase.com/news/43207",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_fa35ced1d3e0",
+      "title": "失控的不是 AI，而是它的 CEO 们",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "source": "broligarchy.substack.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "5a5e1cfabb23eb48657cc65ce8241d8a971ff5d7",
-          "title": "AI 用电飙升逼老煤厂延退，美国多州拉响电网警报",
-          "url": "https://www.aibase.com/news/43207",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-31T07:36:20.347385Z"
+          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
+          "title": "失控的不是 AI，而是它的 CEO 们",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "broligarchy.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:40:37.175000Z"
+        },
+        {
+          "id": "ed6a476323165a7c0be5defa5ceeab5be068819a",
+          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T01:20:18Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "AIbase"
+        "Hacker News",
+        "broligarchy.substack.com"
       ],
       "items": [
         {
-          "id": "5a5e1cfabb23eb48657cc65ce8241d8a971ff5d7",
-          "title": "AI 用电飙升逼老煤厂延退，美国多州拉响电网警报",
-          "url": "https://www.aibase.com/news/43207",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-31T07:36:20.347385Z"
+          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
+          "title": "失控的不是 AI，而是它的 CEO 们",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "broligarchy.substack.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T03:40:37.175000Z"
+        },
+        {
+          "id": "ed6a476323165a7c0be5defa5ceeab5be068819a",
+          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T01:20:18Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7249,
-      "importance": 0.7249,
-      "importance_score": 0.7249,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5301,
+      "importance": 0.5301,
+      "importance_score": 0.5301,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7628,
-        "story_heat": 0.0
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.913,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-31T07:36:20.347385Z",
-      "latest_at": "2026-12-31T07:36:20.347385Z",
+      "earliest_at": "2027-01-01T01:20:18Z",
+      "latest_at": "2027-01-01T03:40:37.175000Z",
       "primary_item": {
-        "id": "5a5e1cfabb23eb48657cc65ce8241d8a971ff5d7",
-        "title": "AI 用电飙升逼老煤厂延退，美国多州拉响电网警报",
-        "url": "https://www.aibase.com/news/43207",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
+        "title": "失控的不是 AI，而是它的 CEO 们",
+        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+        "source": "broligarchy.substack.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_7b623181d176",
+      "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
+      "url": "https://cozec.github.io/silentdiff",
+      "primary_url": "https://cozec.github.io/silentdiff",
+      "source": "cozec.github.io",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "b9c5c11db631268826bd9fde23d2d5e66943d7c1",
+          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
+          "url": "https://cozec.github.io/silentdiff",
+          "source": "cozec.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T02:04:31.542000Z"
+        },
+        {
+          "id": "8f3cf201bc24f1510cfb3ea9599e54c07e80ee62",
+          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致 / Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+          "url": "https://cozec.github.io/silentdiff",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2027-01-01T02:03:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "HN Algolia · AI 24h",
+        "cozec.github.io"
+      ],
+      "items": [
+        {
+          "id": "b9c5c11db631268826bd9fde23d2d5e66943d7c1",
+          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
+          "url": "https://cozec.github.io/silentdiff",
+          "source": "cozec.github.io",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T02:04:31.542000Z"
+        },
+        {
+          "id": "8f3cf201bc24f1510cfb3ea9599e54c07e80ee62",
+          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致 / Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
+          "url": "https://cozec.github.io/silentdiff",
+          "source": "HN Algolia · AI 24h",
+          "source_name": "Hacker News",
+          "site_id": "hackernews",
+          "published_at": "2027-01-01T02:03:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5264,
+      "importance": 0.5264,
+      "importance_score": 0.5264,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8921,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T02:03:56Z",
+      "latest_at": "2027-01-01T02:04:31.542000Z",
+      "primary_item": {
+        "id": "b9c5c11db631268826bd9fde23d2d5e66943d7c1",
+        "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
+        "url": "https://cozec.github.io/silentdiff",
+        "source": "cozec.github.io",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -1061,15 +1365,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5437,
-      "importance": 0.5437,
-      "importance_score": 0.5437,
+      "score": 0.5252,
+      "importance": 0.5252,
+      "importance_score": 0.5252,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9884,
+        "recency": 0.8853,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1087,81 +1391,81 @@
       }
     },
     {
-      "story_id": "story_a9aeabbf6af6",
-      "title": "Ask HN: Claude 的好替代品？",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "primary_url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "news.ycombinator.com",
+      "story_id": "story_d1da8a168b51",
+      "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "primary_url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "source": "www.gnu.org",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "b14b825a560184627627c4d48b72ab929b161f95",
-          "title": "Ask HN: Claude 的好替代品？",
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "news.ycombinator.com",
+          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
+          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "source": "www.gnu.org",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T01:16:33.500000Z"
+          "published_at": "2027-01-01T00:44:40.666000Z"
         },
         {
-          "id": "58bb952d530ed69018da31f2e9065116ed79126e",
-          "title": "Ask HN: Claude 的好替代品？ / Ask HN: Good Alternatives to Claude?",
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T22:05:00Z"
+          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
+          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T12:16:33Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
+        "Hacker News · 24h最热",
+        "www.gnu.org"
       ],
       "items": [
         {
-          "id": "b14b825a560184627627c4d48b72ab929b161f95",
-          "title": "Ask HN: Claude 的好替代品？",
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "news.ycombinator.com",
+          "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
+          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "source": "www.gnu.org",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T01:16:33.500000Z"
+          "published_at": "2027-01-01T00:44:40.666000Z"
         },
         {
-          "id": "58bb952d530ed69018da31f2e9065116ed79126e",
-          "title": "Ask HN: Claude 的好替代品？ / Ask HN: Good Alternatives to Claude?",
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T22:05:00Z"
+          "id": "1db6ab29c8f4adfa0cae0b4209704da8f36b10a9",
+          "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中 / Please Do Not Install Code Generated by LLMs into GNU Packages",
+          "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-31T12:16:33Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.543,
-      "importance": 0.543,
-      "importance_score": 0.543,
+      "score": 0.5233,
+      "importance": 0.5233,
+      "importance_score": 0.5233,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9846,
+        "recency": 0.8751,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-31T22:05:00Z",
-      "latest_at": "2027-01-01T01:16:33.500000Z",
+      "earliest_at": "2026-12-31T12:16:33Z",
+      "latest_at": "2027-01-01T00:44:40.666000Z",
       "primary_item": {
-        "id": "b14b825a560184627627c4d48b72ab929b161f95",
-        "title": "Ask HN: Claude 的好替代品？",
-        "url": "https://news.ycombinator.com/item?id=51139409",
-        "source": "news.ycombinator.com",
+        "id": "c3b813cb73a3143e99252c890f13f88594e79cf4",
+        "title": "请勿将由 LLM 生成的代码安装到 GNU 软件包中",
+        "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+        "source": "www.gnu.org",
         "source_name": "Buzzing"
       }
     },
@@ -1218,15 +1522,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.539,
-      "importance": 0.539,
-      "importance_score": 0.539,
+      "score": 0.5209,
+      "importance": 0.5209,
+      "importance_score": 0.5209,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9621,
+        "recency": 0.8618,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1296,15 +1600,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5377,
-      "importance": 0.5377,
-      "importance_score": 0.5377,
+      "score": 0.5197,
+      "importance": 0.5197,
+      "importance_score": 0.5197,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9547,
+        "recency": 0.8552,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1318,104 +1622,6 @@
         "title": "独家FAA 签署协议，入股人工智能技术承包商",
         "url": "https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411",
         "source": "www.wsj.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_25f6a5942fc5",
-      "title": "斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国",
-      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "primary_url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "source": "www.tamilguardian.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "b75a2ad5bc53ca2c0ac9d1387771dfd44acd74af",
-          "title": "斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-          "source": "www.tamilguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T11:25:30.269000Z"
-        },
-        {
-          "id": "3e7f36967de623012fc2a0880db4c0d8d41dbebd",
-          "title": "斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国 / Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T09:16:33Z"
-        },
-        {
-          "id": "0ee8c008a70445ff3c9f690d2481275ae99a5f9b",
-          "title": "斯里兰卡“学院”培训数百人用人工智能产生的仇恨淹没英国 / Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "url": "https://news.ycombinator.com/item?id=51130327",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T09:16:33Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.tamilguardian.com"
-      ],
-      "items": [
-        {
-          "id": "b75a2ad5bc53ca2c0ac9d1387771dfd44acd74af",
-          "title": "斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-          "source": "www.tamilguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T11:25:30.269000Z"
-        },
-        {
-          "id": "3e7f36967de623012fc2a0880db4c0d8d41dbebd",
-          "title": "斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国 / Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-31T09:16:33Z"
-        },
-        {
-          "id": "0ee8c008a70445ff3c9f690d2481275ae99a5f9b",
-          "title": "斯里兰卡“学院”培训数百人用人工智能产生的仇恨淹没英国 / Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-          "url": "https://news.ycombinator.com/item?id=51130327",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-31T09:16:33Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5359,
-      "importance": 0.5359,
-      "importance_score": 0.5359,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8061,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T09:16:33Z",
-      "latest_at": "2026-12-31T11:25:30.269000Z",
-      "primary_item": {
-        "id": "b75a2ad5bc53ca2c0ac9d1387771dfd44acd74af",
-        "title": "斯里兰卡“学院”培训数百人，利用人工智能生成的仇恨内容涌入英国",
-        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-        "source": "www.tamilguardian.com",
         "source_name": "Buzzing"
       }
     },
@@ -1473,15 +1679,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5357,
-      "importance": 0.5357,
-      "importance_score": 0.5357,
+      "score": 0.518,
+      "importance": 0.518,
+      "importance_score": 0.518,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9438,
+        "recency": 0.8453,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1495,85 +1701,6 @@
         "title": "Opus 5.6 拒绝参与关于 Anthropic 或 Dario 的笑话",
         "url": "https://twitter.com/thdxr/status/2138493207973376212",
         "source": "twitter.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_90f724a692a3",
-      "title": "River-1-Base：2.66万亿参数开放权重模型",
-      "url": "https://river.ai/river-1-base",
-      "primary_url": "https://river.ai/river-1-base",
-      "source": "river.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "063cad02ffdb38406f5d00712bd913c75b27993d",
-          "title": "River-1-Base：2.66万亿参数开放权重模型",
-          "url": "https://river.ai/river-1-base",
-          "source": "river.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T20:12:52.762000Z"
-        },
-        {
-          "id": "bc5070836a4c6d291733519b0dfe5fd2afd118e9",
-          "title": "River-1-Base：2.66万亿参数开放权重模型 / River-1-Base: 2.66T-parameter open-weight model",
-          "url": "https://river.ai/river-1-base",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T18:35:42Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "river.ai"
-      ],
-      "items": [
-        {
-          "id": "063cad02ffdb38406f5d00712bd913c75b27993d",
-          "title": "River-1-Base：2.66万亿参数开放权重模型",
-          "url": "https://river.ai/river-1-base",
-          "source": "river.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-31T20:12:52.762000Z"
-        },
-        {
-          "id": "bc5070836a4c6d291733519b0dfe5fd2afd118e9",
-          "title": "River-1-Base：2.66万亿参数开放权重模型 / River-1-Base: 2.66T-parameter open-weight model",
-          "url": "https://river.ai/river-1-base",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T18:35:42Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5305,
-      "importance": 0.5305,
-      "importance_score": 0.5305,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9152,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T18:35:42Z",
-      "latest_at": "2026-12-31T20:12:52.762000Z",
-      "primary_item": {
-        "id": "063cad02ffdb38406f5d00712bd913c75b27993d",
-        "title": "River-1-Base：2.66万亿参数开放权重模型",
-        "url": "https://river.ai/river-1-base",
-        "source": "river.ai",
         "source_name": "Buzzing"
       }
     }
