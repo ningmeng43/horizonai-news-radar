@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:22:23.351385Z",
+  "generated_at": "2027-01-02T03:34:58.483644Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -128,15 +128,15 @@
       ],
       "item_count": 6,
       "duplicate_count": 6,
-      "score": 0.6375,
-      "importance": 0.6375,
-      "importance_score": 0.6375,
+      "score": 0.6288,
+      "importance": 0.6288,
+      "importance_score": 0.6288,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.54,
         "ai_relevance": 0.65,
-        "recency": 0.8242,
+        "recency": 0.7756,
         "story_heat": 1.0
       },
       "category": "multi_source",
@@ -226,15 +226,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.637,
-      "importance": 0.637,
-      "importance_score": 0.637,
+      "score": 0.6273,
+      "importance": 0.6273,
+      "importance_score": 0.6273,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.5112,
         "source_tier": 0.58,
         "ai_relevance": 0.71,
-        "recency": 0.9114,
+        "recency": 0.8576,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -249,6 +249,281 @@
         "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
         "source": "The Verge",
         "source_name": "Curated Media"
+      }
+    },
+    {
+      "story_id": "story_ca07ed9e350d",
+      "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "primary_url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Simon Willison",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z"
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Simon Willison",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-01T23:58:18Z"
+        },
+        {
+          "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
+          "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+          "url": "https://news.ycombinator.com/item?id=51154827",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T01:14:47Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6012,
+      "importance": 0.6012,
+      "importance_score": 0.6012,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5112,
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.9492,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T23:58:18Z",
+      "latest_at": "2027-01-02T01:14:47Z",
+      "primary_item": {
+        "id": "7645abcecf4bf5d42daeab20d8f5e88d09a65c3a",
+        "title": "法学硕士 2026 年：循环工具年 / 2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+        "source": "Simon Willison",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_bf144c40343e",
+      "title": "《Crusader Kings III》与 AI 的使用",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "source": "forum.paradoxplaza.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+          "title": "《Crusader Kings III》与 AI 的使用",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "forum.paradoxplaza.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T01:01:40.298000Z"
+        },
+        {
+          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
+          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T16:24:32Z"
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "forum.paradoxplaza.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+          "title": "《Crusader Kings III》与 AI 的使用",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "forum.paradoxplaza.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T01:01:40.298000Z"
+        },
+        {
+          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
+          "title": "《Crusader Kings III》与 AI 的使用 / Crusader Kings III and AI Use",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T16:24:32Z"
+        },
+        {
+          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
+          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
+          "url": "https://news.ycombinator.com/item?id=51148392",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T16:24:32Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5643,
+      "importance": 0.5643,
+      "importance_score": 0.5643,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9638,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T16:24:32Z",
+      "latest_at": "2027-01-02T01:01:40.298000Z",
+      "primary_item": {
+        "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+        "title": "《Crusader Kings III》与 AI 的使用",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+        "source": "forum.paradoxplaza.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_16424d3f7c68",
+      "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "primary_url": "https://arxiv.org/abs/2612.49265",
+      "source": "arxiv.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "dd249efeee2b81921fb8d3513679cf501f1961d6",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T00:12:30.046000Z"
+        },
+        {
+          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测 / Detecting speech without AI in just 18 KiB of C",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T20:54:03Z"
+        },
+        {
+          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
+          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
+          "url": "https://news.ycombinator.com/item?id=51152038",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T20:54:03Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "arxiv.org",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "dd249efeee2b81921fb8d3513679cf501f1961d6",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "arxiv.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T00:12:30.046000Z"
+        },
+        {
+          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
+          "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测 / Detecting speech without AI in just 18 KiB of C",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T20:54:03Z"
+        },
+        {
+          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
+          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
+          "url": "https://news.ycombinator.com/item?id=51152038",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T20:54:03Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5622,
+      "importance": 0.5622,
+      "importance_score": 0.5622,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9524,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T20:54:03Z",
+      "latest_at": "2027-01-02T00:12:30.046000Z",
+      "primary_item": {
+        "id": "dd249efeee2b81921fb8d3513679cf501f1961d6",
+        "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "source": "arxiv.org",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -324,15 +599,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5601,
-      "importance": 0.5601,
-      "importance_score": 0.5601,
+      "score": 0.5501,
+      "importance": 0.5501,
+      "importance_score": 0.5501,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9407,
+        "recency": 0.8852,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -367,12 +642,12 @@
           "published_at": "2027-01-01T17:16:36.374000Z"
         },
         {
-          "id": "4be2b5ffc2e07c54a320896431869512d69918a4",
+          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
           "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
           "url": "https://timjansen.id/p/feed/post/21",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T15:42:20Z"
         },
         {
@@ -387,7 +662,7 @@
       ],
       "source_count": 3,
       "source_names": [
-        "Hacker News",
+        "Hacker News · 24h最热",
         "hackernews",
         "timjansen.id"
       ],
@@ -402,12 +677,12 @@
           "published_at": "2027-01-01T17:16:36.374000Z"
         },
         {
-          "id": "4be2b5ffc2e07c54a320896431869512d69918a4",
+          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
           "title": "AI时代 Show HN 的烦恼 / The frustrations of Show HN in the AI age",
           "url": "https://timjansen.id/p/feed/post/21",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
           "published_at": "2027-01-01T15:42:20Z"
         },
         {
@@ -422,15 +697,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5556,
-      "importance": 0.5556,
-      "importance_score": 0.5556,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9157,
+        "recency": 0.8617,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -520,15 +795,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5537,
-      "importance": 0.5537,
-      "importance_score": 0.5537,
+      "score": 0.5441,
+      "importance": 0.5441,
+      "importance_score": 0.5441,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9052,
+        "recency": 0.8518,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -616,15 +891,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5531,
-      "importance": 0.5531,
-      "importance_score": 0.5531,
+      "score": 0.5435,
+      "importance": 0.5435,
+      "importance_score": 0.5435,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9017,
+        "recency": 0.8485,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -642,82 +917,81 @@
       }
     },
     {
-      "story_id": "story_16424d3f7c68",
-      "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-      "url": "https://arxiv.org/abs/2612.49265",
-      "primary_url": "https://arxiv.org/abs/2612.49265",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
+      "story_id": "story_758f14e7b1b3",
+      "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
+      "url": "https://www.nerfcheck.com",
+      "primary_url": "https://www.nerfcheck.com",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "url": "https://arxiv.org/abs/2612.49265",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T20:54:03Z"
+          "id": "a090454907ec07561c7a65e24833da2fb21b5c28",
+          "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
+          "url": "https://www.nerfcheck.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T01:39:18Z"
         },
         {
-          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "url": "https://news.ycombinator.com/item?id=51152038",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T20:54:03Z"
+          "id": "fb955e7611161c56f012f31f4f6180db0cd359ef",
+          "title": "双子座霓虹灯削弱 / Gemini Neon Nerfed",
+          "url": "https://www.nerfcheck.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T05:53:23Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News",
-        "hackernews"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "url": "https://arxiv.org/abs/2612.49265",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T20:54:03Z"
+          "id": "a090454907ec07561c7a65e24833da2fb21b5c28",
+          "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
+          "url": "https://www.nerfcheck.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-02T01:39:18Z"
         },
         {
-          "id": "69dd7461054e3bdc4928f921b9251a39466ab4d1",
-          "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-          "url": "https://news.ycombinator.com/item?id=51152038",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T20:54:03Z"
+          "id": "fb955e7611161c56f012f31f4f6180db0cd359ef",
+          "title": "双子座霓虹灯削弱 / Gemini Neon Nerfed",
+          "url": "https://www.nerfcheck.com",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T05:53:23Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5395,
-      "importance": 0.5395,
-      "importance_score": 0.5395,
+      "score": 0.5409,
+      "importance": 0.5409,
+      "importance_score": 0.5409,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9649,
+        "recency": 0.9725,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T20:54:03Z",
-      "latest_at": "2027-01-01T20:54:03Z",
+      "earliest_at": "2027-01-01T05:53:23Z",
+      "latest_at": "2027-01-02T01:39:18Z",
       "primary_item": {
-        "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
-        "title": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音 / Detecting speech without AI in just 18 KiB of C",
-        "url": "https://arxiv.org/abs/2612.49265",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
+        "id": "a090454907ec07561c7a65e24833da2fb21b5c28",
+        "title": "Gemini 4 Neon 持续削弱 / Gemini 4 Neon is in a sustained nerf",
+        "url": "https://www.nerfcheck.com",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
       }
     },
     {
@@ -793,15 +1067,15 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5371,
-      "importance": 0.5371,
-      "importance_score": 0.5371,
+      "score": 0.5285,
+      "importance": 0.5285,
+      "importance_score": 0.5285,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8128,
+        "recency": 0.7648,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -871,15 +1145,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5345,
-      "importance": 0.5345,
-      "importance_score": 0.5345,
+      "score": 0.5245,
+      "importance": 0.5245,
+      "importance_score": 0.5245,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9371,
+        "recency": 0.8819,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -894,84 +1168,6 @@
         "url": "https://reut.rs/4mitEkN",
         "source": "reut.rs",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_73250d03df4e",
-      "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
-      "url": "https://ooopsie.dev",
-      "primary_url": "https://ooopsie.dev",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:29:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T18:32:25Z"
-        },
-        {
-          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
-          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
-          "url": "https://ooopsie.dev",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:29:19Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5337,
-      "importance": 0.5337,
-      "importance_score": 0.5337,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9326,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T13:29:19Z",
-      "latest_at": "2027-01-01T18:32:25Z",
-      "primary_item": {
-        "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
-        "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
-        "url": "https://ooopsie.dev",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
       }
     },
     {
@@ -1028,15 +1224,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5323,
-      "importance": 0.5323,
-      "importance_score": 0.5323,
+      "score": 0.5225,
+      "importance": 0.5225,
+      "importance_score": 0.5225,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.925,
+        "recency": 0.8705,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1054,177 +1250,80 @@
       }
     },
     {
-      "story_id": "story_339c32c64d93",
-      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "support.claude.com",
+      "story_id": "story_0cd76b46ab14",
+      "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "primary_url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "news.ycombinator.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
+          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z"
+          "published_at": "2027-01-01T14:20:40.795000Z"
         },
         {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z"
+          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T14:12:19Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "support.claude.com"
+        "hackernews",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
+          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z"
+          "published_at": "2027-01-01T14:20:40.795000Z"
         },
         {
-          "id": "36f6c619f7d4d59a76c65e08a262ed1e2291c117",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商 / Chat titles and location data erroneously shared with fraud prevention provider",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T02:25:31Z"
+          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
+          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T14:12:19Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5306,
-      "importance": 0.5306,
-      "importance_score": 0.5306,
+      "score": 0.5145,
+      "importance": 0.5145,
+      "importance_score": 0.5145,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9157,
+        "recency": 0.826,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T02:25:31Z",
-      "latest_at": "2027-01-01T17:16:36.370000Z",
+      "earliest_at": "2027-01-01T14:12:19Z",
+      "latest_at": "2027-01-01T14:20:40.795000Z",
       "primary_item": {
-        "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-        "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-        "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-        "source": "support.claude.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_289ee55cfadf",
-      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "primary_url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z"
-        },
-        {
-          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:12:33.883000Z"
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-          "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:56:35.351000Z"
-        },
-        {
-          "id": "9d02aec958d836064d2d40b18f663a505e603b13",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T00:12:33.883000Z"
-        },
-        {
-          "id": "9592ffd6774ab8dd127bc0095fcba6c3c3e758c2",
-          "title": "Ask HN: Anthropic 最近一连串不受欢迎的决定，该如何解释？ / Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-          "url": "https://news.ycombinator.com/item?id=51140488",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-31T23:58:38Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5268,
-      "importance": 0.5268,
-      "importance_score": 0.5268,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7553,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-31T23:58:38Z",
-      "latest_at": "2027-01-01T03:56:35.351000Z",
-      "primary_item": {
-        "id": "64c77ebad6a2f88f45622abae245194e8bdd4871",
-        "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-        "url": "https://news.ycombinator.com/item?id=51140488",
+        "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
+        "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
+        "url": "https://news.ycombinator.com/item?id=51147014",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
@@ -1283,15 +1382,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.519,
-      "importance": 0.519,
-      "importance_score": 0.519,
+      "score": 0.51,
+      "importance": 0.51,
+      "importance_score": 0.51,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8512,
+        "recency": 0.801,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1361,15 +1460,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5149,
-      "importance": 0.5149,
-      "importance_score": 0.5149,
+      "score": 0.5061,
+      "importance": 0.5061,
+      "importance_score": 0.5061,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8285,
+        "recency": 0.7797,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1387,109 +1486,30 @@
       }
     },
     {
-      "story_id": "story_fa35ced1d3e0",
-      "title": "失控的不是 AI，而是它的 CEO 们",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "primary_url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "broligarchy.substack.com",
-      "source_name": "Buzzing",
+      "story_id": "story_4a2f56fbcf71",
+      "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+      "url": "https://news.ycombinator.com/item?id=51142955",
+      "primary_url": "https://news.ycombinator.com/item?id=51142955",
+      "source": "hackernews",
+      "source_name": "NewsNow",
       "sources": [
         {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z"
-        },
-        {
-          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:20:18Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "broligarchy.substack.com"
-      ],
-      "items": [
-        {
-          "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-          "title": "失控的不是 AI，而是它的 CEO 们",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "broligarchy.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T03:40:37.175000Z"
-        },
-        {
-          "id": "086c23dd0b33057c72d5b563b45b3266ea3936c0",
-          "title": "失控的不是 AI，而是它的 CEO 们 / AI isn't out of control. Its CEOs are",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T01:20:18Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5012,
-      "importance": 0.5012,
-      "importance_score": 0.5012,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7524,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T01:20:18Z",
-      "latest_at": "2027-01-01T03:40:37.175000Z",
-      "primary_item": {
-        "id": "cc60e1be33c516a437bb9d0e50478ef794ccae9a",
-        "title": "失控的不是 AI，而是它的 CEO 们",
-        "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-        "source": "broligarchy.substack.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_bf144c40343e",
-      "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T16:24:32Z"
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "url": "https://news.ycombinator.com/item?id=51148392",
+          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "url": "https://news.ycombinator.com/item?id=51142955",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z"
+          "published_at": "2027-01-01T04:39:29Z"
+        },
+        {
+          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2027-01-01T04:39:29Z"
         }
       ],
       "source_count": 2,
@@ -1499,180 +1519,100 @@
       ],
       "items": [
         {
-          "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "url": "https://news.ycombinator.com/item?id=51142955",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T04:39:29Z"
+        },
+        {
+          "id": "2b848a4f8b864ff1e38b799778d7022bc52040b3",
+          "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+          "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2027-01-01T16:24:32Z"
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z"
+          "published_at": "2027-01-01T04:39:29Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5286,
-      "importance": 0.5286,
-      "importance_score": 0.5286,
+      "score": 0.4951,
+      "importance": 0.4951,
+      "importance_score": 0.4951,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9043,
+        "recency": 0.7182,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T16:24:32Z",
-      "latest_at": "2027-01-01T16:24:32Z",
+      "earliest_at": "2027-01-01T04:39:29Z",
+      "latest_at": "2027-01-01T04:39:29Z",
       "primary_item": {
-        "id": "0c396e67a64d1af3f6ffad8e74c982eb485cacde",
-        "title": "十字军之王 III 和 AI 使用 / Crusader Kings III and AI Use",
-        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
+        "id": "57e9ca412a862fe948633c7e1d10f342c1e8d893",
+        "title": "我，机器人 – 第 10 部分：可避免的冲突 (2012) / I, Robot – part 10: The Avoidable Conflict (2012)",
+        "url": "https://news.ycombinator.com/item?id=51142955",
+        "source": "hackernews",
+        "source_name": "NewsNow"
       }
     },
     {
-      "story_id": "story_7b623181d176",
-      "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
-      "url": "https://cozec.github.io/silentdiff",
-      "primary_url": "https://cozec.github.io/silentdiff",
-      "source": "cozec.github.io",
-      "source_name": "Buzzing",
+      "story_id": "story_73250d03df4e",
+      "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
+      "url": "https://ooopsie.dev",
+      "primary_url": "https://ooopsie.dev",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
       "sources": [
         {
-          "id": "b9c5c11db631268826bd9fde23d2d5e66943d7c1",
-          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
-          "url": "https://cozec.github.io/silentdiff",
-          "source": "cozec.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T02:04:31.542000Z"
+          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T18:32:25Z"
         },
         {
-          "id": "8f3cf201bc24f1510cfb3ea9599e54c07e80ee62",
-          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致 / Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
-          "url": "https://cozec.github.io/silentdiff",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2027-01-01T02:03:56Z"
+          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:29:19Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "HN Algolia · AI 24h",
-        "cozec.github.io"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "b9c5c11db631268826bd9fde23d2d5e66943d7c1",
-          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
-          "url": "https://cozec.github.io/silentdiff",
-          "source": "cozec.github.io",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T02:04:31.542000Z"
+          "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T18:32:25Z"
         },
         {
-          "id": "8f3cf201bc24f1510cfb3ea9599e54c07e80ee62",
-          "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致 / Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
-          "url": "https://cozec.github.io/silentdiff",
-          "source": "HN Algolia · AI 24h",
-          "source_name": "Hacker News",
-          "site_id": "hackernews",
-          "published_at": "2027-01-01T02:03:56Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4981,
-      "importance": 0.4981,
-      "importance_score": 0.4981,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7352,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2027-01-01T02:03:56Z",
-      "latest_at": "2027-01-01T02:04:31.542000Z",
-      "primary_item": {
-        "id": "b9c5c11db631268826bd9fde23d2d5e66943d7c1",
-        "title": "Show HN: SilentDiff – 审查 AI 编码代理实际更改的内容与您要求的内容是否一致",
-        "url": "https://cozec.github.io/silentdiff",
-        "source": "cozec.github.io",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_0cd76b46ab14",
-      "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-      "url": "https://news.ycombinator.com/item?id=51147014",
-      "primary_url": "https://news.ycombinator.com/item?id=51147014",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:20:40.795000Z"
-        },
-        {
-          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T14:12:19Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:20:40.795000Z"
-        },
-        {
-          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
-          "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？ / Ask HN: What tools are you using to avoid AI lock in?",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T14:12:19Z"
+          "id": "327190d139fdd0f815d6f7c539d5d98bc4a49ece",
+          "title": "OoOpsie：Matt Godbolt 的新项目 / Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+          "url": "https://ooopsie.dev",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2027-01-01T13:29:19Z"
         }
       ],
       "item_count": 2,
@@ -1685,19 +1625,98 @@
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8778,
+        "recency": 0.8776,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2027-01-01T14:12:19Z",
-      "latest_at": "2027-01-01T14:20:40.795000Z",
+      "earliest_at": "2027-01-01T13:29:19Z",
+      "latest_at": "2027-01-01T18:32:25Z",
       "primary_item": {
-        "id": "28a9d7a8ed50c2ea22e5fed1b15b38b021d2748f",
-        "title": "Ask HN: 你在使用哪些工具来避免被 AI 锁定？",
-        "url": "https://news.ycombinator.com/item?id=51147014",
+        "id": "71ab7fa93e303f48043b5765420b2eb979d26448",
+        "title": "OoOpsie：Matt Godbolt 的新项目 / OoOpsie: watch a CPU run code out of order",
+        "url": "https://ooopsie.dev",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_a4b09ac8ea2b",
+      "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "primary_url": "https://news.ycombinator.com/item?id=51146328",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T13:16:43.673000Z"
+        },
+        {
+          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T13:04:49Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "hackernews",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T13:16:43.673000Z"
+        },
+        {
+          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
+          "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？ / Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2027-01-01T13:04:49Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5122,
+      "importance": 0.5122,
+      "importance_score": 0.5122,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8134,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2027-01-01T13:04:49Z",
+      "latest_at": "2027-01-01T13:16:43.673000Z",
+      "primary_item": {
+        "id": "a57ec0fd2b45dda1dce353ed435fc2cd58251660",
+        "title": "Ask HN: 当人工智能取代开发者时，你会转行做什么？",
+        "url": "https://news.ycombinator.com/item?id=51146328",
         "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
@@ -1755,15 +1774,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5201,
-      "importance": 0.5201,
-      "importance_score": 0.5201,
+      "score": 0.511,
+      "importance": 0.511,
+      "importance_score": 0.511,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8572,
+        "recency": 0.8066,
         "story_heat": 0.25
       },
       "category": "watch",
